@@ -1,4 +1,13 @@
-# Help For the Projects Site (all-in-one version)
+# Overview
 
 This help document described the user interface for the Materials Commons project-presentation web site.
 
+# Sections
+
+## Login page
+
+## Projects page
+
+## Project Home page
+
+##
