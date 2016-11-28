@@ -6,6 +6,7 @@ This help document described the user interface for the Materials Commons projec
 
 ## Login page
 
+
 ## Projects page
 
 ## Project Home page
