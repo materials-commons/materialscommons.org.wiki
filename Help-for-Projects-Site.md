@@ -1,6 +1,6 @@
 # Overview
 
-This help document described the user interface for the Materials Commons project-presentation web site.
+This help document describes the user interface for the Materials Commons project-presentation web site.
 
 # Sections
 
