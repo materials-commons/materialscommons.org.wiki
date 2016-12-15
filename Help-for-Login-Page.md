@@ -1,6 +1,6 @@
 _Quick links,_
 * _How do I [[log in|Help-for-Login-Page#login-page]]?_
-* _How do I register?_
+* _How do I [register](Help-for-Login-Page#login-page)?_
 * _How do I reset my password?_
 * _How do I delete my account?_
 
