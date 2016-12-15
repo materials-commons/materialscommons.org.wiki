@@ -5,9 +5,8 @@ Quick links,
 
 # Login page
 
-The first page you will see at the materials commons site is the login page:
+The first page you will see at the materials commons site is the login page. Simply enter the e-mail address of your account and your password to log in.
 ![Image of top login page](https://github.com/materials-commons/doc-images/blob/master/help/login/LoginScreenStart.png)
-Simply enter the e-mail address of your account and your password to log in.
 
 When you do so, if the login is successful, you will land on the [[Materials Commons Home Page|Help for Project Pages]]
 
