@@ -1,5 +1,5 @@
 Quick links,
-* How do I log in?
+* How do I [[log in|#login-page]]?
 * How do I reset my password?
 * How do I register?
 
