@@ -1,10 +1,4 @@
-# Overview
-
-This help document describes the user interface for the Materials Commons project-presentation web site.
-
-# Sections
-
-## Login page
+Login page
 
 ![Image of login page](https://github.com/materials-commons/doc-images/blob/master/help/Login.png)
 
