@@ -8,7 +8,15 @@ _Quick links,_
 
 The first page you will see at the materials commons site is the login page. Simply enter the e-mail address of your account and your password to log in. When you do so, if the login is successful, you will land on the [[Materials Commons Home Page|Help for Project Pages]]
 
-[[/blob/master/images/help/login/LoginScreenStart.png]]
+[[test|/blob/master/images/help/login/LoginScreenStart.png]]
+
+![test](/blob/master/images/help/login/LoginScreenStart.png)
+
+![test](blob/master/images/help/login/LoginScreenStart.png)
+
+![test](/images/help/login/LoginScreenStart.png)
+
+![test](images/help/login/LoginScreenStart.png)
 
 # Register New Account
 
