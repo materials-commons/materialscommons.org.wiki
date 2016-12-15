@@ -1,3 +1,8 @@
+Quick links,
+* How do I log in?
+* How do I reset my password?
+* How do I register?
+
 # Login page
 
 The first page you will see at the materials commons site is the login page:
