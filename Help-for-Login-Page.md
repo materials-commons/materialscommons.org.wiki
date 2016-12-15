@@ -1,6 +1,7 @@
 Login page
 
-![Image of login page](https://github.com/materials-commons/doc-images/blob/master/help/Login.png)
+The first page you will see at the materials commons site is the login page:
+![Image of login page](https://github.com/materials-commons/doc-images/blob/master/help/login/LoginStart.png)
 
-## Experiment Home page
+
 
