@@ -3,6 +3,6 @@ Site Pages TOC
 * [[Overview|Overview]]
 * Help Pages
  * [[Login Page|Help for Login Page]]
- * [[Project Pages]]
- * [[Experiment Pages]]
+ * [[Project Pages|Help for Project Pages]]
+ * [[Experiment Pages|Help for Experiment Pages]]
 * Other Pages
