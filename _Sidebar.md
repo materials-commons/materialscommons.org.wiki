@@ -6,5 +6,5 @@ Table of Contents
  * [[Project Pages|Help for Project Pages]]
  * [[Experiment Pages|Help for Experiment Pages]]
 * Other Material
- * [[Projects Site|https://materialscommons.org]]
- * [[Public Data Site|http://materialcommons.org/mcpub]]
+ * [[Projects Site|http://materialscommons.org]]
+ * [[Public Data Site|http://materialscommons.org/mcpub]]
