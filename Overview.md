@@ -16,6 +16,6 @@ The materials-commons sites, database, and API are part of a larger project: PRI
 ![Figure of relationship among Materials Commons and other PRISMS parts](images/VenDiagram.png)
  
 Figure from: **The Materials Commons: A Collaborative Platform and Information Repository…**
-by B Puchala, G Tarcea, EA Marquis, M Hedstrom, HV Hagadish, And JE Allison 
+by B Puchala, G Tarcea, EA Marquis, M Hedstrom, HV Hagadish, And JE Allison; [[JOM (2016) 68: 2035|http://link.springer.com/article/10.1007/s11837-016-1998-7]]. doi:10.1007/s11837-016-1998-7
 
 
