@@ -6,7 +6,7 @@ The primary user interface for working in Materials Commons is the project web s
 ![Projects Page screenshot](images/TopLevelProjectsPage.png)
 
 In addition, scientist and technicians using the Materials Commons is the project web site can select and curate datasets for publication. These will appear on the Materials Commons public data site: <https://materialscommons.org/mcpub/>. Therein, the general public can review the abstracts, authors, relevant publications and funding of a published dataset. In addition, the researcher-selected data can be previewed. Then with a Materials Commons login, greater details of the public dataset are available, including the download of the published project artifacts. Below a screenshot of the main page of the Materials Commons public data site:
-![Public data Page screenshot](images/TopLevelDatePage.png)
+![Public data Page screenshot](images/PublicSiteMain.png)
 
 
 ## PRISMS
