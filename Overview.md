@@ -2,7 +2,7 @@
 The Materials Commons consists of two web sites, a database, and an API (application programmer interface). The database is a repository of private, shared, and/or published Materials Science projects, each consisting of a series of recorded experiments in which several items are captured as data and meta-data: details of the samples used, details of the processes and measurements applied to the samples, the results of the transformations and measurements, annotations, and links to relevant support material: publications, reviews, contributors, institutions, and funding.
 
 ## Materials Commons Project Site
-The primary user interface for working in Materials Commons is the project web site: <https://materialscommons.org>. Herein, you can define projects and experiments, populated then with data and meta-data. Logins are required for access of this site, but registration is straight forward; see the [[login help page|Help for Login Page]]. Below is a screenshot of the main page of the Materials Commons project web site:
+The primary user interface for working in Materials Commons is the project web site: <https://materialscommons.org>. Herein, you can define projects and experiments, populated then with data and meta-data. Logins are required for access of this site, but registration is straight forward; see the [[login help page|Help for Login Page]]. Below is a screenshot of the main page of the Materials Commons project web site, after login:
 ![Projects Page screenshot](images/TopLevelProjectsPage.png)
 
 ## Materials Commons Public Data Site
