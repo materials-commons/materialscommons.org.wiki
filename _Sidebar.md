@@ -7,4 +7,4 @@ Table of Contents
  * [[Experiment Pages|Help for Experiment Pages]]
 * Other Material
  * [[Projects Site|https://materialscommons.org]]
- * [[Public Data Site|https://materialcommons.org/mcpub]]
+ * [[Public Data Site|http://materialcommons.org/mcpub]]
