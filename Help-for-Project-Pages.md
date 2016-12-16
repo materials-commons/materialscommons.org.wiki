@@ -1,12 +1,23 @@
 ## Projects page
 
 The main 'landing page' for login to the Materials Commons site, is the pages showing the overview of projects the projects that you have access to. Eventually, as you create more projects or as others give you access to their projects, all those projects will be listed here. However, when you first start out, this page will be empty:
-[Projects Site Main Page for New User](images/help/projects/ProjectsMainPageNewUsers.png)
 
-You can click on your account name, indicated by the arrow drawn on the screenshot, to view the user actions pull down menu. This menu supports (1) changing your password, (2) setting a default project (under Account Settings), (3) viewing your user API key, (4) viewing the Release Notes, (5) going to the help pages, and (6) logging out. You account name along with this pull down, will appear in this upper right position on all pages of the web site.
+![Projects Site Main Page for New User](images/help/projects/ProjectsMainPageNewUsers.png)
 
-If you set a default project, using the user actions pull down menu, as above, then you landing page will be set to the top level page of your default project. See the Notes on the [[Project home page|Help-for-Project-Pages#project-home-page]], below.
+You can click on your account name, indicated by the arrow drawn on the above screenshot, to view the User Actions pull down menu. This menu supports (1) changing your password, (2) setting a default project (under Account Settings), (3) viewing your user API key, (4) viewing the Release Notes, (5) going to the help pages, and (6) logging out. You account name along with this pull down, will appear in this upper right position on all pages of the web site.
 
+If you set a default project, using the User Actions pull down menu, as described above, then you 'landing page' will be set to the top level page of your default project. See the Notes on the [[Project home page|Help-for-Project-Pages#project-home-page]], below.
 
+The other actions that you can take on the Projects page are to (1) create a project and (2) search projects.
+
+To create a new project, click on the Create Project button. A Create Project panel will appear, as shown in this screenshot:
+
+![Create Project popup panel](images/help/projects/CreateProjectPanel.png)
+
+To create a new project, fill in the required Name and (optional) Description and click Submit. Click Cancel to cancel the request for a new project. Once you create a new project it will appear as a Project 'card' in the MaterialsCommons Projects list, as so:
+
+![Projects Site Main Page with new project](ProjectsMainPageDemoProject.png)
+
+Each project card indicates a summary count of the Experiments ( ![Experiments count icon](ProjectExperiments.png) ), Samples ( ![Sample count icon](ProjectSamples.png) ), Files ( ![File count icon](ProjectFiless.png) ), and Workflows ( ![Workflow count icon](ProjectWorkflows.png) ). These artifacts will discussed in more detail in the section on the [[Experiment Pages]]
 
 ## Project Home page
