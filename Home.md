@@ -1,5 +1,8 @@
 Welcome to the materialscommons.org wiki!
-![Intro banner](images/intro-banner.png)
+
+![Intro banner](images/IntroBanner.png)
+
+![image of login page](images/help/login/LoginScreenStart.png)
 
 * [[Overview|Overview]]
 * Help Pages
