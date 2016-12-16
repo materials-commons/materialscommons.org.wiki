@@ -1,5 +1,5 @@
 # Welcome to the materialscommons.org wiki!
-_(To navigate quickly to Help Pages or other material - use TOC sidebar on right)_
+_(To navigate quickly to [[Help Pages]] or [[other material|Other Pages]] - use TOC sidebar on right)_
 
 Materials Commons is ...
 * An information repository - a collection of datafiles, measurement and analysis results, process description; organized for use, comprehension, and publication
