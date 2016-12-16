@@ -1,7 +1,7 @@
-Site Pages TOC
+Table of Contents
 * [[Home]]
 * [[Overview|Overview]]
-* Help Pages
+* Help
  * [[Login Page|Help for Login Page]]
  * [[Project Pages|Help for Project Pages]]
  * [[Experiment Pages|Help for Experiment Pages]]
