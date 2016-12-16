@@ -12,9 +12,9 @@ In addition, scientist and technicians using the Materials Commons is the projec
 ## PRISMS
 The materials-commons sites, database, and API are part of a larger project: PRISMS. See the [[project site|http://www.prisms-center.org/]] for more details.
 
-![Figure of relationship among Materials Commons and other PRISMS parts](images/VenDiagram.png) 
-Figure from:
-**The Materials Commons: A Collaborative Platform and Information Repository…**
+![Figure of relationship among Materials Commons and other PRISMS parts](images/VenDiagram.png)
+ 
+Figure from: **The Materials Commons: A Collaborative Platform and Information Repository…**
 by B Puchala, G Tarcea, EA Marquis, M Hedstrom, HV Hagadish, And JE Allison 
 
 
