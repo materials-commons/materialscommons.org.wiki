@@ -8,19 +8,19 @@ _Quick links,_
 
 The first page you will see at the materials commons site is the login page. Simply enter the e-mail address of your account and your password to log in. When you do so, if the login is successful, you will land on the [[Materials Commons Home Page|Help for Project Pages]]
 
-![image of login page](images/help/login/LoginScreenStart.png)
+![image of login page](images/help/login/LoginScreenStartA.png)
 
 # Register New Account
 
 If you do not have an account, you can register for a new account. Click on the "Join now." link on the login page and you will be taken to the registration page, below. There you enter your first name, last name, and e-mail address. Then click on the Create Account button. If you do not wish to create an account at this time, cancel. Note, that your e-mail address is your user name.
 
-![Join page](images/help/login/LoginJoin1.png)
+![Join page](images/help/login/LoginJoin1A.png)
 
-![Feedback page](images/help/login/LoginJoin2.png)
+![Feedback page](images/help/login/LoginJoin2A.png)
 
-![Login email](images/help/login/LoginJoin3.png)
+![Login email](images/help/login/LoginJoin3A.png)
 
-![Login verify](images/help/login/LoginJoin4.png)
+![Login verify](images/help/login/LoginJoin4A.png)
 
 # Reset Password
 
