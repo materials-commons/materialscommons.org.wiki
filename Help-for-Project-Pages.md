@@ -28,19 +28,35 @@ When you click on the project project card, this opens a Project Page for the pr
 
 ![The landing page for a Project](images/help/projects/ProjectLandingPage.png)
 
-The details of this page 
+On this page the banner is a summary of the Project and each of it's parts, a search interface, and the user action pull down menu (which we already encountered in the description of the [[Projects Page|Help-for-Project-Pages#projects-page]], above). Just below the banner is a tab bar that lets you navigate through the main artifacts of the project, the Project title (with a button to switch to a new project), and the Quick Bar button. Below that the project description, project type filters, and the Start New Experiment button.
+
+We will cover each of these in detail:
 
 ![Project page Banner left side](images/help/projects/ProjectPageBanner1.png)
 
+In the upper left corner of the page, the Materials Commons button will return you to the top level [[Projects Page|Help-for-Project-Pages#projects-page]], described above. Immediately to the right of that, a summary of the Samples, Users, and Datasets associated with the project. 
+
 ![Project page Banner tab bar](images/help/projects/ProjectPageBanner2.png)
+
+Below the Materials Commons button, there is a tab bar that let's you look at details of the project. The tabs are for Home, Experiments, Samples, Files, and Settings. The Home tab returns you to the Project page, the Experiments, Samples, and Files tabs who a list of those parts of the project with clickable options on each list. The Setting shows the projects settings, which a this point consists only of the list of users that have access to the project.
 
 ![Project page Banner search and title](images/help/projects/ProjectPageBanner3.png)
 
+The middle part of the banner shows the Search interface, the project title, and the "switch" button. To search just type in all or part of an experiment name and hit return. The matching experiments will show in the experiments list.
+
+The "switch" button is a short-cut to switch to another project. It takes you to the to the top level [[Projects Page|Help-for-Project-Pages#projects-page]], described above.
+
 ![Project page Banner right side](images/help/projects/ProjectPageBanner4.png)
+
+On the right side of the banner is the User Action pull down menu (which we encountered in the help on the login page), and the Quickbar. In the Quickbar you can jump to the summary view of each project sample and the actions that have affected it. 
 
 ![Project page Banner experiment list filters](images/help/projects/ProjectPageBanner5.png)
 
+On the projects list page, to the right of the "Project Description" label field is a set of radio buttons that filter Experiments by activity state. When we look at details panel of the Experiment page, you will see that an Experiment can be in one of three states: Active, Completed, or On Hold. By default, you are viewing only those Experiments that are active. To view Experiments in other states, click the corresponding radio button.
+
 ![Project page Banner tab bar](images/help/projects/ProjectPageBanner6.png)
+
+
 
 ## Create a New Experiment
 
