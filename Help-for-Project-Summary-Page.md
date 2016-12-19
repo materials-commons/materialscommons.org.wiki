@@ -4,7 +4,7 @@ The page shows the overall status of the project (detail below), and as you defi
 
 ![The landing page for a Project](images/help/projects/ProjectLandingPage.png)
 
-On this page the banner is a summary of the Project and each of it's parts, a search interface, and the user action pull down menu (which we already encountered in the description of the [[Projects Page|Help-for-Project-Pages#projects-page]], above). Just below the banner is a tab bar that lets you navigate through the main artifacts of the project, the Project title (with a button to switch to a new project), and the Quick Bar button. Below that the project description, project type filters, and the Start New Experiment button.
+On this page the banner is a summary of the Project and each of it's parts, a search interface, and the user action pull down menu (which we already encountered in the description of the [[Projects Page|Help-for-Projects-Index-Page#projects-page]], above). Just below the banner is a tab bar that lets you navigate through the main artifacts of the project, the Project title (with a button to switch to a new project), and the Quick Bar button. Below that the project description, project type filters, and the Start New Experiment button.
 
 We will cover each of these in detail:
 
