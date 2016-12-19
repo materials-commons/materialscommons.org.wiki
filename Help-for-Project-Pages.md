@@ -30,15 +30,17 @@ When you click on the project project card, this opens a Project Page for the pr
 
 The details of this page 
 
-![Landing page Banner left side](images/help/projects/ProjectPageBanner1.png)
+![Project page Banner left side](images/help/projects/ProjectPageBanner1.png)
 
-![Landing page Banner tab bar](images/help/projects/ProjectPageBanner2.png)
+![Project page Banner tab bar](images/help/projects/ProjectPageBanner2.png)
 
-![Landing page Banner search and title](images/help/projects/ProjectPageBanner3.png)
+![Project page Banner search and title](images/help/projects/ProjectPageBanner3.png)
 
-![Landing page Banner right side](images/help/projects/ProjectPageBanner4.png)
+![Project page Banner right side](images/help/projects/ProjectPageBanner4.png)
 
-![Landing page Banner experiment list filters](images/help/projects/ProjectPageBanner5.png)
+![Project page Banner experiment list filters](images/help/projects/ProjectPageBanner5.png)
 
-![Landing page Banner tab bar](images/help/projects/ProjectPageBanner6.png)
+![Project page Banner tab bar](images/help/projects/ProjectPageBanner6.png)
+
+![Project page Banner tab bar](images/help/projects/ProjectPageCreateExperimentFilled.png)
 
