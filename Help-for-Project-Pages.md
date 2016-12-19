@@ -23,3 +23,9 @@ To create a new project, fill in the required Name and (optional) Description an
 Each project card indicates a summary count of the Experiments ( ![Experiments count icon](images/help/projects/ProjectExperiments.png) ), Samples ( ![Sample count icon](images/help/projects/ProjectSamples.png) ), Files ( ![File count icon](images/help/projects/ProjectFiles.png) ), and Workflows ( ![Workflow count icon](images/help/projects/ProjectWorkflows.png) ). These artifacts will discussed in more detail in the section on the [[Experiment Pages|Help-for-Experiment-Pages]]
 
 ## Project Home page
+
+When you click on the project project card, this opens a Project Page for the project. The page shows the overall status of the project (detail below), and as you define Experiments, they will be listed on this page as well. However, when you first create a new Project the page looks like this:
+
+![The landing page for a Project](images/help/projects/ProjectLandingPage.png)
+
+The details of this page 
