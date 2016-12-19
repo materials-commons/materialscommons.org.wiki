@@ -1,4 +1,4 @@
-## Project Home page
+## Project Summary page
 
 The page shows the overall status of the project (detail below), and as you define Experiments, they will be listed on this page as well. However, when you first create a new Project the page looks like this:
 
