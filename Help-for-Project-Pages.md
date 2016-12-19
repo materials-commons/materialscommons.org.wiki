@@ -70,4 +70,6 @@ Herein, you set the title and description of the new experiment, as only the tit
 
 ![Project page with experiment card](images/help/projects/ProjectPageCreateExperimentResults.png)
 
-Once created, the experiment appears in the "experiment card" display in the Project page.  
+Once created, the experiment appears in the "experiment card" display in the Project page. That card contains a summary of the data objects in the Experiment description as annotated here:
+
+![Project page with experiment card](images/help/projects/ProjectExperimentCardAnnotated.png)
