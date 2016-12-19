@@ -4,7 +4,7 @@ Table of Contents
 * [[Help]]
  * [[Login Page|Help for Login Page]]
  * Project Pages
-    * [[Projects index|Help for Project Pages]]
+    * [[Projects Index Page|Help-for-Projects-Index-Page]]
     * [[Project page|Help for Project Summary Page]]
  * [[Experiment Page and panels|Help for Experiment Pages]]
 * Other Material
