@@ -3,7 +3,11 @@ The help pages are divided into three major sections:
 * Help for the [[Project Pages|Help for Project Pages]]: creating a new project, searching and opening a project, changing project status, creating a new experiment, selecting an existing experiment.
 * Help for the [[Experiment Pages|Help for Experiment Pages]]: actions that you can take within the experiment display that effect the Experiment or its parts: 
 
-#Quick Links
+_Quick links,_
+* _How do I [log in](Help-for-Login-Page#login-page)?_
+* _How do I [register](Help-for-Login-Page#register-new-account)?_
+* _How do I [reset my password](Help-for-Login-Page#reset-password)?_
+* _How do I [delete my account](Help-for-Login-Page#delete-account)?_
 
 #FAQ
 
