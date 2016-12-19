@@ -4,8 +4,8 @@ Table of Contents
 * [[Help]]
  * [[Login Page|Help for Login Page]]
  * Project Pages
- ** [[Projects index|Help for Project Pages]]
- ** [[Project page|Help for Project Summary Page]]
+  * [[Projects index|Help for Project Pages]]
+  * [[Project page|Help for Project Summary Page]]
  * [[Experiment Page and panels|Help for Experiment Pages]]
 * Other Material
  * [[Projects Site|http://materialscommons.org]]
