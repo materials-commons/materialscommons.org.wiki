@@ -42,6 +42,8 @@ The details of this page
 
 ![Project page Banner tab bar](images/help/projects/ProjectPageBanner6.png)
 
+## Create a New Experiment
+
 ![Project page Banner tab bar](images/help/projects/ProjectPageCreateExperimentFilled.png)
 
 ![Project page with experiment card](images/help/projects/ProjectPageCreateExperimentResults.png)
