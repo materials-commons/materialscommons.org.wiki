@@ -2,11 +2,11 @@ Table of Contents
 * [[Home]]
 * [[Overview|Overview]]
 * [[Help]]
- * [[Login Page|Help for Login Page]]
- * Project Pages
-  * [[Projects index|Help for Project Pages]]
-  * [[Project page|Help for Project Summary Page]]
- * [[Experiment Page and panels|Help for Experiment Pages]]
+* * [[Login Page|Help for Login Page]]
+* * Project Pages
+* * * [[Projects index|Help for Project Pages]]
+* * * [[Project page|Help for Project Summary Page]]
+* * [[Experiment Page and panels|Help for Experiment Pages]]
 * Other Material
- * [[Projects Site|http://materialscommons.org]]
- * [[Public Data Site|http://materialscommons.org/mcpub]]
+* * [[Projects Site|http://materialscommons.org]]
+* * [[Public Data Site|http://materialscommons.org/mcpub]]
