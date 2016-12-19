@@ -10,6 +10,8 @@ If you set a default project, using the User Actions pull down menu, as describe
 
 The other actions that you can take on the Projects page are to (1) create a project and (2) search projects.
 
+### Create a new Project
+
 To create a new project, click on the Create Project button. A Create Project panel will appear, as shown in this screenshot:
 
 ![Create Project popup panel](images/help/projects/CreateProjectPanel.png)
