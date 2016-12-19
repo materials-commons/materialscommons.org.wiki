@@ -54,12 +54,18 @@ On the right side of the banner is the User Action pull down menu (which we enco
 
 On the projects list page, to the right of the "Project Description" label field is a set of radio buttons that filter Experiments by activity state. When we look at details panel of the Experiment page, you will see that an Experiment can be in one of three states: Active, Completed, or On Hold. By default, you are viewing only those Experiments that are active. To view Experiments in other states, click the corresponding radio button.
 
-![Project page Banner tab bar](images/help/projects/ProjectPageBanner6.png)
-
-
+Finally there is the Create New Experiment button which we will cover in the next section.
 
 ## Create a New Experiment
 
-![Project page Banner tab bar](images/help/projects/ProjectPageCreateExperimentFilled.png)
+The Create New Experiment button (at the top of the actual project page) will do just that.
+
+![Project page Create New Experiment button](images/help/projects/ProjectPageBanner6.png)
+
+When you click the Create New Experiment button, you will see the Create Experiment Dialog. 
+
+![Project page New Experiment dialog](images/help/projects/ProjectPageCreateExperimentFilled.png)
+
+Herein, you set the title and description of the new experiment, as only the title is required (the description being optional) the other values for the Experiment are set in the Experiment page itself, which is discussed in the section on the [[Experiment Page|Help for Experiment Pages]].
 
 ![Project page with experiment card](images/help/projects/ProjectPageCreateExperimentResults.png)
