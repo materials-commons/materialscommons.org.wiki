@@ -9,7 +9,7 @@ _Quick links,_
 * _How do I [reset my password](Help-for-Login-Page#reset-password)?_
 * _How do I [delete my account](Help-for-Login-Page#delete-account)?_
 * _How do I [create a new Project](Help-for-Project-Pages#create-a-new-project)?_
-* _How do I [create a new Experiment within my Project](Help-for-Project-Pages#create-a-new-experiment)?_
+* _How do I [create a new Experiment](Help-for-Project-Pages#create-a-new-experiment) within my Project?_
 
 
 
