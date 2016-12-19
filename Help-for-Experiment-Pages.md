@@ -1,6 +1,6 @@
 # Experiment Page
 
-![Experiment page landing view](images/help/projects/ExperimentLandingPage.png)
+![Experiment page landing view](images/help/experiments/ExperimentLandingPage.png)
 
 ## Experiment - Details page
 
