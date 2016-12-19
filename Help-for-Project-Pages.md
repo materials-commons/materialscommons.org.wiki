@@ -69,3 +69,5 @@ When you click the Create New Experiment button, you will see the Create Experim
 Herein, you set the title and description of the new experiment, as only the title is required (the description being optional) the other values for the Experiment are set in the Experiment page itself, which is discussed in the section on the [[Experiment Page|Help for Experiment Pages]].
 
 ![Project page with experiment card](images/help/projects/ProjectPageCreateExperimentResults.png)
+
+Once created, the experiment appears in the "experiment card" display in the Project page.  
