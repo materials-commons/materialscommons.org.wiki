@@ -58,11 +58,16 @@ The process of creating a dataset will be documented soon...
 
 ![Samples Panel image](images/help/experiments/ExperimentSamplesPanel1.png)
 
+This panel list all the samples associated with the experiment. You can click on any sample in the list to see the timeline of the processes that have affected the sample. 
+
 ## Files Panel
 
 ![Files Panel image](images/help/experiments/ExperimentFilesPanel1.png)
+
+This panel lists all the files associated with experiment. Click on any file's link in the table to see the details associated with the file. The file is also rendered in a thumbnail image if it is at all visualizable.
 
 ## Workflow Panel
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanel1.png)
 
+This panel supports the creation, review, editing, and manipulation of workflows: action or measurement process diagrams showing the transformation or measurement of sample during the experiment.
