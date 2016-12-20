@@ -28,7 +28,9 @@ Create a new task by clicking the Add Task button. Delete a task by clicking the
 
 A task can be flagged (the flag icon), marked for notice (the star icon), or marked as done (the checkbox). The 'hamber' icon on the left end of the task card supports re-ordering of the tasks; click-hold on the icon and drag the task card to it's new position in the list, releasing the mouse to 'drop' the card in place.
 
-Tasks that are flagged, starred, or marked done can be used to filter which tasks are viewed. By default the tasks viewed in the list are all those marked as not done. By default tasks marked as done are not show in the list. By clicking on the checkbox 
+Tasks that are flagged, starred, or marked done can be used to filter which tasks are viewed. By default the tasks viewed in the list are all those marked as not done. By default tasks marked as done are not show in the list. 
+
+The task list can be filtered by clicking the icons in the 'Filter By: ' icons in the task-list banner. Clicking the star icon, means that the filter will be on showing the tasks that have been starred. Clicking the flag icon shows the tasks that have been flagged. If both start and flag are clicked the the list shows cards with either a flag, a star, or both. Clicking the checkbox icon shows the (normally hidden) tasks that have been checked as done, while hiding the (normally visible) undone tasks. The start and flag filters will filter either the done or the un-done list.
 
 ## Notes Panel
 
