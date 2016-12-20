@@ -42,9 +42,17 @@ In the Notes Panel, you enter documenting notes for the experiment. These are fr
 
 The Quick Tasks button, pops up a add task panel to add a task to the [[Tasks|Help-for-Experiment-Pages#tasks-panel]] Panel, as above.
 
+Currently there is no way to delete a note.
+
 ## Datasets Panel
 
 ![Datasets Panel image](images/help/experiments/ExperimentDatasetsPanel1.png)
+
+This panel allows you to create a dataset for publication. A dataset is intended to embody the parts of the experiment and it's accompanying data and documentation that are of interest in the context of publication (or pre-publication) for public viewing. A published dataset is made part of the Materials Commons public data site. 
+
+A dataset is a collection of parts of the experiment, and it can include processes (see workflow, below), samples, and files. But it can be limit to only part of the experiment, allowing you to select the processes, samples, and files that are included. By default when you select a process for addition to the dataset all the files, samples, and other processes associated with the that (selected) process are also included. Individual process, files and samples can then be deleted from the dataset.
+
+The process of creating a dataset will be documented soon...
 
 ## Samples Panel
 
