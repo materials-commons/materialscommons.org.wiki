@@ -10,6 +10,8 @@ Before covering the [[Detail Panel|Help-for-Experiment-Pages#detail-panel]], see
 
 These controls each select the indicated panel (discussed below): [[Details|Help-for-Experiment-Pages#detail-panel]], [[Tasks|Help-for-Experiment-Pages#tasks-panel]], [[Notes|Help-for-Experiment-Pages#notes-panel]], [[Datasets|Help-for-Experiment-Pages#datasets-panel]], [[Samples|Help-for-Experiment-Pages#samples-panel]], [[Files|Help-for-Experiment-Pages#files-panel]], and [[Workflow|Help-for-Experiment-Pages#workflow-panel]]. Click on the control button to see the panel. We will talk about the panels in order, starting with the Detail panel, in the next section.
 
+A general comment about saving changes in the UI for this site: if you do not see a save or enter button, then the changes are saved automatically as you type. So, in general, type or click the checkbox or radio button and the changes are saved as indicated by the UI.
+
 ## Detail Panel
 
 At this panel, shown [[above|Help-for-Experiment-Pages]], you can set the details of the experiment: state, title, and description. You can also add one or more pieces of additional metadata: goal(s), collaborator(s), funding source(s), working paper(s), publication(s) and citation(s). And, finally, in addition, you can annotate the experiment with Notes using the Note edit panel. All of the fields, except the experiment-state radio buttons are standard text-input forms. The experiment-data "buttons" (for example '+ ADD GOAL') will add the form for the indicated item, and you simple type the information. The backing data is updated as you type - there is no need to take any additional action (there is no "Enter" or "Submit" button, it is not needed).
@@ -19,6 +21,14 @@ The experiment state radio button, where it says Active Completed and On Hold, s
 ## Tasks Panel
 
 ![Tasks Panel image](images/help/experiments/ExperimentTasksPanel.png)
+
+In this panel, you can define experiment tasks to annotate tasks performed, and track tasks needed. Actions that are not directly part of a [[Workflow|Help-for-Experiment-Pages#workflow-panel]], but (never the less) need to be articulated are candidates for these annotations. Each task has a title and notes. A task can also also have an associated template; and there are several task attributes that effect how tasks are show and filtered for selection in viewing. You see the title by typing in the space where "Untitled Task..." appears. There is no need to save what you type, it is automatically saved as you type. For the notes associated with the task, you just type in the notes space; anything typed in the notes space is also automatically saved. 
+
+Create a new task by clicking the Add Task button. Delete a task by clicking the red X in the task 'card' in the task list.
+
+A task can be flagged (the flag icon), marked for notice (the star icon), or marked as done (the checkbox). The 'hamber' icon on the left end of the task card supports re-ordering of the tasks; click-hold on the icon and drag the task card to it's new position in the list, releasing the mouse to 'drop' the card in place.
+
+Tasks that are flagged, starred, or marked done can be used to filter which tasks are viewed. By default the tasks viewed in the list are all those marked as not done. By default tasks marked as done are not show in the list. By clicking on the checkbox 
 
 ## Notes Panel
 
