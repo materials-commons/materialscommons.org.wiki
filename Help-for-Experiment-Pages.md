@@ -4,7 +4,7 @@ When you create a new experiment you are brought to the experiment page, details
 
 ![Experiment page landing view](images/help/experiments/ExperimentLandingPage.png)
 
-Before covering the [[Detail Panel|Help-for-Project-Summary-Page#detail-panel]]. 
+Before covering the [[Detail Panel|Help-for-Experiment-Pages#detail-panel]]. 
 
 ## Detail Panel
 
