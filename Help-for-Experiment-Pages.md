@@ -8,7 +8,7 @@ Before covering the [[Detail Panel|Help-for-Experiment-Pages#detail-panel]], see
 
 ![The Experiment Control Panel](images/help/experiments/ExperimentControlPanel.png)
 
-These controls each select the indicated panel (discussed below): [[Details|Help-for-Experiment-Pages#detail-panel]], Tasks, Notes, Datasets, Samples, Files, and Workflow. Click on the control button to see the panel. We will talk about the panels in order, starting with the Detail panel, in the next section.
+These controls each select the indicated panel (discussed below): [[Details|Help-for-Experiment-Pages#detail-panel]], [[Tasks|Help-for-Experiment-Pages#tasks-panel]], [[Notes|Help-for-Experiment-Pages#notes-panel]], [[Datasets|Help-for-Experiment-Pages#datasets-panel]], [[Samples|Help-for-Experiment-Pages#samples-panel]], [[Files|Help-for-Experiment-Pages#files-panel]], and [[Workflow|Help-for-Experiment-Pages#workflow-panel]]. Click on the control button to see the panel. We will talk about the panels in order, starting with the Detail panel, in the next section.
 
 ## Detail Panel
 
