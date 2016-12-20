@@ -22,10 +22,21 @@ The experiment state radio button, where it says Active Completed and On Hold, s
 
 ## Notes Panel
 
+![Notes Panel image](images/help/experiments/ExperimentNotesPanel.png)
+
 ## Datasets Panel
+
+![Datasets Panel image](images/help/experiments/ExperimentDatasetsPanel.png)
 
 ## Samples Panel
 
+![Samples Panel image](images/help/experiments/ExperimentSamplesPanel.png)
+
 ## Files Panel
 
+![Files Panel image](images/help/experiments/ExperimentFilesPanel.png)
+
 ## Workflow Panel
+
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanel.png)
+
