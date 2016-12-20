@@ -1,8 +1,12 @@
 # Experiment Page
 
+When you create a new experiment you are brought to the experiment page, details details:
+
 ![Experiment page landing view](images/help/experiments/ExperimentLandingPage.png)
 
-## Experiment - Details page
+At this panel, you can set the details of the experiment: state, title, and description. You can also add one or more pieces of additional metadata: goal(s), collaborator(s), funding source(s), working paper(s), publication(s) and citation(s). And, finally, in addition, you can annotate the experiment with Notes using the Note edit panel. All of the fields, except the experiment-state radio buttons are standard text-input forms. The experiment-data "buttons" (for example '+ ADD GOAL') will add the form for the indicated item, and you simple type the information. The backing data is updated as you type - there is no need to take any additional action (there is no "Enter" or "Submit" button, it is not needed).
+
+The experiment state radio button, where it says Active Completed and On Hold, sets the state of the experiment. This setting determines which list the experiment appears in on the project's [[Project Summary Page|Help for Project Summary]].
 
 ## Experiment - Tasks page
 
