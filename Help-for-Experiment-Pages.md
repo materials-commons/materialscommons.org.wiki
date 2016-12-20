@@ -32,6 +32,8 @@ Tasks that are flagged, starred, or marked done can be used to filter which task
 
 The task list can be filtered by clicking the icons in the 'Filter By: ' icons in the task-list banner. Clicking the star icon, means that the filter will be on showing the tasks that have been starred. Clicking the flag icon shows the tasks that have been flagged. If both start and flag are clicked the the list shows cards with either a flag, a star, or both. Clicking the checkbox icon shows the (normally hidden) tasks that have been checked as done, while hiding the (normally visible) undone tasks. The start and flag filters will filter either the done or the un-done list.
 
+Clicking the Quick Note button will pop up a note entry panel, through which you can create an experiment note which is added to the Notes Panel.
+
 ## Notes Panel
 
 ![Notes Panel image](images/help/experiments/ExperimentNotesPanel.png)
