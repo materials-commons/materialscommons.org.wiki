@@ -8,5 +8,3 @@ Materials Commons is ...
 * A Collaborative workspace - multiple researchers on a project interact through experiment records, notes, workflow descriptions, and publication
 
 To learn more: see the [[Overview]] page.
-
-_* Work supported by US DoE, Office of Basic Energy Sciences, Division of Materal Sciences and Engineering, under Award #DE-SC0008637 as part of the Center for PRedictive Integrated Structural Materals Science, the PRISMS Center, at the University of Michigan._
