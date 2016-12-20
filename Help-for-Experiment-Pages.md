@@ -16,14 +16,14 @@ At this panel, you can set the details of the experiment: state, title, and desc
 
 The experiment state radio button, where it says Active Completed and On Hold, sets the state of the experiment. This setting determines which list the experiment appears in on the project's [[Project Summary Page|Help for Project Summary Page]].
 
-## Experiment - Tasks page
+## Tasks Panel
 
-## Experiment - Notes page
+## Notes Panel
 
-## Experiment - Datasets page
+## Datasets Panel
 
-## Experiment - Samples page
+## Samples Panel
 
-## Experiment - Files page
+## Files Panel
 
-## Experiment - Workflow page
+## Workflow Panel
