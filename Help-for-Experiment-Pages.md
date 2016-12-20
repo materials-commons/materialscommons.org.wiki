@@ -38,6 +38,10 @@ Clicking the Quick Note button will pop up a note entry panel, through which you
 
 ![Notes Panel image](images/help/experiments/ExperimentNotesPanel.png)
 
+In the Notes Panel, you enter documenting notes for the experiment. These are free-form, formatted notes. Each note is editable in a flexible editor panel. When you create a new note (with the Add Note button) it will be added to the end of the list. Notes can be reordered by click-drag-drop within the list.
+
+The Quick Tasks button, pops up a add task panel to add a task to the [[Tasks|Help-for-Experiment-Pages#tasks-panel]] Panel, as above.
+
 ## Datasets Panel
 
 ![Datasets Panel image](images/help/experiments/ExperimentDatasetsPanel1.png)
