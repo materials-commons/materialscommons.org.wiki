@@ -18,6 +18,8 @@ The experiment state radio button, where it says Active Completed and On Hold, s
 
 ## Tasks Panel
 
+![Tasks Panel image](images/help/experiments/ExperimentTasksPanel.png)
+
 ## Notes Panel
 
 ## Datasets Panel
