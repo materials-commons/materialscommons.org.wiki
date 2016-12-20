@@ -1,6 +1,6 @@
 # Experiment Page
 
-When you create a new experiment you are brought to the experiment page, details details:
+When you create a new experiment you are brought to the experiment page, details panel:
 
 ![Experiment page landing view](images/help/experiments/ExperimentLandingPage.png)
 
