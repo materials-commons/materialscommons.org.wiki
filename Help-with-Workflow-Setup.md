@@ -22,6 +22,9 @@ Then to set the composition of the samples in this Create Samples process, scrol
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowSampleComposition.png)
 
+This results in a display of the Create Samples process on the network or in the process outline. The Network view is shown here.
+
+You can also create samples using the Samples section of the experiment. NOTE: currently, this only works in the experiment’s sample page (known bug). With the experiment open, click on Samples (1) and then on ‘+ NEW SAMPLE’ (2) and this will open the new sample panel (popup)
 
 
 ## How Do I Augment or Modify a Workflow?
