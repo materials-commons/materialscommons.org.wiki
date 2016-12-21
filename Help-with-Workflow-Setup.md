@@ -36,8 +36,9 @@ For the Sample (or Samples) that you set up, you will now create a number of pro
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowFullNetwork.png)
 
-
+The workflow can also be viewed as an outline, by clicking on the outline icon ![Image of Icon](images/help/experiments/ExperimentOutlineIcon.png) just above the Process Categories list. A screenshot of the outline view was shown at the beginning of this page.
 
 ## How Do I Augment or Modify a Workflow?
+
 
 ## How Do I Publish a Workflow?
