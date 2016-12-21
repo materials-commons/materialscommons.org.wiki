@@ -14,7 +14,9 @@ When you set up a new Experiment, the workflow is (initially) empty. You initial
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanel1A.png)
 
-For a material sample, you select the Create Sample process, which represents the manufacture, acquisition, and allocation of a particular sample to the experimental process. Click on 'Create Samples +' to open the list, and then scroll down and click on the Create Samples process to bring up the dialog for the process: shown here filled out for single sample of an Aluminum Alloy
+For a material sample, you select the Create Sample process, which represents the manufacture, acquisition, and allocation of a particular sample to the experimental process. Click on 'Create Samples +' to open the list, and then scroll down and click on the Create Samples process to bring up the dialog for the process: shown here being filled out for single sample of a Magnesium Alloy, a sample of manufactured WE43:
+
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowCreateSample.png)
 
 
 ## How Do I Augment or Modify a Workflow?
