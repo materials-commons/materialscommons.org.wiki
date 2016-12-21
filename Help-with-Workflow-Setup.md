@@ -10,8 +10,11 @@ In the Materials Commons project site, the 'process' part of an Experiment is re
 
 ## How Do I Set Up a Workflow?
 
-![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanel1.png)
+When you set up a new Experiment, the workflow is (initially) empty. 
 
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanel1A.png)
+
+Each workflow will start with one (or more) Create Sample process. 
 
 ## How Do I Augment or Modify a Workflow?
 
