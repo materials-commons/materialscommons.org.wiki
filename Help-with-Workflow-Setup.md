@@ -10,11 +10,12 @@ In the Materials Commons project site, the 'process' part of an Experiment is re
 
 ## How Do I Set Up a Workflow?
 
-When you set up a new Experiment, the workflow is (initially) empty. 
+When you set up a new Experiment, the workflow is (initially) empty. You initialize a workflow by selecting one of the Create Samples processes. 
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanel1A.png)
 
-Each workflow will start with one (or more) Create Sample process. 
+For a material sample, you select the Create Sample process, which represents the manufacture, acquisition, and allocation of a particular sample to the experimental process. Click on 'Create Samples +' to open the list, and then scroll down and click on the Create Samples process to bring up the dialog for the process: shown here filled out for single sample of an Aluminum Alloy
+
 
 ## How Do I Augment or Modify a Workflow?
 
