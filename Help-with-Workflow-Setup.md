@@ -18,6 +18,8 @@ For a material sample, you select the Create Sample process, which represents th
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowCreateSample.png)
 
+Then to set the composition of the samples in this Create Samples process, scroll down to the Composition Property interface, 
+
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowSampleComposition.png)
 
 
