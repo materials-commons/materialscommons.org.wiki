@@ -14,6 +14,8 @@ When you set up a new Experiment, the workflow is (initially) empty. You initial
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanel1A.png)
 
+### Set up one or more Samples
+
 For a material sample, you select the Create Sample process, which represents the manufacture, acquisition, and allocation of a particular sample to the experimental process. Click on 'Create Samples +' to open the list, and then scroll down and click on the Create Samples process to bring up the dialog for the process: shown here being filled out for single sample of a Magnesium Alloy, a sample of manufactured WE43:
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowCreateSample.png)
@@ -24,7 +26,16 @@ Then to set the composition of the samples in this Create Samples process, scrol
 
 This results in a display of the Create Samples process on the network or in the process outline. The Network view is shown here.
 
-You can also create samples using the Samples section of the experiment. NOTE: currently, this only works in the experiment’s sample page (known bug). With the experiment open, click on Samples (1) and then on ‘+ NEW SAMPLE’ (2) and this will open the new sample panel (popup)
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowSampleNetwork.png)
+
+You can also create samples using the Samples section of the experiment. NOTE: currently, this only works in the experiment’s sample page (known bug). With the experiment open, click on Samples (1) and then on ‘+ NEW SAMPLE’ (2) and this will open the same new sample popup panel as in the case above.
+
+### Add the steps of processing and Measurement
+
+For the Sample (or Samples) that you set up, you will now create a number of processing and measurement steps. Processing steps for material samples are usually Transformations. For example, if your sample is to be subjected to low cycle fatigue, you would click on the 'Transformation +' process category button and select the Low Cycle Fatigue process. After filling in the parameters for that process, you would click the Add Sample button in the dialog for the process and select the WE43-Sample01 associated with the Create Samples process. This will add that sample as input to the Low Cycle Fatigue process; the output of that process will be a new version of the sample WE43-Sample01. Further supposing that we wanted to make a Scanning Electronic Microscope probe of both the original sample and the fatigued sample, then you would cycle through the following steps for both Samples: open the 'Measurement +' list, select the SEM process, fill in the parameters of that process, and add (as an input sample to that process) the output sample from the appropriate process step (either Create Samples, or Low Cycle Fatigue). The resulting graph will look something like this (you can reposition the nodes by clicking on then and dragging them):
+
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowFullNetwork.png)
+
 
 
 ## How Do I Augment or Modify a Workflow?
