@@ -3,6 +3,8 @@ The help pages are divided into three major sections:
 * Help for the Project Pages, the [[Projects Index Page|Help-for-Projects-Index-Page]] for creating a new project, searching among projects and opening a project. And the [[Project Summary Page|Help-for-Project-Summary-Page]] for changing project status, creating a new experiment, and selecting an existing experiment.
 * Help for the [[Experiment Page|Help for Experiment Pages]]: actions that you can take within the experiment display (page and panels) that effect the Experiment or its parts: [[Details|Help-for-Experiment-Pages#detail-panel]], [[Tasks|Help-for-Experiment-Pages#tasks-panel]], [[Notes|Help-for-Experiment-Pages#notes-panel]], [[Datasets|Help-for-Experiment-Pages#datasets-panel]], [[Samples|Help-for-Experiment-Pages#samples-panel]], [[Files|Help-for-Experiment-Pages#files-panel]], and [[Workflow|Help-for-Experiment-Pages#workflow-panel]].
 
+For additional help, use the Materials commons help email: help@materialcommons.org .
+
 _Quick links,_
 * _How do I [log in](Help-for-Login-Page#login-page)?_
 * _How do I [register](Help-for-Login-Page#register-new-account) for an account?_
