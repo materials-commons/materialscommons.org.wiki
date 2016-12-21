@@ -70,4 +70,4 @@ This panel lists all the files associated with experiment. Click on any file's l
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanel1.png)
 
-This panel supports the creation, review, editing, and manipulation of workflows: action or measurement process diagrams showing the transformation or measurement of sample during the experiment.
+This panel supports the creation, review, editing, and manipulation of workflows: action or measurement process diagrams showing the transformation or measurement of sample during the experiment. The detail of setting up and using a workflow are covered in a [[separate page|Help-with-Workflow-Setup]].
