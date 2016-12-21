@@ -40,5 +40,3 @@ The workflow can also be viewed as an outline, by clicking on the outline icon !
 
 ## How Do I Augment or Modify a Workflow?
 
-
-## How Do I Publish a Workflow?
