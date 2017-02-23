@@ -1,5 +1,7 @@
 # Experiment Page - Panels
 
+In this wiki page we cover the panels of the Experiment Page: [[Details Panel|Help for Other Panels on Experiment Page#detail-panel]], [[Tasks Panel|Help for Other Panels on Experiment Page#tasks-panel]], [[Notes Panel|Help for Other Panels on Experiment Page#notes-panel]], [[Datasets Panel|Help for Other Panels on Experiment Page#datasets-panel]], [[Samples Panel|Help for Other Panels on Experiment Page#samples-panel]], [[Files Panel|Help for Other Panels on Experiment Page#files-panel]], and the Workflow Panel. Details of the [[Workflow Panel|Help for Workflow Panel]], are a little more complex and are covered on the separate page indicated.
+
 ## Detail Panel
 
 ![Experiment page landing view](images/help/experiments/ExperimentLandingPage.png)
