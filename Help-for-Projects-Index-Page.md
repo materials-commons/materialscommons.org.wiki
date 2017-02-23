@@ -20,6 +20,6 @@ To create a new project, fill in the required Name and (optional) Description an
 
 ![Projects Site Main Page with new project](images/help/projects/ProjectsMainPageDemoProject.png)
 
-Each project card indicates a summary count of the Experiments ( ![Experiments count icon](images/help/projects/ProjectExperiments.png) ), Samples ( ![Sample count icon](images/help/projects/ProjectSamples.png) ), Files ( ![File count icon](images/help/projects/ProjectFiles.png) ), and Workflows ( ![Workflow count icon](images/help/projects/ProjectWorkflows.png) ). These artifacts will discussed in more detail in the section on the [[Experiment Pages|Help-for-Experiment-Pages]]
+Each project card indicates a summary count of the Experiments ( ![Experiments count icon](images/help/projects/ProjectExperiments.png) ), Samples ( ![Sample count icon](images/help/projects/ProjectSamples.png) ), Files ( ![File count icon](images/help/projects/ProjectFiles.png) ), and Workflows ( ![Workflow count icon](images/help/projects/ProjectWorkflows.png) ). These artifacts will discussed in more detail in the section on the [[Experiment Pages|Help for Experiment Page]]
 
 When you click on the Project card, this opens a Project Page for the project.
