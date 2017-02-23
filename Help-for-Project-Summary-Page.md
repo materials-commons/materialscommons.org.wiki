@@ -24,7 +24,7 @@ The "switch" button is a short-cut to switch to another project. It takes you to
 
 ![Project page Banner right side](images/help/projects/ProjectPageBanner4.png)
 
-On the right side of the banner is the User Action pull down menu (which we encountered in the help on the login page), and the Quickbar. In the Quickbar you can jump to the summary view of each project sample and the actions that have affected it. 
+On the right side of the banner is the User Action pull down menu (which we encountered in the help on the login page), and a link to report issues. When you click on the link to report issues, your default mail application should open with a message addressed to help@materialcommons.org. Use this to report any problems that you are having. Please try to be as detail as possible about what you were doing at the time, what went wrong, and what you expected to happen instead. Obviously, if your message says something like "it dosn't work", we can't be of much help.
 
 ![Project page Banner experiment list filters](images/help/projects/ProjectPageBanner5.png)
 
