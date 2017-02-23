@@ -58,7 +58,7 @@ The workflow can also be viewed as an outline, by clicking on the outline icon !
 
 ## How Do I Augment or Modify a Workflow?
 
-The "nodes" in the workflow graph (and lines in the workflow outline), which represent the process steps, are clickable. When you click on the Process node (of outline entry) a version of the original parameter dialog will open and you can set/reset any of the values of those parameters.
+The "nodes" in the workflow graph (and in the workflow outline), which represent the process steps, are clickable. In the outline, you click on the Details line in the Process node outline entry, and (as show above, in the case of the Create Samples Process) in the graph view, you right-click on node and select Show Details. when you do this a version of the original parameter dialog will open and you can set/reset any of the values of those parameters. Click Done when finished.
 
 In addition, you can delete nodes from the graph. Current only "leaf" nodes can be deleted; that is nodes with now "outgoing" arrows. To delete an node that is not a leaf node, delete the outermost leaf node, by chaining through the arrows in the graph until you come to a node that has no outbound arrow. That node can be deleted, and then you repeat that process until the node you want to delete is a leaf node.
 
