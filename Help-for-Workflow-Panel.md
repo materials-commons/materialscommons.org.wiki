@@ -38,9 +38,13 @@ Once you have creates any process, you can edit it's settings by right-clicking 
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowAddSamples5.png)
 
-Click on that and the process details popup returns, shown here with the new name filled in. Click Done (with of without changes) and the Process names, setup information and properties are set to the new values if you made changes (and the old values otherwise).
+Click on that and the process details popup returns, shown here with the new name filled in. Click Done (with of without changes) and the Process names, setup information and properties are set to the new values if you made changes (and the old values otherwise)...
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowAddSamples6.png)
+
+which in this case, results in a change to the name of the Process, show here.
+
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowAddSamples7.png)
 
 You can also create samples using the Samples section of the experiment. NOTE: currently, this only works in the experiment’s sample page (known bug). With the experiment open, in the left side (e.g. Experiment's) control bar, click on Samples (1) and then on ‘+ NEW SAMPLE’ (2) and this will open the same new sample popup panel as in the case above.
 
