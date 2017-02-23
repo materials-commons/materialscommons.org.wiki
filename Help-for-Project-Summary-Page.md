@@ -50,4 +50,4 @@ Once created, the experiment appears in the "experiment card" display in the Pro
 
 ![Project page with experiment card](images/help/projects/ProjectExperimentCardAnnotated.png)
 
-Clicking on the Experiment card takes you to the [[Experiment Page|Help for Experiment Pages]].
+Clicking on the Experiment card takes you to the [[Experiment Page|Help for Experiment Page]].
