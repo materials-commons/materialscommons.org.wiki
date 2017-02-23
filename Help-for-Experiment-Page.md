@@ -10,6 +10,6 @@ Before covering details of those panels, lets look at the other parts of the pag
 
 These controls each select the indicated panel: [[Details|Help for Other Panels on Experiment Page#detail-panel]], [[Tasks|Help for Other Panels on Experiment Page#tasks-panel]], [[Notes|Help for Other Panels on Experiment Page#notes-panel]], [[Datasets|Help for Other Panels on Experiment Page#datasets-panel]], [[Samples|Help for Other Panels on Experiment Page#samples-panel]], [[Files|Help for Other Panels on Experiment Page#files-panel]], and [[Workflow|Help for Workflow Panel]]. Click on the control button to see the panel.
 
-The main panel that you will use for collecting experiment data and for creating experiment meta-data will be the [Workflow|Help for Workflow Panel]]. 
+The main panel that you will use for collecting experiment data and for creating experiment meta-data will be the [[Workflow|Help for Workflow Panel]]. 
 
 A general comment about saving changes in the UI for this site: if you do not see a save or enter button, then the changes are saved automatically as you type. So, in general, type or click the checkbox or radio button and the changes are saved as indicated by the UI.
