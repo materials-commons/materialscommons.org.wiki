@@ -6,8 +6,10 @@ Table of Contents
  * Project Pages
     * [[Projects Index Page|Help-for-Projects-Index-Page]]
     * [[Project page|Help for Project Summary Page]]
- * [[Experiment Page|Help for Experiment Pages]]
-    * [[Workflow Panel|Help with Workflow Setup]]
+ * Experiment Page and Panels
+    * [[Experiment Page|Help for Experiment Page]]
+    * [[Workflow Panel|Help for Workflow Panel]]
+    * [[Other Panels|Help for Other Panels on Experiment Page]]
 * Other Material
  * [[Materials Commons' Projects Site|http://materialscommons.org]]
  * [[Materials Commons' Public Data Site|http://materialscommons.org/mcpub]]
