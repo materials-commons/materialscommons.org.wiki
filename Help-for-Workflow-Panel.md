@@ -10,25 +10,39 @@ In the Materials Commons project site, the 'process' part of an Experiment is re
 
 ## How Do I Set Up a Workflow?
 
-When you set up a new Experiment, the workflow is (initially) empty. You initialize a workflow by selecting one of the Create Samples processes. In this example, we choose the simplest such, the process called 'Create Samples'.
-
-![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanel1A.png)
+When you set up a new Experiment, the workflow is (initially) empty. You initialize a workflow by selecting one of the Create Samples processes. In this example, we choose the simplest such, the process called 'Create Samples'. 
 
 ### Set up one or more Samples
 
-For a material sample, you select the Create Sample process, which represents the manufacture, acquisition, and allocation of a particular sample to the experimental process. Click on 'Create Samples +' to open the list, and then scroll down and click on the Create Samples process to bring up the dialog for the process: shown here being filled out for single sample of a Magnesium Alloy, a sample of manufactured WE43:
+For a material sample, you select the Create Sample process, which represents the manufacture, acquisition, and allocation of a particular sample to the experimental process. As shown below, click on '+ ADD' in the Workflow Control Bar; then select "ADD NEW PROCESS" from the options popup (not shown). Then click "CREATE SAMPLES" in the resulting Process Selection popup.  
 
-![Workflow Panel image](images/help/experiments/ExperimentWorkflowCreateSample.png)
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowAddSamples1.png)
+
+When the Process Selection CREATE SAMPLES options expands, select CREATE SAMPLES, shown below.
+
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowAddSamples2.png)
+
+This results in the Create Samples details popup, shown below. As shown, type the name(s) of the sample(s) that you which to create, hitting Return between names to expose a new slot. Not that the names will automatically reorder in alpha-numeric ordering. Optionally, you can set the setup properties of the samples: Manufacture name, Production Method, Manufacture Date, and Supplier name.
+
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowAddSamples3.png)
 
 Then to set the composition of the samples in this Create Samples process, scroll down to the Composition Property interface, 
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowSampleComposition.png)
 
-This results in a display of the Create Samples process on the network or in the process outline. The Network view is shown here.
+This results in a display of the Create Samples process on the network or in the process outline. The Network view is shown here: a one-node network.
 
-![Workflow Panel image](images/help/experiments/ExperimentWorkflowSampleNetwork.png)
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowAddSamples4.png)
 
-You can also create samples using the Samples section of the experiment. NOTE: currently, this only works in the experiment’s sample page (known bug). With the experiment open, click on Samples (1) and then on ‘+ NEW SAMPLE’ (2) and this will open the same new sample popup panel as in the case above.
+Once you have creates any process, you can edit it's settings by right-clicking on the Process node. We illustrate this by changing the name of the Process node that we just created. Right-click on the "Create Samples" node and you will see a "Show Details" action button...
+
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowAddSamples5.png)
+
+Click on that and the process details popup returns, shown here with the new name filled in. Click Done (with of without changes) and the Process names, setup information and properties are set to the new values if you made changes (and the old values otherwise).
+
+![Workflow Panel image](images/help/experiments/ExperimentWorkflowAddSamples6.png)
+
+You can also create samples using the Samples section of the experiment. NOTE: currently, this only works in the experiment’s sample page (known bug). With the experiment open, in the left side (e.g. Experiment's) control bar, click on Samples (1) and then on ‘+ NEW SAMPLE’ (2) and this will open the same new sample popup panel as in the case above.
 
 ### Add the steps of processing and Measurement
 
