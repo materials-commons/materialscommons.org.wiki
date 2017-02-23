@@ -10,6 +10,6 @@ Table of Contents
     * [[Experiment Page|Help for Experiment Page]]
     * [[Workflow Panel|Help for Workflow Panel]]
     * [[Other Panels|Help for Other Panels on Experiment Page]]
-* Other Material
+* Other Material (External)
  * [[Materials Commons' Projects Site|http://materialscommons.org]]
  * [[Materials Commons' Public Data Site|http://materialscommons.org/mcpub]]
