@@ -6,7 +6,7 @@ When you create a new experiment you are brought to the experiment page, details
 
 Before covering the [[Detail Panel|Help-for-Experiment-Pages#detail-panel]], seen here, lets look at the other parts of the page. The two control-and-status bars at the top of the page, are project-related and were discussed in detail on the [[Project Summary Page|Help for Project Summary Page]]. The only new control bar is the one on the side:
 
-![The Experiment Control Panel](images/help/experiments/ExperimentControlPanel.png)
+![The Experiment Control Panel >](images/help/experiments/ExperimentControlPanel.png)
 
 These controls each select the indicated panel (discussed below): [[Details|Help-for-Experiment-Pages#detail-panel]], [[Tasks|Help-for-Experiment-Pages#tasks-panel]], [[Notes|Help-for-Experiment-Pages#notes-panel]], [[Datasets|Help-for-Experiment-Pages#datasets-panel]], [[Samples|Help-for-Experiment-Pages#samples-panel]], [[Files|Help-for-Experiment-Pages#files-panel]], and [[Workflow|Help-for-Experiment-Pages#workflow-panel]]. Click on the control button to see the panel. We will talk about the panels in order, starting with the Detail panel, in the next section.
 
