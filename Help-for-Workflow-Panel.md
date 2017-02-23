@@ -4,13 +4,13 @@ First you will see a brief tutorial on how to set up a workflow. This is followe
 
 ## What is a Workflow in Materials Commons?
 
-In the Materials Commons project site, the 'process' part of an Experiment is represented as a workflow diagram and outline. Processes descriptions are created (using Templates) that embody 'things do to, or with, a sample'. In laboratory experiments, the Sample is a manufactured or created material artifact originating in a 'Create Sample' process which then undergoes an series of measurements (e.g. Scanning Electronic Microscope) and/or transformations (e.g. Low Cycle Fatigue) which are recorded as process steps. During these processes various descriptive data (settings, parameters and results) are collected and recorded. In computational simulations the 'samples' are material models add they also undergo computational steps that correspond (at least metaphorically) to transformations and measurements. The workflow can be represented in a graph or outline as a series of process steps linked by the sample(s) that those processes interact with over time. In the context of an experiment multiple workflow 'tracks' can be represented as different top-level entries in the outline: 
+In the Materials Commons project site, the 'process' part of an Experiment is represented as a workflow diagram and outline. Processes descriptions are created (using Templates) that embody 'things do to, or with, a sample'. In laboratory experiments, the Sample is a manufactured or created material artifact originating in a 'Create Sample' process which then undergoes an series of measurements (e.g. Scanning Electronic Microscope) and/or transformations (e.g. Low Cycle Fatigue) which are recorded as process steps. During these processes various descriptive data (settings, parameters and results) are collected and recorded. In computational simulations the 'samples' are material models and they also undergo computational steps that correspond (at least metaphorically) to transformations and measurements. The workflow can be represented in a graph or outline as a series of process steps linked by the sample(s) that those processes interact with over time. In the context of an experiment multiple workflow 'tracks' can be represented as different top-level entries in the outline: 
 
 ![Image of Workflow Panel showing an outline with several 'tracks'](images/help/experiments/ExperimentWorkflowFullOutline.png)
 
 ## How Do I Set Up a Workflow?
 
-When you set up a new Experiment, the workflow is (initially) empty. You initialize a workflow by selecting one of the Create Samples processes. 
+When you set up a new Experiment, the workflow is (initially) empty. You initialize a workflow by selecting one of the Create Samples processes. In this example, we choose the simplest such, the process called 'Create Samples'.
 
 ![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanel1A.png)
 
