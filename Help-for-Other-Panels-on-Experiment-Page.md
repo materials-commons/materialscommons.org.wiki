@@ -1,22 +1,10 @@
-# Experiment Page
-
-When you create a new experiment you are brought to the experiment page, details panel:
-
-![Experiment page landing view](images/help/experiments/ExperimentLandingPage.png)
-
-Before covering the [[Detail Panel|Help-for-Experiment-Pages#detail-panel]], seen here, lets look at the other parts of the page. The two control-and-status bars at the top of the page, are project-related and were discussed in detail on the [[Project Summary Page|Help for Project Summary Page]]. The only new control bar is the one on the side:
-
-<span style="float:left;margin:0 10px 10px 0" markdown="1">
-![The Experiment Control Panel](images/help/experiments/ExperimentControlPanel.png)
-</span>
-
-These controls each select the indicated panel (discussed below): [[Details|Help-for-Experiment-Pages#detail-panel]], [[Tasks|Help-for-Experiment-Pages#tasks-panel]], [[Notes|Help-for-Experiment-Pages#notes-panel]], [[Datasets|Help-for-Experiment-Pages#datasets-panel]], [[Samples|Help-for-Experiment-Pages#samples-panel]], [[Files|Help-for-Experiment-Pages#files-panel]], and [[Workflow|Help-for-Experiment-Pages#workflow-panel]]. Click on the control button to see the panel. We will talk about the panels in order, starting with the Detail panel, in the next section.
-
-A general comment about saving changes in the UI for this site: if you do not see a save or enter button, then the changes are saved automatically as you type. So, in general, type or click the checkbox or radio button and the changes are saved as indicated by the UI.
+# Experiment Page - Non-workflow Panels
 
 ## Detail Panel
 
-At this panel, shown [[above|Help-for-Experiment-Pages]], you can set the details of the experiment: state, title, and description. You can also add one or more pieces of additional metadata: goal(s), collaborator(s), funding source(s), working paper(s), publication(s) and citation(s). And, finally, in addition, you can annotate the experiment with Notes using the Note edit panel. All of the fields, except the experiment-state radio buttons are standard text-input forms. The experiment-data "buttons" (for example '+ ADD GOAL') will add the form for the indicated item, and you simple type the information. The backing data is updated as you type - there is no need to take any additional action (there is no "Enter" or "Submit" button, it is not needed).
+![Experiment page landing view](images/help/experiments/ExperimentLandingPage.png)
+
+In the Detail Panel, shown directly above, you can set the details of the experiment: state, title, and description. You can also add one or more pieces of additional metadata: goal(s), collaborator(s), funding source(s), working paper(s), publication(s) and citation(s). And, finally, in addition, you can annotate the experiment with Notes using the Note edit panel. All of the fields, except the experiment-state radio buttons are standard text-input forms. The experiment-data "buttons" (for example '+ ADD GOAL') will add the form for the indicated item, and you simple type the information. The backing data is updated as you type - there is no need to take any additional action (there is no "Enter" or "Submit" button, it is not needed).
 
 The experiment state radio button, where it says Active Completed and On Hold, sets the state of the experiment. This setting determines which list the experiment appears in on the project's [[Project Summary Page|Help for Project Summary Page]].
 
