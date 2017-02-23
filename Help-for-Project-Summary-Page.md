@@ -10,7 +10,7 @@ We will cover each of these in detail:
 
 ![Project page Banner left side](images/help/projects/ProjectPageBanner1.png)
 
-In the upper left corner of the page, the Materials Commons button will return you to the top level [[Projects Index Page|Help-for-Projects-Index-Page#projects-page]]. Immediately to the right of that, a summary of the Samples, Users, and Datasets associated with the project. 
+In the upper left corner of the page, the Materials Commons button will return you to the top level [[Projects Index Page|Help-for-Projects-Index-Page#projects-page]]. Immediately to the right of that, a summary of the Samples, Users, and Datasets associated with the project. Note that this display will be suppressed or  truncated (showing only the Sample counts) when the page is narrow; expand the width of the page to see the entire display.
 
 ![Project page Banner tab bar](images/help/projects/ProjectPageBanner2.png)
 
