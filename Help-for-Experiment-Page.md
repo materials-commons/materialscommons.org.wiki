@@ -4,7 +4,7 @@ When you create a new experiment you are brought to the experiment page, details
 
 ![Experiment page landing view](images/help/experiments/ExperimentLandingPage.png)
 
-Before covering the [[Detail Panel|Help-for-Experiment-Pages#detail-panel]], seen here, lets look at the other parts of the page. The two control-and-status bars at the top of the page, are project-related and were discussed in detail on the [[Project Summary Page|Help for Project Summary Page]]. The only new control bar is the one on the side:
+Before covering the [[Detail Panel|Help for Other Panels on Experiment Page#detail-panel]], seen here, lets look at the other parts of the page. The two control-and-status bars at the top of the page, are project-related and were discussed in detail on the [[Project Summary Page|Help for Project Summary Page]]. The only new control bar is the one on the side:
 
 ![The Experiment Control Panel](images/help/experiments/ExperimentControlPanel.png)
 
