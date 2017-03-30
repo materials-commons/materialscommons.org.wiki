@@ -2,7 +2,7 @@
 
 The page shows the overall status of the project (detail below), and as you define Experiments, they will be listed on this page as well. However, when you first create a new Project the page looks like this:
 
-![The landing page for a Project](images/help/projects/ProjectLandingPage.png)
+![The landing page for a Project](images/help/projects/ProjectSummeryWithDemo.png)
 
 On this page the banner is a summary of the Project and each of it's parts, a search interface, and the user action pull down menu (which we already encountered in the description of the [[Projects Page|Help-for-Projects-Index-Page#projects-page]], above). Just below the banner is a tab bar that lets you navigate through the main artifacts of the project, the Project title (with a button to switch to a new project), and the Quick Bar button. Below that the project description, project type filters, and the Start New Experiment button.
 
