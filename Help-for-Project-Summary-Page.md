@@ -38,7 +38,7 @@ The Start New Experiment button will do just that. When you click on it, you wil
 
 ![Project page New Experiment dialog](images/help/projects/ProjectPageCreateExperimentPanel.png)
 
-Where you set the name and description of the new experiment. Only the name is required (the description being optional). Any additional values for the Experiment are set in the Experiment page itself, discussed in the section on the [[Experiment Page|Help for Experiment Page]]. You will also be able, on that page, to edit the Name and description. Clicking Submit on this dialog, takes you directly to the [[Details Panel|Help for Experiment Page#DetailsPanel]] of the newly created experiment.
+Where you set the name and description of the new experiment. Only the name is required (the description being optional). Any additional values for the Experiment are set in the Experiment page itself, discussed in the section on the [[Experiment Page|Help for Experiment Page]]. You will also be able, on that page, to edit the Name and description. Clicking Submit on this dialog, takes you directly to the [[Details Panel|Help for Other Panels on Experiment Page]] of the newly created experiment.
 
 Creating a new experiment also effects the Project summary display. The experiment will be listed in the list of experiments for the project.
 
