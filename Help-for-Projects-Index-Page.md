@@ -4,11 +4,21 @@ The main 'landing page' for login to the Materials Commons site is the page show
 
 ![image of Projects Site Main Page for New User](images/help/projects/ProjectsMainPageNewUsersA.png)
 
-You can click on your account name, indicated by the arrow drawn on the above screenshot, to view the User Actions pull down menu. This menu supports (1) changing your password, (2) setting a default project (under Account Settings), (3) viewing your user API key, (4) going to the help pages, (5) viewing the Release Notes, and (6) logging out. You account name along with this pull down, will appear in this upper right position on all pages of the web site.
+On the top bar, on the right, is the "User Actions" Menu, a pulldown, which you get by clicking on you name, as indicated by the arrow drawn on the above screenshot. This menu supports (1) changing your password, (2) setting a default project (under Account Settings), (3) viewing your user API key, (4) creating a demo project (see next section), (5) going to the help pages, (5) viewing the Release Notes, and (6) logging out. You account name along with this pull down, will appear in this upper right position on all pages of the web site.
 
 If you set a default project, using the User Actions pull down menu, as described above, then you 'landing page' will be set to the top level page of your default project: see the [[Project Summary Page|Help-for-Project-Summary-Page]].
 
-The other actions that you can take on the Projects page are to (1) create a project and (2) search projects.
+The other actions that you can take on the Projects page are to (1) create a project and (2) search projects. However before discussing those actions, lets look at how to create the demo project.
+
+## Create the Demo Project
+
+The first time that you log in, you will see the empty Project page as shown above. On that you will see the button to "Add DemoProject" (see above). This button will appear, each time you return to the main projects page, until you create the Demo Project, or click the checkbox "Don't show this again", after which the "Add Demo Project" Button will no longer appear.
+
+To create the demo project, simply click the button. You will see a message to the effect that creating the demo project takes a few seconds and then the screen will refresh and you will have a demo project. See the screen shot in the next section.
+
+If you have (previously) created a demo project and/or have clicked the option to hide the button, you can still get to the action to create the demo project by using the "User Actions" pull down menu on the right side of the top bar; in that menu there is a item to create the demo project. 
+
+Creating the demo project more then once no effect on a complete demo project; doing so will not create a second demo project. However, if you select the "Add Demo Project" action a second times and if any part of the demo project has been deleted or altered, those parts of the normal demo project found to be missing will be added to the existing demo project. Also, if the demo project have been delete or removed, it will be recreated.
 
 ## Create a new Project
 
