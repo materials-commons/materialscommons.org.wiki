@@ -4,7 +4,7 @@ The main 'landing page' for login to the Materials Commons site is the page show
 
 ![image of Projects Site Main Page for New User](images/help/projects/LandingWithButton.png)
 
-On the top bar, on the right, is the "User Actions" Menu, a pulldown, which you get by clicking on you name, as indicated by the arrow drawn on the above screenshot. This menu supports (1) changing your password, (2) setting a default project (under Account Settings), (3) viewing your user API key, (4) creating a demo project (see next section), (5) going to the help pages, (5) viewing the Release Notes, and (6) logging out. You account name along with this pull down, will appear in this upper right position on all pages of the web site.
+On the top bar, on the right, are the help icon and the is the "User Actions" Menu, a pulldown. These will appear in this bar on every page in the site. The help button brings you these pages. When you click on your user name, as indicated by the arrow drawn on the above screenshot, you get the user actions pull-down menu. This menu supports (1) changing your password, (2) setting a default project (under Account Settings), (3) viewing your user API key, (4) creating a demo project (see next section), (5) going to the help pages, (5) viewing the Release Notes, and (6) logging out. You account name along with this pull down, will appear in this upper right position on all pages of the web site.
 
 If you set a default project, using the User Actions pull down menu, as described above, then youd 'landing page' will be set to the top level page of your default project: see the [[Project Summary Page|Help-for-Project-Summary-Page]].
 
