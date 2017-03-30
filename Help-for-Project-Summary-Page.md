@@ -44,8 +44,6 @@ Creating a new experiment also effects the Project summary display. The experime
 
 ![Project page with experiment card](images/help/projects/ProjectPageCreateExperimentResults.png)
 
-Once created, the experiment appears in the "experiment card" display in the Project page. Each card contains a summary of the data objects in the Experiment description (that is: the Tasks, Notes, Datasets, Samples, Files and Processes) as annotated here:
-
-![Project page with experiment card](images/help/projects/ProjectExperimentCardAnnotated.png)
+Once created, the experiment appears in the "experiment card" display in the Project page (shown directly above). Each card contains a summary of the main attributes of the Experiment description: the title; the description; the date/time the record was last updated; the numbers of Publications, Samples, Processes, Datasets, Files and Notes in the Experiments record; and the Description of the experiment. 
 
 Clicking on the Experiment card takes you to the [[Experiment Page|Help for Experiment Page]].
