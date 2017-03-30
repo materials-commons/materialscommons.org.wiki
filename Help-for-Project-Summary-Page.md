@@ -34,19 +34,17 @@ Finally there is the Create New Experiment button which we will cover in the nex
 
 ## Create a New Experiment
 
-The Create New Experiment button (at the top of the actual project page) will do just that.
-
-![Project page Create New Experiment button](images/help/projects/ProjectPageBanner6.png)
-
-When you click the Create New Experiment button, you will see the Create Experiment Dialog. 
+The Start New Experiment button will do just that. When you click on it, you will see the Create Experiment Dialog. 
 
 ![Project page New Experiment dialog](images/help/projects/ProjectPageCreateExperimentFilled.png)
 
-Herein, you set the title and description of the new experiment, as only the title is required (the description being optional) the other values for the Experiment are set in the Experiment page itself, which is discussed in the section on the [[Experiment Page|Help for Experiment Page]].
+Where you set the name and description of the new experiment. Only the name is required (the description being optional). Any additional values for the Experiment are set in the Experiment page itself, discussed in the section on the [[Experiment Page|Help for Experiment Page]]. You will also be able, on that page, to edit the Name and description. Clicking Submit on this dialog, takes you directly to the Details Panel of the newly created experiment. See the Details Panel section of the Experiment Page description.
+
+Creating a new experiment also effects the Project summary display. The experiment will be listed in the list of experiments for the project.
 
 ![Project page with experiment card](images/help/projects/ProjectPageCreateExperimentResults.png)
 
-Once created, the experiment appears in the "experiment card" display in the Project page. That card contains a summary of the data objects in the Experiment description (that is: the Tasks, Notes, Datasets, Samples, Files and Processes) as annotated here:
+Once created, the experiment appears in the "experiment card" display in the Project page. Each card contains a summary of the data objects in the Experiment description (that is: the Tasks, Notes, Datasets, Samples, Files and Processes) as annotated here:
 
 ![Project page with experiment card](images/help/projects/ProjectExperimentCardAnnotated.png)
 
