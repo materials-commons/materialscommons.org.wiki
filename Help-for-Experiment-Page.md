@@ -6,9 +6,7 @@ When you create a new experiment you are brought to the experiment page, [[Detai
 
 Before covering details of those panels, lets look at the other parts of the page. The two control-and-status bars at the top of this page, are project-related and were discussed in detail on the [[Project Summary Page|Help for Project Summary Page]]. The only new control bar is the one on the side:
 
-<img src="images/help/experiments/ExperimentPageSideToolbar.png" height="500" width="100" alt="The Experiment Control Panel">
-
-These controls each select the indicated panel: [[Details|Help for Other Panels on Experiment Page#detail-panel]], [[Tasks|Help for Other Panels on Experiment Page#tasks-panel]], [[Notes|Help for Other Panels on Experiment Page#notes-panel]], [[Datasets|Help for Other Panels on Experiment Page#datasets-panel]], [[Samples|Help for Other Panels on Experiment Page#samples-panel]], [[Files|Help for Other Panels on Experiment Page#files-panel]], and [[Workflow|Help for Workflow Panel]]. Click on the control button to see the panel.
+<img src="images/help/experiments/ExperimentPageSideToolbar.png" height="500" width="100" alt="The Experiment Control Panel"> These controls each select the indicated panel: [[Details|Help for Other Panels on Experiment Page#detail-panel]], [[Tasks|Help for Other Panels on Experiment Page#tasks-panel]], [[Notes|Help for Other Panels on Experiment Page#notes-panel]], [[Datasets|Help for Other Panels on Experiment Page#datasets-panel]], [[Samples|Help for Other Panels on Experiment Page#samples-panel]], [[Files|Help for Other Panels on Experiment Page#files-panel]], and [[Workflow|Help for Workflow Panel]]. Click on the control button to see the panel.
 
 The main panel that you will use for collecting experiment data and for creating experiment meta-data will be the [[Workflow|Help for Workflow Panel]]. 
 
