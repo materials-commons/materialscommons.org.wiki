@@ -6,7 +6,7 @@ The 'main' panel on the Experiments Page is the Workflow panel. Which we will co
 
 In addition, this section covers setting up a workflow, some general notes on what is meant by 'workflow' and how it might be used, and detail of the controls to set up and manipulate the workflow.
 
-The other panels of the Experiments Page, are covered in another section: [[A|B]]
+The other panels of the Experiments Page, are covered in another section: [[Other Panels|Help for Other Panels on Experiment Page]]
 
 # Setting up a Workflow
 
