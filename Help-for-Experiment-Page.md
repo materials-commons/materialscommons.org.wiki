@@ -4,7 +4,7 @@ When you first create a new experiment you are brought to the experiment page at
 
 ![The Workflow Panel](images/help/experiments/ExperimentPageWorkflowPanel.png)
 
-The details of these panels are covered in the [[Experiment Page Details Section|]]. However, before covering details of those panels, it is helpful to look at the overall control of the Experiment Page.
+The details of these panels are covered in two sections: one covering the [[Workflow Panel|Help for Workflow Panel]] and one covering [[the other panels|]]. However, before covering details of those panels, it is helpful to look at the overall control of the Experiment Page.
 
 <img src="images/help/experiments/ExperimentPageSideToolbar.png" height="500" width="100" alt="The Experiment Control Panel" align="left"> 
 
