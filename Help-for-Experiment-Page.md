@@ -2,7 +2,7 @@
 
 When you create a new experiment you are brought to the experiment page, [[Details Panel|Help for Other Panels on Experiment Page#detail-panel]] and at other times you will start in the [[Workflow Panel|Help for Workflow Panel]], shown here.
 
-![The Workflow Panel](images/help/experiments/ExperimentWorkflowPanelEmpty.png)
+![The Workflow Panel](images/help/experiments/ExperimentPageWorkflowPanel.png)
 
 Before covering details of those panels, lets look at the other parts of the page. The two control-and-status bars at the top of this page, are project-related and were discussed in detail on the [[Project Summary Page|Help for Project Summary Page]]. The only new control bar is the one on the side:
 
