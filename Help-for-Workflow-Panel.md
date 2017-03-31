@@ -6,7 +6,9 @@ The 'main' panel on the Experiments Page is the Workflow panel. Which we will co
 
 In addition, this section covers setting up a workflow, some general notes on what is meant by 'workflow' and how it might be used, and detail of the controls to set up and manipulate the workflow.
 
-The other panels of the Experiments Page, are covered in another section: [[Other Panels|Help for Other Panels on Experiment Page]]
+The other panels of the Experiments Page, are covered in [[another section|Help for Other Panels on Experiment Page]].
+
+There are two views of the Workflow panel, the first, shown above is a graph view. The graph view shows the processes in the workflow as they relate by the samples which they process. The other view is the outline view (shown below, in the section of Setting up a Workflow). In that view, each process in a line in the outline and the indentation indicates that the process follows each other in the workflow (again, in the sense of samples that are being transformed or measured by the process).
 
 # Setting up a Workflow
 
