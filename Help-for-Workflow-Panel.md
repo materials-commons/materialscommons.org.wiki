@@ -1,3 +1,13 @@
+# Workflow Panel
+
+The 'main' panel on the Experiments Page is the Workflow panel. Which we will cover herein.
+
+![Experiment Page Workflow Panel](images/help/experiments/ExperimentPageWorkflowPanel.png)
+
+In addition, this section covers setting up a workflow, some general notes on what is meant by 'workflow' and how it might be used, and detail of the controls to set up and manipulate the workflow.
+
+The other panels of the Experiments Page, are covered in another section: [[A|B]]
+
 # Setting up a Workflow
 
 First you will see a brief tutorial on how to set up a workflow. This is followed by notes on editing and augmenting a workflow with files. Finally, we will discuss publication of a workflow and its artifacts.
