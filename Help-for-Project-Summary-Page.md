@@ -36,7 +36,7 @@ Finally there is the Create New Experiment button which we will cover in the nex
 
 The Start New Experiment button will do just that. When you click on it, you will see the Create Experiment Dialog. 
 
-![Project page New Experiment dialog](images/help/projects/ProjectPageCreateExperimentPanel.png)
+<img src="images/help/projects/ProjectPageCreateExperimentPanel.png" width="340" height="258" alt="Project page New Experiment dialog">
 
 Where you set the name and description of the new experiment. Only the name is required (the description being optional). Any additional values for the Experiment are set in the Experiment page itself, discussed in the section on the [[Experiment Page|Help for Experiment Page]]. You will also be able, on that page, to edit the Name and description. Clicking Submit on this dialog, takes you directly to the [[Details Panel|Help for Other Panels on Experiment Page]] of the newly created experiment.
 
