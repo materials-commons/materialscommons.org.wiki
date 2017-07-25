@@ -1,6 +1,6 @@
 # Material Commons Site Overview
 The Materials Commons web site consists of two major parts, as described in the next section.
-And an API, Application Programmer Interface, [[documented elsewhere](https://materials-commons.github.io/python-api/)].
+And an API, Application Programmer Interface, [[documented elsewhere|https://materials-commons.github.io/python-api/]].
 The web site and the API are supported by a database.
 The database is a repository of private, shared, and/or published Materials Science projects,
 each consisting of a series of recorded experiments in which several items are captured as data and meta-data:
@@ -9,7 +9,7 @@ the results of the transformations and measurements, annotations, and links to r
 support material: publications, reviews, contributors, institutions, and funding.
 
 The material commons web site consists of a project-support sub-site which is access controlled, and
-a 'public facing' publication sub-site. On entry [[to the Materials Commons site](https://materialscommons.org)] you will first see the home page for the public data sub-site. What you are viewing here are datasets curated for publication by a scientist or technicians using the Materials Commons project sub-site, see next paragraph). Using this part of the application, the general public can review the abstracts, authors, relevant publications and funding of a published dataset. In addition, the researcher-selected data can be previewed. Then with a Materials Commons login, greater details of the public dataset are available, including the download of the published project artifacts. Below a screenshot of the main page of the Materials Commons public data site:
+a 'public facing' publication sub-site. On entry to the [[Materials Commons site|https://materialscommons.org]] you will first see the home page for the public data sub-site. What you are viewing here are datasets curated for publication by a scientist or technicians using the Materials Commons project sub-site, see next paragraph). Using this part of the application, the general public can review the abstracts, authors, relevant publications and funding of a published dataset. In addition, the researcher-selected data can be previewed. Then with a Materials Commons login, greater details of the public dataset are available, including the download of the published project artifacts. Below a screenshot of the main page of the Materials Commons public data site:
 ![Public data Page screenshot](images/PublicSiteMain.png)
 
 Once a user of the system is logged in, then the project sub-site is available. This is the user interface for working in Materials Commons.
@@ -17,7 +17,7 @@ At the projects sub-site you can define projects and experiments, populated then
 ![Projects Page screenshot](images/TopLevelProjectsPage.png)
 
 ## PRISMS
-The materials-commons web application, database, and API are part of a larger project: PRISMS. See the [[project site|http://www.prisms-center.org/]] for more details.
+The materials-commons web application, database, and API are part of a larger project: PRISMS. See the [[PRISMS project site|http://www.prisms-center.org/]] for more details.
 
 ![Figure of relationship among Materials Commons and other PRISMS parts](images/VenDiagram.png)
 
