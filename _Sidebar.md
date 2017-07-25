@@ -2,6 +2,7 @@ Table of Contents
 * [[Home]]
 * [[Overview|Overview]]
 * [[Help]]
+ * [[Public Data Pages|Help for Public Data Pages]]
  * [[Login Page|Help for Login Page]]
  * Project Pages
     * [[Projects Index Page|Help-for-Projects-Index-Page]]
