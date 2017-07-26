@@ -25,7 +25,6 @@ in. You can now click on the "Projects" link in the upper left corner
 of the page to be taken to the
 [[Materials Commons Projects Page|Help for Projects Index Page]]
 
-
 ![Navigation Links](images/help/login/TopLevelNavigationLinks.png)
 
 In some situations, after a sucessful registration, for example,
@@ -40,7 +39,16 @@ you will land on the
 # Register New Account
 
 If you do not have an account, you can register for a new account.
-Click on the "Join now." link on the login page and you will be taken to the registration page, below. There you enter your first name, last name, and e-mail address. Then click on the Create Account button. If you do not wish to create an account at this time, cancel. Note, that your e-mail address is your user name.
+Open the "login and register" panel by clicking on the 'button'
+labeled LOGIN/REGISTER in the upper right corner
+
+![Login Button](images/help/login/LoginRegisterButton.png)
+
+Clicking on this button with bring forward the 'login and registration' panel.
+
+![Login Panel](images/help/login/LoginRegistrationPanel.png)
+
+Click on the "Join now." link on the panel and you will be taken to the registration page, below. There you enter your first name, last name, and e-mail address. Then click on the Create Account button. If you do not wish to create an account at this time, cancel. Note, that your e-mail address is your user id.
 
 ![Join page](images/help/login/LoginJoin1A.png)
 
