@@ -9,7 +9,7 @@ A general comment about saving changes in the UI for this site: if you do not se
 For additional help, use the Materials commons help email: help@materialcommons.org.
 
 _Quick links,_
-* _How do I [view the public data pages](Help for Public Data Pages)?_
+* _How do I [view the public data pages](Help-for-Public-Data-Pages)?_
 * _How do I [log in](Help-for-Login-Page#login-page)?_
 * _How do I [register](Help-for-Login-Page#register-new-account) for an account?_
 * _How do I [reset my password](Help-for-Login-Page#reset-password)?_
