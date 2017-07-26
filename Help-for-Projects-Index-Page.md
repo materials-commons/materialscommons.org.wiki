@@ -1,6 +1,6 @@
 # Projects Index page
 
-The main 'landing page' for login to the Materials Commons site is the page showing the overview of the projects that you have access to. Eventually, as you create more projects or as others give you access to their projects, all those projects will be listed here (see, for example, the [[Project Site screenshot|Overview#materials-commons-project-site]]) on the Overview Page). However, when you first start out, this page will be empty:
+After logging in and clicking the top-level project link you land at the page showing the overview of the projects that you have access to. Eventually, as you create more projects or as others give you access to their projects, all those projects will be listed here (see, for example, the [[Project Site screenshot|Overview#materials-commons-project-site]]) on the Overview Page). However, when you first start out, this page will be empty:
 
 ![image of Projects Site Main Page for New User](images/help/projects/LandingWithButton.png)
 
