@@ -52,17 +52,27 @@ Click on the "Join now." link on the panel and you will be taken to the registra
 
 ![Join page](images/help/login/LoginJoin1A.png)
 
+Clicking the Create Account buttons will send you an e-mail message
+at the account that you entered and pop up this panel. Follow the
+instructions therein.
+
 ![Feedback page](images/help/login/LoginJoin2A.png)
 
-![Login email](images/help/login/LoginJoin3A.png)
+The email message will contain a link-button returning you the site at
+this Set-Password page.
 
 ![Login verify](images/help/login/LoginJoin4A.png)
+
+Enter your desired password (must be at least 6 characters long), and
+click the Finish... link. You will be taken to the
+[[Materials Commons Projects Page|Help for Projects Index Page]]
 
 # Reset Password
 
 If you have forgotten your password,
-or need to reset it for any reason click on the "Reset it."
-link on the login page. Once you do that you will land on the
+or need to reset it for any reason, again use the "login and register"
+panel (see instructions for Registration, above), the click on the "Reset it."
+link instead. Once you do that you will land on the
 login reset page, below, In this form, you enter your account's
 e-mail (e.g. your login) and click the "Reset Password" button.
 (Or you can cancel, obviously).
