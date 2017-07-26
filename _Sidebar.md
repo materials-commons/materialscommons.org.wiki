@@ -13,4 +13,4 @@ Table of Contents
     * [[Other Panels|Help for Other Panels on Experiment Page]]
 * Other Material (External)
  * [[The Materials Commons Web Site|http://materialscommons.org]]
- * [[The project (PRISMS) web Site|http://www.prisms-center.org/#/home]] 
+ * [[The project (PRISMS) web Site|http://www.prisms-center.org]] 
