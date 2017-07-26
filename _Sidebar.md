@@ -12,5 +12,5 @@ Table of Contents
     * [[Workflow Panel|Help for Workflow Panel]]
     * [[Other Panels|Help for Other Panels on Experiment Page]]
 * Other Material (External)
- * [[Materials Commons' Projects Site|http://materialscommons.org]]
- * [[Materials Commons' Public Data Site|http://materialscommons.org/mcpub]]
+ * [[The Materials Commons Web Site|http://materialscommons.org]]
+ * [[The project (PRISMS) web Site|http://www.prisms-center.org/#/home]] 
