@@ -8,10 +8,12 @@ details of the samples used in the experiments, details of the processes and mea
 the results of the transformations and measurements, annotations, and links to relevant
 support material: publications, reviews, contributors, institutions, and funding.
 
+## Published Data
 The material commons web application consists of a project-support part which under is access control, and
 a 'public facing' publication part. On entry to the [[Materials Commons site|https://materialscommons.org]] you will first see the home page for the public data (e.g. publication) part. What you are viewing here are datasets curated for publication by a scientist or technicians using the Materials Commons project-support part of the application. In this public data area, the general public can review the abstracts, authors, relevant publications and funding of a published dataset. In addition, the researcher-selected data can be previewed. Then, with a Materials Commons login, greater details of the public dataset are available, including the ability to download the published project artifacts. Below a screenshot of the main page of the Materials Commons public data site:
 ![Public data Page screenshot](images/PublicSiteMain.png)
 
+## Projects (#materials-commons-project-site)
 Once a user of the system is logged in, then the project-support part
 of the applicaiton is available. This is the user interface for
 working in Materials Commons. In the projects area you can define
@@ -22,7 +24,7 @@ Since logins are required for access of this part of the site you
 must register but registration is straight forward;
 see the [[login help page|Help for Login Page]].
 Below is a screenshot of project list page in the web application
-[](#materials-commons-project-site), seen after login:
+, as seen after login:
 ![Projects Page screenshot](images/TopLevelProjectsPage.png)
 
 ## PRISMS
