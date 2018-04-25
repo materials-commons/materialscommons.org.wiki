@@ -12,10 +12,10 @@ Table of Contents
     * [[Workflow Panel|Help for Workflow Panel]]
     * [[Other Panels|Help for Other Panels on Experiment Page]]
   * ETL with Excel Spreadsheets
-    * General
-    * Details for using Globus
-    * Using Drop and Drag
-    * Other methods
+    * [[General|ETL for New Experiments]]
+    * [[Details for using Globus|ETL Using Globus]]
+    * [[Using Drop and Drag|ETL Using Drop and Drag]]
+    * [[Other methods|ETL Other methods]]
 * Other Material (External)
   * [[The Materials Commons Web Site|http://materialscommons.org]]
   * [[The project (PRISMS) web Site|http://www.prisms-center.org]] 
