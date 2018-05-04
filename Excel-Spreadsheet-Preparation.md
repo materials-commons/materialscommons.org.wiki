@@ -34,6 +34,7 @@ The additional header rows are indicated by special tags in the left hand column
 * DESCRIPTION - (optional) in the first column of the process, a description for process instances.
 Processes with no data are “skipped” - not in experiment workflow
 Spreadsheet is "master", experiment data is regenerated each time the spreadsheet is uploaded
+* LABEL - (optional, multiple) indicates a 
 
 
 Column one:
