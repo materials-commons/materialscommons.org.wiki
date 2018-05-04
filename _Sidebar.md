@@ -13,6 +13,7 @@ Table of Contents
     * [[Other Panels|Help for Other Panels on Experiment Page]]
   * ETL with Excel Spreadsheets
     * [[General|Excel ETL for New Experiments]]
+    * [[Excel Spreadsheet Preparation|Excel Spreadsheet Preparation]]
     * [[Details for using Globus|ETL Using Globus]]
     * [[Using Drop and Drag|ETL Using Drop and Drag]]
     * [[Other methods|ETL Other methods]]
