@@ -15,15 +15,21 @@ The first of the header rows contains the model process name (know as the 'templ
 In the first row, there can be an optional label "END" at the head of the first column beyond the data, to maek the end of the process headers and data, in the case that this column is not blank.
 
 ### Header Rows - Rows two and three
-The next two header rows annotate the column types within the process description.
-Column Types are: SAMPLES, MEAS, PARAM, IGNORE, NOTE
-SAMPLES indicates sample name (in Create Samples type of process)
-MEAS indicates a sample measurement
-PARAM indicates either a setup or process parameter
-Attribute: name (unit) - for example: composition.Al (wt%)
-(Unit) required for setup parameters that have a unit selection, otherwise optional
-PARAM name must match for setup parameter; otherwise the name is treated as a process parameter - see process template for setup parameter names and unit selections
-Dotted name (as in example, above) indicates a hierarchical attribute  
+The next two header rows annotate the column types within the process description and for MEAS and PARAM types the attributes for those type.
+
+For row two, the acceptable column types are SAMPLES, MEAS, PARAM, IGNORE, NOTE, and FILES.
+* SAMPLES - sample name - indicates name of the specific that is used in the process instances in this row (in 'Create Samples' process)
+* MEAS indicates a measurement
+* PARAM indicates either a template-defined setup parameter or a user-defined process parameter
+* IGNORE and NOTE columns are not processed, they are for user notes and/or simply columns that should be ignored (like intermediate results)
+
+For Measurements and parameters, row three indicates the measurement or parameter attribute, by name and, optionally, with unit; in this form - name (unit). In our example: 'Temperature (C)' and  'Time (h)' are examples of setup parameters; for these the particulars of spelling and format are important. The other parameters, like Catalog number in the 'Create Samples' process are user-defined process parameters. Attribute names can also be hierarchal, for example: the attribute 'composition.Al (wt%)' indicates that the attribute 'composition' as parts, like 'Al' for each element. Note: (unit) is required for setup parameters that have a unit selection, otherwise optional. 
+
+If a PARAM name does not exactly match a known setup parameter, it is treated as a user-defined process parameter - see the process templates for setup parameter names and unit selections.
+
+### Optional header rows.
+The optional header rows are indicated by special tags in the left hand column (column A). Acceptable tags are: NAME, LABEL,
+
 Processes with no data are “skipped” - not in experiment workflow
 Spreadsheet is "master", experiment data is regenerated each time the spreadsheet is uploaded
 
