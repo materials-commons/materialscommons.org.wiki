@@ -6,17 +6,16 @@ This image shows a contrived example, to illustrate some of the features of an a
 
 ![Overview of the headers in an example spreadsheet](images/help/etl/ETLExcelHeaders.png)
 
-Column one:
-PROJ: Project name
-EXP: Experiment name
-NAME - (optional) row for user-specified Process name
-DESCRIPTION - (optional) 
-LABEL - (optional - multiple) a row with user’s personal column header(s)
-BEGIN_DATA - denotes first row of data
-First Row:
-PROC: Process template name - in each cell that starts a process (from left to right)
-Optionally (END) at the head of column after the last data column
-In the header there must be two rows (second and third row) that describe column type and (for Parameters and Measurements) the value ‘attribute’
+### Spreadsheet data portion
+In this example, the recorded data starts in cell 6B and occupies all the cells from there below and to the right. Generally the first empty row, moving downward, and the first empty column, moving right indicate the end of the data. Thus, this could have easily been data from an original spreadsheet that was copied and annotated as described. In the data portion, in general, each row contains the data for the processing of an individual sample following the process description from the header rows. We will see that some steps in the general workflow, as described in the header rows, can be skipped in the individual workflow for a sample, for example, 15 through 21 show workflows in which these samples were not subjected to the Heat Treatment labeled "Preparation 1" - remember this is a contrived example.
+
+### Header Rows - Row one
+The first of the header rows contains the model process name (know as the 'template name') proceeded by the keyword "PROC: " - in our example, theses are "PROC: Create Samples", "PROC: Heat Treatment" (twice) and "PROC: EBSD SEM Data Collection". Each position in this row that contains such a label, defined a process-block, the column that the label is in and the columns to it's right. In our example, columns B-E are the headers for a 'Create Sample' Process, columns F-G for the first 'Heat Treatment' process, columns H-I for the second 'Heat Treatment' process and columns K+ for a 'EBSD SEM Data Collection' process.
+
+In the first row, there can be an optional label "END" at the head of the first column beyond the data, to maek the end of the process headers and data, in the case that this column is not blank.
+
+### Header Rows - Rows two and three
+The next two header rows annotate the column types within the process description.
 Column Types are: SAMPLES, MEAS, PARAM, IGNORE, NOTE
 SAMPLES indicates sample name (in Create Samples type of process)
 MEAS indicates a sample measurement
@@ -27,6 +26,15 @@ PARAM name must match for setup parameter; otherwise the name is treated as a pr
 Dotted name (as in example, above) indicates a hierarchical attribute  
 Processes with no data are “skipped” - not in experiment workflow
 Spreadsheet is "master", experiment data is regenerated each time the spreadsheet is uploaded
+
+
+Column one:
+PROJ: Project name
+EXP: Experiment name
+NAME - (optional) row for user-specified Process name
+DESCRIPTION - (optional) 
+LABEL - (optional - multiple) a row with user’s personal column header(s)
+BEGIN_DATA - denotes first row of data
 Process Template “library” 
 All template library:  one excel file with one sheet per process-template
 User-generated template excel file allows user to select templates 
