@@ -27,9 +27,11 @@ For Measurements and parameters, row three indicates the measurement or paramete
 
 If a PARAM name does not exactly match a known setup parameter, it is treated as a user-defined process parameter - see the process templates for setup parameter names and unit selections.
 
-### Optional header rows.
-The optional header rows are indicated by special tags in the left hand column (column A). Acceptable tags are: NAME, LABEL,
+### Other header rows.
+The additional header rows are indicated by special tags in the left hand column (column A). Acceptable tags are: NAME, DESCRIPTION, LABEL, BEGIN_DATA
 
+* NAME - (optional) this row is for user-specified Process names; the process name it in the first column of the process description block (in our example, cell F4 indicates that the instances of the 'Heat Treatment' process defined by columns F-G, should be named "Preparation 1"). Where there is no name in this row (cells B4 and K4) the process instances will be given the template name as their name.
+* DESCRIPTION - (optional) in the first column of the process, a description for process instances.
 Processes with no data are “skipped” - not in experiment workflow
 Spreadsheet is "master", experiment data is regenerated each time the spreadsheet is uploaded
 
