@@ -1,1 +1,0 @@
-This is a stand in for general description of ELT with Excel Spreadsheets.
