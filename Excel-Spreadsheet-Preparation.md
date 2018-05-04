@@ -1,4 +1,7 @@
-Page on Excel Spreadsheet Preparation
+In order to use your spreadsheet to create an Experiment description in Materials Commons, there are a few requirements. First off, you will note, in what follows that the spreadsheet is organized, generally, into "one process-run per row" - while there are exceptions to this, described below in the example, we are assuming that data you are collecting describe a setup of the sample, followed by one or more sample "treatment" steps that express the variable conditions being studied, followed a measurement step, the "results" for the experiment. Variations on this basic pattern are easily expressed, for example measurements between additional treatment steps, or multiple (nondestructive) measurements of a sample. In general, however, the "flow" from left to right reflects the temporal flow of a sample through multiple workflow steps. An example workflow might be something like this: take a sample of a particular alloy, heat treated it to temper it, stretch it, and examine it's surface microstructure in an scanning electron microscope.
+
+![Overview of the headers in an example spreadsheet](images/help/etl/ETLExcelHeaders.png)
+
 Column one:
 PROJ: Project name
 EXP: Experiment name
@@ -25,4 +28,3 @@ All template library:  one excel file with one sheet per process-template
 User-generated template excel file allows user to select templates 
 
 
-![Figure of relationship among Materials Commons and other PRISMS parts](images/help/etl/ETLExcelHeaders.png)
