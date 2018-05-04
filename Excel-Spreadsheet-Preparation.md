@@ -34,18 +34,9 @@ The additional header rows are indicated by special tags in the left hand column
 * DESCRIPTION - (optional) in the first column of the process, a description for process instances.
 Processes with no data are “skipped” - not in experiment workflow
 Spreadsheet is "master", experiment data is regenerated each time the spreadsheet is uploaded
-* LABEL - (optional, multiple) indicates a 
+* LABEL - (optional, multiple) indicates a user-defined (and hopefully descriptive) name or description for the data column. And characters can be used here.
+* BEGIN_DATA - (required) must the last tag in the first column and most be on the row where the data starts.
 
+### Templates
 
-Column one:
-PROJ: Project name
-EXP: Experiment name
-NAME - (optional) row for user-specified Process name
-DESCRIPTION - (optional) 
-LABEL - (optional - multiple) a row with user’s personal column header(s)
-BEGIN_DATA - denotes first row of data
-Process Template “library” 
-All template library:  one excel file with one sheet per process-template
-User-generated template excel file allows user to select templates 
-
-
+Template name, Setup Parameter names, Setup Parameter units: additional documentation needed!
