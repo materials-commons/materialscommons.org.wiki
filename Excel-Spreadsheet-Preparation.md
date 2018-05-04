@@ -25,4 +25,4 @@ All template library:  one excel file with one sheet per process-template
 User-generated template excel file allows user to select templates 
 
 
-![Figure of relationship among Materials Commons and other PRISMS parts](images/etl/VenDiagram.png)
+![Figure of relationship among Materials Commons and other PRISMS parts](images/help/etl/VenDiagram.png)
