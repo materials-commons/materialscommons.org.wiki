@@ -39,4 +39,12 @@ Spreadsheet is "master", experiment data is regenerated each time the spreadshee
 
 ### Templates
 
-Template name, Setup Parameter names, Setup Parameter units: additional documentation needed!
+When creating a spreadsheet, in the first header row, in the PROC: tag, you will need to know the name of the Process Template that represents the process you wish to describe. For parameters and measurement given in the template, in the case that you wish to specify the template parameters (which are, for example, displayed in the UI) you will need to know the detailed spelling of the parameter name. Other details that you will need to know are  the expected spelling of unit names and of choices on selection-type values for those Setup Parameters and Measurements that are given in the templates. These details are given in the detailed index of the Materials Commons templates is available at this site (coming soon):
+https://materialscommons.org/mcapp/#/public/templates
+
+Note, a user can specify parameter names and measurement names that are not given in the template, and there will be loaded from the spreadsheet into the experiment description and be available (for example) when the experiment is written out to a spreadsheet, but are not be displayed in the UI at this time.
+
+The template index look like this:
+![template index screenshot](images/help/etl/TemplateIndex.png)
+
+Its table can be sorted on all the columns except the description, and you can filter on the text or numbers in any field in the table. To sort click on the tables's column header (the screenshot shown has the table sorted A-Z in the template name (the left most column). Click again to change sort direction. To filter table items, start typing the word (or words) of number that you would like to filter on in the filter input at the top of the page, and table items will be limited (as you type) to those items matching what you have typed.
