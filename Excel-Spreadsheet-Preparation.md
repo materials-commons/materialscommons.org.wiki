@@ -2,7 +2,7 @@ In order to use your spreadsheet to create an Experiment description in Material
 
 Secondly, you will have to add annotations, described herein, as a small number of header lines at the top of the spread sheet. Three of these lines are required and additional lines my be used to add detail to the annotations. Also required is an additional left-side column to annotate the nature and order of the optional header lines.
 
-This image shows a contrived example, to illustrate some of the features of an annotated spreadsheet. While not necessary, in this case, color has been added to assist in delineating the header rows, and the process annotations there in. This screenshot image does not show the entire spreadsheet, but enough of it to illustrate the description of details, below.
+This image shows a contrived example, to illustrate some of the features of an annotated spreadsheet. While not necessary, in this case, color has been added to assist in delineating the header rows, and the process annotations there in. This screenshot image does not show the entire spreadsheet, but enough of it to illustrate the description of details, below. In most cases, your browser will have an option (left click, for example) that will let you view the image, full size, or magnified, to enable viewing of detail.
 
 ![Overview of the headers in an example spreadsheet](images/help/etl/ETLExcelHeaders.png)
 
