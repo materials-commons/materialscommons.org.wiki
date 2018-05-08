@@ -17,6 +17,10 @@ The details of setting up a globus endpoint are best left to the experts. In thi
   * Linux - https://docs.globus.org/how-to/globus-connect-personal-linux/
 * Third, make sure that your Globus Personal Connect endpoint has the correct access configuration. For Mac OsX and Windows, see the section entitled "Configuration" in the set instructions above. For Linux: see this note - https://docs.globus.org/faq/globus-connect-endpoints/#how_do_i_configure_accessible_directories_on_globus_connect_personal_for_linux
 
+Please note, in the third step above, that by default your Globus Connect Endpoint will show only your home directory and **it will not be sharable**. This is likely not what you want. If you have no idea how you might want to configure your directories for Globus, then we recommend setting up a special directory, either in your home directory or in some other convenient location on a disk on your machine. Permit it and remove you home directory. Give it a meaningful name you can remember like: globusTransferBase, and make it, or a subdirectory within it sharable. You will need a sharable directory to create a shared endpoint (see the next sub-section).
+
 ## Sharing a Shared Endpoint with Materials Commons
+
+Now that you have a Globus Connect Endpoint setup and some portion of it is sharable, the next task is to create a shared endpoint
 
 ## Use your endpoint to build an Experiment with files
