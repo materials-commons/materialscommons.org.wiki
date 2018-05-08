@@ -25,6 +25,10 @@ This is very similar to what your Globus Connect Personal Endpoint will look lik
 
 ## Sharing a Shared Endpoint with Materials Commons
 
-Now that you have a Globus Connect Endpoint setup and some portion of it is sharable, the next task is to create a shared endpoint
+Now that you have a Globus Connect Endpoint setup and some portion of it is sharable, the next task is to create a shared endpoint. In the left side of the Globus web interface for "Transfer Files" click at the location (see above) that says "Start here..." - This will open a panel of endpoint names; click on "Administered by Me" and in that list click on the one that you just set up. If you are in doubt, you can see more details by clicking on the "Endpoints" option in the menu (on the right) just below the blue header bar. This will bring up an additional display of endpoints. Again, click on the "Administered by Me" option, and you will see an endpoint that is labeled "Globus Connect Personal". This will correspond to the directory that you set of as the default when you did the configuration.
+
+On you desktop, in this directory, make sure that there is a subdirectory that contains both the spreadsheet that you wish to use and the data directory containing the files that you want to upload. In this example, I will use a directory called **/~/Dropbox/ForGlobus/Test/** - as shown here:
+
+![Screenshot of Globus Web UI, showing content of test folder](images/etl/GlobusDropbox.png) 
 
 ## Use your endpoint to build an Experiment with files
