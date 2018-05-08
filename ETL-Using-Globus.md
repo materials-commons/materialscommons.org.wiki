@@ -52,9 +52,9 @@ Screenshots of setting up shared endpoint, first we define the endpoint, (1) abo
 
 ![A screenshot showing the results of defining the shared endpoint](images/help/etl/DefineShareEndpoint.png)
 
-Then we create a share of the endpoint with **materialscommonstest@globusid.org**, (2) above
+Then we create a share of the endpoint with **d8eba3ad-fdd9-468d-95a1-d5c4ff91de3f@clients.auth.globus.org**, (2) above
 
-![A screenshot showing the results of sharing the endpoint](images/help/etl/ResultsOfShare.png)
+![A screenshot showing the results of sharing the endpoint](images/help/etl/xx.png)
 
 At this point, we have a shared endpoint that holds our Excel file with the spreadsheet, **workflow.xlsx** and the data directory with the files and directories referenced in that spreadsheet. We are ready to use the upload interface to define a new experiment with this workflow and data.
 
