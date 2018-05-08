@@ -12,10 +12,10 @@ The overall flow is this: (1) once you have set up a Globus Personal Endpoint, y
 The details of setting up a globus endpoint are best left to the experts. In this case, I recommend reading and following the instructions on the Globus site:
 * First, if you do not already have a Globus account set up or obtain a Globus account - https://auth.globus.org/p/login -- and login
 * Second, if you do not already have one create a Globus personal connect endpoint - https://www.globus.org/app/endpoints/create-gcp -- and additional details...
-  * Mac - https://docs.globus.org/how-to/globus-connect-personal-mac/
+  * Mac OsX - https://docs.globus.org/how-to/globus-connect-personal-mac/
   * Windows - https://docs.globus.org/how-to/globus-connect-personal-windows/
   * Linux - https://docs.globus.org/how-to/globus-connect-personal-linux/
-* Third, make sure that your Globus Personal Connect endpoint has the correct access configuration - 
+* Third, make sure that your Globus Personal Connect endpoint has the correct access configuration. For Mac OsX and Windows, see the section entitled "Configuration" in the set instructions above. For Linux: see this note - https://docs.globus.org/faq/globus-connect-endpoints/#how_do_i_configure_accessible_directories_on_globus_connect_personal_for_linux
 
 ## Sharing a Shared Endpoint with Materials Commons
 
