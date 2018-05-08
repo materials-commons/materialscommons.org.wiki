@@ -39,13 +39,20 @@ For the sake of exposition, note the Excel file workflow.xlsx, and the folder da
    * Description and keywords are optional, not filled in here
    * Click "Create Share"
 2. In the Sharing tab of this new endpoint (displayed after the above)
-  * Create a Share entry by starting to type "MaterialsCommons" in the Identity/E-mail slot (towards the bottom)
+   * Create a Share entry by starting to type "MaterialsCommons" in the Identity/E-mail slot (towards the bottom)
+   * Fairly quickly, you will see the user name **materialscommonstest@globusid.org** pop up - select it
+   * Click "Add" at the right end of the text box
+   * Uncheck the Send Email box
+   * Leave the Permissions at read-only
+   * Click "Add Permission" (see the second screenshot, below)
+   * If you make a mistake you can delete the share entry and redo it
+
 Screenshots of setting up shared endpoint, first we define the endpoint, (1) above
-  * Fairly quickly, you will see the user name **materialscommonstest@globusid.org** pop up - select it
-  * Click "Add" at the right end of the text box
-  * Uncheck the Send Email box
-  * Leave the Permissions at read-only
-  * Click "Add Permission" (see the second screenshot, below)
-  * If you make a mistake you can delete the share entry and redo it
+
+![A screenshot showing the results of defining the shared endpoint](images/help/etl/DefineShareEndpoint.png)
+
+Then we create a share of the endpoint with **materialscommonstest@globusid.org**, (2) above
+
+![A screenshot showing the results of sharing the endpoint](images/help/etl/ResultsOfShare.png)
 
 ## Use your endpoint to build an Experiment with files
