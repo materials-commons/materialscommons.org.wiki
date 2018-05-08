@@ -65,4 +65,4 @@ We start by getting the identity of shared endpoint. Returning to your Globus Pe
 
 Next go to the materials commons site and log in. Find the project in which you wish to create the experiment. (In our demo case, here, we will start a new project: Demo Project). Open the project:
 
-!(Screenshot of the new project)[images/help/etl/OpenDemoProject.png]
+![Screenshot of the new project](images/help/etl/OpenDemoProject.png)
