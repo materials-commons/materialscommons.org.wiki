@@ -19,6 +19,10 @@ The details of setting up a globus endpoint are best left to the experts. In thi
 
 Please note, in the third step above, that by default your Globus Connect Endpoint will show only your home directory and **it will not be sharable**. This is likely not what you want. If you have no idea how you might want to configure your directories for Globus, then we recommend setting up a special directory, either in your home directory or in some other convenient location on a disk on your machine. Permit it and remove you home directory. Give it a meaningful name you can remember like: globusTransferBase, and make it, or a subdirectory within it sharable. You will need a sharable directory to create a shared endpoint (see the next sub-section).
 
+This is very similar to what your Globus Connect Personal Endpoint will look like when you first log in.
+
+![Screenshot of Globus Connect Personal Endpoint web interface](images/help/etl/GlobusPersonalEndpoint.png)
+
 ## Sharing a Shared Endpoint with Materials Commons
 
 Now that you have a Globus Connect Endpoint setup and some portion of it is sharable, the next task is to create a shared endpoint
