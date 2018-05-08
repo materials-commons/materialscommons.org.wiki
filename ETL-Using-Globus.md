@@ -66,3 +66,11 @@ We start by getting the identity of shared endpoint. Returning to your Globus Pe
 Next go to the materials commons site and log in. Find the project in which you wish to create the experiment. (In our demo case, here, we will start a new project: Demo Project). Open the project:
 
 ![Screenshot of the new project](images/help/etl/OpenDemoProject.png)
+
+Click on the button "New Experiment from Excel File ETL", and make sure that the "USING GLOBUS" tab is selected:
+
+![Screenshot of using globus panel](images/help/etl/UsingGlobusInputPanel.png)
+
+Click on the "Start Upload" button. After a short verification step, you will either see an error panel (which you can dismiss to correct the problems)...
+
+![Screenshot for upload error panel](images/help/etl/GlobusErrorPanel.png)
