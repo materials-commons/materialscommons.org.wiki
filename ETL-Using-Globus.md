@@ -33,11 +33,11 @@ On you desktop, in this directory, make sure that there is a subdirectory that c
 
 For the sake of exposition, note the Excel file workflow.xlsx, and the folder data. Files describe in the excel file are in the data folder. We will make a shared folder of this location, as follows:
 1. Click on share. A new display comes up (first screenshot, below)...
-  * The host endpoint will be the name of your original endpoint "WeymouthDesktopDropbox" in this case
-  * The Host Path is the path with respect to host endpoint, e.g., "/~/Dropbox/ForGlobus/Demo/"
-  * Add a Share Display Name, we will use: Share For Upload Demo
-  * Description and keywords are optional, not filled in here
-  * Click "Create Share"
+   * The host endpoint will be the name of your original endpoint "WeymouthDesktopDropbox" in this case
+   * The Host Path is the path with respect to host endpoint, e.g., "/~/Dropbox/ForGlobus/Demo/"
+   * Add a Share Display Name, we will use: Share For Upload Demo
+   * Description and keywords are optional, not filled in here
+   * Click "Create Share"
 2. In the Sharing tab of this new endpoint (displayed after the above)
   * Create a Share entry by starting to type "MaterialsCommons" in the Identity/E-mail slot (towards the bottom)
 Screenshots of setting up shared endpoint, first we define the endpoint, (1) above
