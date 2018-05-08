@@ -39,9 +39,10 @@ For the sake of exposition, note the Excel file workflow.xlsx, and the folder da
    * Description and keywords are optional, not filled in here
    * Click "Create Share"
 2. In the Sharing tab of this new endpoint (displayed after the above)
-   * Create a Share entry by starting to type "MaterialsCommons" in the Identity/E-mail slot (towards the bottom)
-   * Fairly quickly, you will see the user name **materialscommonstest@globusid.org** pop up - select it
-   * Click "Add" at the right end of the text box
+   * We will be sharing our share endpoint with **MaterialsCommonsTest-ConfClient**; a special user that represents the actions of the Materials Commons Web interface.
+   * Create a Share entry by starting copying and pasting MaterialsCommonsTest-ConfClient in the Identity/E-mail slot (towards the bottom) - hit the search button
+   * you should see **d8eba3ad-fdd9-468d-95a1-d5c4ff91de3f@clients.auth.globus.org** as the match for that search
+   * select that user
    * Uncheck the Send Email box
    * Leave the Permissions at read-only
    * Click "Add Permission" (see the second screenshot, below)
