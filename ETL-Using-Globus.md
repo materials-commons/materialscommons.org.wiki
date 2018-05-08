@@ -11,7 +11,7 @@ The overall flow is this: (1) once you have set up a Globus Personal Endpoint, y
 
 The details of setting up a globus endpoint are best left to the experts. In this case, I recommend reading and following the instructions on the Globus site:
 * First, if you do not already have a Globus account set up or obtain a Globus account - https://auth.globus.org/p/login -- and login
-* Second, if you do not already have one create a Globus personal connect endpoint - https://www.globus.org/app/endpoints/create-gcp -- and additional details
+* Second, if you do not already have one create a Globus personal connect endpoint - https://www.globus.org/app/endpoints/create-gcp -- and additional details...
   * Mac - https://docs.globus.org/how-to/globus-connect-personal-mac/
   * Windows - https://docs.globus.org/how-to/globus-connect-personal-windows/
   * Linux - https://docs.globus.org/how-to/globus-connect-personal-linux/
