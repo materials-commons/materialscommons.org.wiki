@@ -3,7 +3,7 @@ In general, and especially, to upload a process a large spreadsheet or any sprea
 This section contains:
 * a general description of installing and setting up Globus for the uninitiated (mostly links to well documented processes on the Globus site)
 * a description, of how to set up a shared Globus **endpoint** for Excel ETL in conjunction with the Materials Commons web interface, and
-* a description of how to use that endpoint to create an experiment and upload data for that experiment using the Excel file spreadsheet format described in the [[previous section|x]].
+* a description of how to use that endpoint to create an experiment and upload data for that experiment using the Excel file spreadsheet format described in the [[previous section|Excel Spreadsheet Preparation]].
 
 ## Links for installing a Globus Personal Endpoint
 
