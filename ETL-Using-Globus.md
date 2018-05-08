@@ -31,6 +31,21 @@ On you desktop, in this directory, make sure that there is a subdirectory that c
 
 ![Screenshot of Globus Web UI, showing content of test folder](images/help/etl/GlobusDropbox.png)
 
-For the sake of exposition, note the Excel file workflow.xlsx, and the folder data. Files describe in the excel file are in the data folder. We will make a shared folder of this location, as follows...
+For the sake of exposition, note the Excel file workflow.xlsx, and the folder data. Files describe in the excel file are in the data folder. We will make a shared folder of this location, as follows:
+1. Click on share. A new display comes up (first screenshot, below)...
+  * The host endpoint will be the name of your original endpoint "WeymouthDesktopDropbox" in this case
+  * The Host Path is the path with respect to host endpoint, e.g., "/~/Dropbox/ForGlobus/Demo/"
+  * Add a Share Display Name, we will use: Share For Upload Demo
+  * Description and keywords are optional, not filled in here
+  * Click "Create Share"
+2. In the Sharing tab of this new endpoint (displayed after the above)
+  * Create a Share entry by starting to type "MaterialsCommons" in the Identity/E-mail slot (towards the bottom)
+Screenshots of setting up shared endpoint, first we define the endpoint, (1) above
+  * Fairly quickly, you will see the user name **materialscommonstest@globusid.org** pop up - select it
+  * Click "Add" at the right end of the text box
+  * Uncheck the Send Email box
+  * Leave the Permissions at read-only
+  * Click "Add Permission" (see the second screenshot, below)
+  * If you make a mistake you can delete the share entry and redo it
 
 ## Use your endpoint to build an Experiment with files
