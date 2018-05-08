@@ -7,6 +7,6 @@ This section contains:
 
 ## Links for installing a Globus Personal Endpoint
 
-## How to set up and endpoint for Excel ETL with Materials Commons
+## Set up an endpoint for Excel ETL with Materials Commons
 
-## Using the Web Interface with your endpoint to build an Experiment with files
+## Use your endpoint to build an Experiment with files
