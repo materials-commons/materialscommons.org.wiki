@@ -15,7 +15,8 @@ The details of setting up a globus endpoint are best left to the experts. In thi
   * Mac - https://docs.globus.org/how-to/globus-connect-personal-mac/
   * Windows - https://docs.globus.org/how-to/globus-connect-personal-windows/
   * Linux - https://docs.globus.org/how-to/globus-connect-personal-linux/
+* Third, make sure that your Globus Personal Connect endpoint has the correct access configuration - 
 
-## Set up an endpoint for Excel ETL with Materials Commons
+## Sharing a Shared Endpoint with Materials Commons
 
 ## Use your endpoint to build an Experiment with files
