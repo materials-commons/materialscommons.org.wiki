@@ -55,4 +55,14 @@ Then we create a share of the endpoint with **materialscommonstest@globusid.org*
 
 ![A screenshot showing the results of sharing the endpoint](images/help/etl/ResultsOfShare.png)
 
+At this point, we have a shared endpoint that holds our Excel file with the spreadsheet, **workflow.xlsx** and the data directory with the files and directories referenced in that spreadsheet. We are ready to use the upload interface to define a new experiment with this workflow and data.
+
 ## Use your endpoint to build an Experiment with files
+
+To create the experiment and upload the files, we first need a way to identify the endpoint to materials commons. With that, and the location of the excel file and data folder within the endpoint, we can initiate the upload.
+
+We start by getting the identity of shared endpoint. Returning to your Globus Personal endpoint, bring up the web interface and click on the "Endpoints" tab (on the left side, under under the blue header bar). Click on "sharable by me" and find the endpoint that you created for sharing, in this demo case that is the endpoint **Share For Upload Demo". Click on it. And you will see an "Overview" panel, scroll down until you see the UUID entry for the endpoint and copy that entry (note the continent "copy" button). This is the id of the endpoint.
+
+Next go to the materials commons site and log in. Find the project in which you wish to create the experiment. (In our demo case, here, we will start a new project: Demo Project). Open the project:
+
+!(Screenshot of the new project)[images/help/etl/OpenDemoProject.png]
