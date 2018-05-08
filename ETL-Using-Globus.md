@@ -62,7 +62,7 @@ At this point, we have a shared endpoint that holds our Excel file with the spre
 
 To create the experiment and upload the files, we first need a way to identify the endpoint to materials commons. With that, and the location of the excel file and data folder within the endpoint, we can initiate the upload.
 
-We start by getting the identity of shared endpoint. Returning to your Globus Personal endpoint, bring up the web interface and click on the "Endpoints" tab (on the left side, under under the blue header bar). Click on "sharable by me" and find the endpoint that you created for sharing, in this demo case that is the endpoint **Share For Upload Demo". Click on it. And you will see an "Overview" panel, scroll down until you see the UUID entry for the endpoint and copy that entry (note the continent "copy" button). This is the id of the endpoint.
+We start by getting the identity of shared endpoint. Returning to your Globus Personal endpoint, bring up the web interface and click on the "Endpoints" tab (on the left side, under under the blue header bar). Click on "sharable by me" and find the endpoint that you created for sharing, in this demo case that is the endpoint **Share For Upload Demo". Click on it. And you will see an "Overview" panel, scroll down until you see the UUID entry for the endpoint and copy that entry (note the "copy" button). In our demo case, this is 6a0b54a6-5302-11e8-9060-0a6d4e044368. This is the id of the endpoint.
 
 Next go to the materials commons site and log in. Find the project in which you wish to create the experiment. (In our demo case, here, we will start a new project: Demo Project). Open the project:
 
