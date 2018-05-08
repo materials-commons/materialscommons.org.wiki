@@ -74,4 +74,20 @@ Click on the button "New Experiment from Excel File ETL", and make sure that the
 
 Click on the "Start Upload" button. After a short verification step, you will either see an error panel (which you can dismiss to correct the problems)...
 
-![Screenshot for upload error panel](images/help/etl/GlobusErrorPanel.png)
+![Screenshot of upload error panel](images/help/etl/GlobusErrorPanel.png)
+
+Or the "New Experiment..." button will have changed to "Check Status of excel File ETL" and clicking on that button will yield a status panel like the following, which shows that the upload is still in progress:
+
+![Screenshot in-progress status panel](images/help/etl/InProgressStatusPanel.png)
+
+Eventually, when the upload is finished the status panel will say so. The View Experiment action **does not work** (this is a known bug), hence the note that one must click "Sync" to see the results...
+
+![Screenshot finished status panel](images/help/etl/FinishedStatusPanel.png)
+
+So, click "Sync" to see the updated experiment list...
+
+![Screenshot of updated experiment list](images/help/etl/UpdatedExperimentList.png)
+
+And click on the experiment in that list to see the workflow build from the Excel file
+
+![Screenshot of final demo experiment workflow](images/help/etl/FinalDemoExperiment.png)
