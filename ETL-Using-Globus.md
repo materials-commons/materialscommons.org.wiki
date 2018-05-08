@@ -29,6 +29,8 @@ Now that you have a Globus Connect Endpoint setup and some portion of it is shar
 
 On you desktop, in this directory, make sure that there is a subdirectory that contains both the spreadsheet that you wish to use and the data directory containing the files that you want to upload. In this example, I will use a directory called **/~/Dropbox/ForGlobus/Test/** - as shown here:
 
-![Screenshot of Globus Web UI, showing content of test folder](images/help/etl/GlobusDropbox.png) 
+![Screenshot of Globus Web UI, showing content of test folder](images/help/etl/GlobusDropbox.png)
+
+For the sake of exposition, note the Excel file workflow.xlsx, and the folder data. Files describe in the excel file are in the data folder. We will make a shared folder of this location, as follows...
 
 ## Use your endpoint to build an Experiment with files
