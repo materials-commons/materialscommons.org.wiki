@@ -1,1 +1,1 @@
-ETL Using Globus
+In general, and especially, to upload a process a large spreadsheet or any spreadsheet with attached data, you will be using Globus in connection with Materials Commons Excel-file ETL.
