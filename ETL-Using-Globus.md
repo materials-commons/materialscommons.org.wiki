@@ -5,3 +5,8 @@ This section contains:
 * a description, in particular, on how to set up a Globus **endpoint** for Excel ETL in conjunction with the Materials Commons web interface, and
 * a description of how to use that endpoint to create experiments and upload data for those experiments using the Excel file spreadsheet format described in a previous section.
 
+## Links for installing a Globus Personal Endpoint
+
+## How to set up and endpoint for Excel ETL with Materials Commons
+
+## Using the Web Interface with your endpoint to build an Experiment with files
