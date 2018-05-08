@@ -88,6 +88,6 @@ So, click "Sync" to see the updated experiment list...
 
 ![Screenshot of updated experiment list](images/help/etl/UpdatedExperimentList.png)
 
-And click on the experiment in that list to see the workflow build from the Excel file
+And click on the experiment in that list to see the workflow built from the Excel file
 
 ![Screenshot of final demo experiment workflow](images/help/etl/FinalDemoExperiment.png)
