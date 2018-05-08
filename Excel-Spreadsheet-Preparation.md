@@ -50,3 +50,13 @@ The template index look like this:
 Its table can be sorted on all the columns except the description, and you can filter on the text or numbers in any field in the table. To sort click on the tables's column header - the screenshot shown has the table sorted A-Z on the template name (the left most column). Click again to change sort direction. To filter table items, start typing the word (or words) of number that you would like to filter on in the filter input at the top of the page, and table items will be limited (as you type) to those items matching what you have typed.
 
 The first column shows the template names. These are the names used in the "PROC:" tag (described above) for the identification of a process type. The entire name need not be typed (or copied) into the spreadsheet, a unique substring is sufficient. For example, for the template **Crystal Plasticity Finite Element** an tag of **PROC: Crystal Plasticity** would suffice, as there is no other process template name that matches that partial-name string.
+
+In setting up the process headers in the Excel file, one need to have a process template name, and (optionally) parameters or measurements. For example, this screenshot snippet (extracted from the image at the head of this section) shows the header for a **Heat Treatment** process:
+
+![Screenshot of Excel File header for Heat Treatment](images/help/etl/ETLExcelHeadersHeatTreatment.png)
+
+Note that the tag (one line), **PROC: Heat Treatment**, contains the process template name: **Heat Treatment**.
+
+If we go the the template index and look up the details for this template (that is, click on the name), we get a pop-up that shows the template details. It looks like this:
+
+![Screenshot of Heat Treatment Details](images/help/etl/TemplateDetailsHeatTreatment.png)
