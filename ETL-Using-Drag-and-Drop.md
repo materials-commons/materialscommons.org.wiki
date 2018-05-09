@@ -14,4 +14,8 @@ Fill in the Experiment name (required) and description if you wish (optional), t
 
 Click "UPLOAD" and wait. Note, at the time of writing out this documentation the upload using Drag and Drop is synchronous, that is there is no intermediate status, and you will see the "Loading..." message throughout the upload. If the upload takes too long, it will time out, and you will have to switch to [[using the Globus method|ETL Using Globus]] for upload. If the upload is sucessful, you will see the following ETL - Message pop-up:
 
-![Screenshot of drag and drop success message](images/help/etl/SuccessDragAndDropInputPanel.png
+![Screenshot of drag and drop success message](images/help/etl/SuccessDragAndDropInputPanel.png)
+
+Click the "DISMISS" button and then click the Sync button in the left-side panel to see the new experiment in the list of experiments.
+
+![Screenshot of new experiment in list](images/help/etl/ExperimentFromDragAndDropInput.png)
