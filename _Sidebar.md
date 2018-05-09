@@ -15,7 +15,7 @@ Table of Contents
     * [[General|Excel ETL for New Experiments]]
     * [[Excel Spreadsheet Preparation|Excel Spreadsheet Preparation]]
     * [[Details for using Globus|ETL Using Globus]]
-    * [[Using Drop and Drag|ETL Using Drop and Drag]]
+    * [[Using Drop and Drag|ETL Using Drag and Drop]]
     * [[Other methods|ETL Other methods]]
 * Other Material (External)
   * [[The Materials Commons Web Site|http://materialscommons.org]]
