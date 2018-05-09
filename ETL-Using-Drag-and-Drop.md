@@ -1,0 +1,1 @@
+In the case that you wish to build an experiment description without upload files you can use the Drag and Drop upload potion
