@@ -16,7 +16,7 @@ Table of Contents
     * [[Excel Spreadsheet Preparation|Excel Spreadsheet Preparation]]
     * [[Details for using Globus|ETL Using Globus]]
     * [[Using Drop and Drag|ETL Using Drag and Drop]]
-    * [[Using the CLI|ETL Using the Command Line Interface]]
+<!--    * [[Using the CLI|ETL Using the Command Line Interface]] -->
 * Other Material (External)
   * [[The Materials Commons Web Site|http://materialscommons.org]]
   * [[The project (PRISMS) web Site|http://www.prisms-center.org]] 
