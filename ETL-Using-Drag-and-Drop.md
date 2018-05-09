@@ -4,6 +4,10 @@ Go to the materials commons site and log in. Find or create the project in which
 
 ![Screenshot of the new project](images/help/etl/OpenDemoProject.png)
 
-Click on the button "New Experiment from Excel File ETL", and make sure that the "DRAG AND DROP" tab is selected:
+Click on the button "New Experiment from Excel File ETL", and make sure that the "DRAG AND DROP" tab is selected (note the reminder: this is the case that files will not be uploaded, even if they are specified in the spreadsheet).
 
-![Screenshot of using globus panel](images/help/etl/UsingDragAndDropInputPanel.png)
+![Screenshot of using drag and drop panel](images/help/etl/UsingDragAndDropInputPanel.png)
+
+Fill in the Experiment name (required) and description if you wish (optional), then drag and drop the excel file into the drop area on the user interface. Or, if you wish, you can click in the box and use the system file dialog to open the Excel file.
+
+![Screenshot of completed drag and drop panel](images/help/etl/CompletedDragAndDropInputPanel.png)
