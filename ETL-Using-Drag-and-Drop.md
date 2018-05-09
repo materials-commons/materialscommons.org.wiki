@@ -11,3 +11,5 @@ Click on the button "New Experiment from Excel File ETL", and make sure that the
 Fill in the Experiment name (required) and description if you wish (optional), then drag and drop the excel file into the drop area on the user interface. Or, if you wish, you can click in the box and use the system file dialog to open the Excel file.
 
 ![Screenshot of completed drag and drop panel](images/help/etl/CompletedDragAndDropInputPanel.png)
+
+Click "UPLOAD" and wait. Note, at the time of writing out this documentation the upload using Drag and Drop is synchronous, that is there is no intermediate status, and you will see the "Loading..." message throughout the upload. If the upload takes too long, it will time out, and you will have to switch to [[using the Globus method|xx]] for upload.
