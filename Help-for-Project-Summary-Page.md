@@ -55,19 +55,31 @@ In addition, this navigation bar contains the following items:
 
 ![Project Description](images/help/projects/PartsAndActions/01.ProjectDescription.png)
 
+Select this item to chance the project description: type a new description and click Save;
+or click Cancel
+
 #### Collaborators
 
 ![Project users list](images/help/projects/PartsAndActions/02.ProjectUsers.png)
+
+Select user with whom you wish to share this project. Any user selected becomes a co-author on the project. That person will be able to edit any part of the project and carry out any action on the project that the owner of the project can do (except delete the project; only the owner of the project is able to delete the project).
 
 #### Notes and To-do items
 
 ![Project notes and to-do list](images/help/projects/PartsAndActions/03.ProjectNotes.png)
 
+Use these interfaces to add note and do-to items to the project. Add to-do items and type the text for the item; delete the item, mark it Done, or check it off the list.
+
 #### Datasets
+
+A data set is a collections of project experiments, samples, and file, intended for publication. You can create datasets at the Project or Experiment level. Once published, a dataset becomes world readable and appears in the Materials Commons "Published Data" list. A dataset can be un-published and deleted. A published dataset can not be deleted. An unpublished dataset that is not deleted can be republished. 
 
 ![Project datasets](images/help/projects/PartsAndActions/04.0.ProjectDatasets.png)
 
+Use this interface to see your list of Project datasets, and select then for editing. When you add a new dataset the Edit panel will appear:
+
 ![Add project dataset](images/help/projects/PartsAndActions/04.1.AddProjectDataset.png)
+
 
 #### Experiments
 
