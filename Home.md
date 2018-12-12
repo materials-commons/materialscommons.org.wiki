@@ -8,3 +8,5 @@ Materials Commons is ...
 * A Collaborative workspace - multiple researchers on a project interact through experiment records, notes, workflow descriptions, and publication
 
 To learn more: see the [[Overview]] page.
+
+Detailed [[technical documentation|https://materials-commons.github.io/]] is also available.
