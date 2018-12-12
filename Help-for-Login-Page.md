@@ -27,15 +27,6 @@ of the page to be taken to the
 
 ![Navigation Links](images/help/login/TopLevelNavigationLinks.png)
 
-In some situations, after a sucessful registration, for example,
-you will see the full login page, as below. Again,
-simply enter the e-mail address of your account and your
-password to log in. When you do so, if the login is successful,
-you will land on the
-[[Materials Commons Projects Page|Help for Projects Index Page]]
-
-![image of login page](images/help/login/LoginScreenStartA.png)
-
 # Register New Account
 
 If you do not have an account, you can register for a new account.
