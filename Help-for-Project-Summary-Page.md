@@ -53,23 +53,45 @@ In addition, this navigation bar contains the following items:
 
 #### Project Description
 
+![Project Description](images/help/projects/PartsAndActions/01.ProjectDescription.png)
+
 #### Collaborators
+
+![Project users list](images/help/projects/PartsAndActions/02.ProjectUsers.png)
 
 #### Notes and To-do items
 
+![Project notes and to-do list](images/help/projects/PartsAndActions/03.ProjectNotes.png)
+
 #### Datasets
+
+![Project datasets](images/help/projects/PartsAndActions/04.0.ProjectDatesets.png)
+
+![Add project dataset](images/help/projects/PartsAndActions/04.1.AddProjectDateset.png)
 
 #### Experiments
 
 #### Samples
 
+![Project samples list](images/help/projects/PartsAndActions/05.ProjectSamples.png)
+
 #### All Files
+
+![Project Directories and Files](images/help/projects/PartsAndActions/06.ProjectFiles.png)
 
 #### Settings and Sync
 
+![Project Settings list](images/help/projects/PartsAndActions/07.ProjectSettings.png)
+
 #### Globus Commands
 
+![Globus Commands](images/help/projects/PartsAndActions/08.GlobusCommands.png)
+
 #### Shortcuts
+
+![Project directory shortcuts](images/help/projects/PartsAndActions/09.1.Shortcuts.png)
+
+![Setting the Project directory shortcuts](images/help/projects/PartsAndActions/09.2.SettingShortcuts.png)
 
 ### Experiments list and actions
 This panel contains the selection of experiment state, the experiment actions, and a list of experiments.
