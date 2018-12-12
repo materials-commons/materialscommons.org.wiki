@@ -11,44 +11,49 @@ the projects list on this page will be empty:
 
 ![image of Projects Site Main Page for New User](images/help/projects/LandingWithButton.png)
 
-On the top bar, on the right, are the help icon and the is the
+On the top bar, on the right, are the help icon and the
 "User Actions" Menu, a pulldown. These will appear in this navigation bar
-on every page that has to do with projects. The help button brings you
-these wiki pages. When you click on your user name, as indicated by the
+on every page that has to do with projects. 
+
+The help button brings you
+these wiki pages. 
+
+When you click on your user name, as indicated by the
 arrow drawn on the above screenshot, you get the user actions
-pull-down menu. This menu supports (1) changing your password,
-(2) setting a default project (under Account Settings),
-(3) viewing (and changing) your user API key,
-(4) creating a demo project (see next section),
-(5) going to the help pages,
-(6) viewing the Release Notes, and (6) logging out.
+pull-down menu. This menu supports (1) Account Settings, where you can: 
+changing your password, view your apikey, set your Globus User Name,
+Update the display name for your account, and annotate your affiliation,
+(2) Build, clone, edit your custom templates
+(3) Link out to these help pages
+(4) Review the Release Notes, 
+(5) Creating a demo project (see next section),
+and (6) logging out.
 Once you are logged in, your account name along with this pull down,
 will appear in this upper right position on all pages of the web site.
 
-If you set a default project, using the User Actions pull down menu,
-as described above, then your 'landing page', for the projects portion
-of the web site, will be set to the top level (detail) page of your
-default project:
-see the [[Project Summary|Help-for-Project-Summary-Page]] help page
-for details.
+Once you have created a project, it will be listed on this
+project-list page. Clicking on any such project in the listed projects, 
+will take you to the [[Project Summary|Help-for-Project-Summary-Page]] page,
+see there for details.
 
-The other actions that you can take on the Projects page are to
+The other actions that you can take on the Projects list page are to
 (1) create a project and (2) search projects. However before
 discussing those actions, lets look at how to create the demo project.
 
 ## Create the Demo Project
 
-The first time that you log in, you will see the empty Project page
+The first time that you log in, you will see the empty Projects list page
 as shown above. On that you will see the button
 to "Add DemoProject" (see above). This button will appear each time you
 return to the main projects page, until you create the Demo Project,
 or click the checkbox "Don't show this again"; after which,
-the "Add Demo Project" Button will be hidden.
+the "Add Demo Project" Button will be hidden. 
 
 To create the demo project, simply click the button.
 You will see a message to the effect that creating the demo project
-takes a few seconds and then the screen will refresh and
-you will have a demo project. The button will be hidden.
+takes a few seconds, after which, the screen will refresh and
+you will have a demo project. After a demo project has been created.
+The button will be hidden.
 
 After you create the demo project, it will show up in your project list:
 
@@ -62,10 +67,10 @@ create the demo project.
 
 Creating the demo project more then once no effect on a complete demo
 project; doing so will not create a second demo project. However, if
-you select the "Buildl Demo Project" action again and if any part of
+you select the "Build Demo Project" action again and if any part of
 the demo project has been deleted or altered, those parts of the
 normal demo project found to be missing will be restored to the
-existing demo project. Also, if the demo project have been delete, renamed,
+existing demo project. Also, if the demo project has been delete, renamed,
 or removed, it will be recreated.
 
 ## Create a new Project
@@ -91,5 +96,5 @@ Workflows ( ![Workflow count icon](images/help/projects/ProjectWorkflows.png) ),
 and Users. These artifacts will discussed in more detail in the
 section on the [[Experiment Pages|Help for Experiment Page]]
 
-When you click on the Project card, this opens a
+When you click on the Project name in the list, this opens a
 [[Project Page|Help-for-Project-Summary-Page]] for that the project.
