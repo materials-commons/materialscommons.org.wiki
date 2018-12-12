@@ -7,21 +7,18 @@ the demo project):
 
 ![The landing page for a Project](images/help/projects/ProjectSummaryWithDemo.png)
 
-On this page the banner is a summary of the Project and each of it's parts,
-a search interface, and the user action pull down menu
+On this page the top is the same as before: the toggles for Projects and Published data,
+a search interface, the help button, the Report Issue Button, and the user-action pull down menu
 (which we already encountered in the description of the top level
 [[Projects Page|Help-for-Projects-Index-Page]]).
-Just below the banner is a tab bar that lets you navigate through
-the main artifacts of the project, the Project title (with a button to
-switch to a new project), and the Quick Bar button. Below that the
-project description, project type filters, and the
-Start New Experiment button.
 
-We will cover each of these in detail:
+The left side panel shows the project parts and actions: the Project title (which is a button
+that will return you to this page), the Project Description, that list of people sharing the
+project, the Notes/To-dos panel, the Project-Datasets panel, the Experiments list opener (with
+the number of experiments, the Samples panel, the Files panel, the Settings panel, the Sync button,
+the Globus Commands, and the Shortcuts list. See the section "Left Side Navigation Bar", below.
 
-![Project page Banner left side](images/help/projects/ProjectPageBanner1.png)
-
-In the upper left corner of the page, the Materials Commons buttons
+Just to review, In the upper left corner of the page, the Materials Commons buttons
 are used to navigate to the top level pages of the site. Clicking on
 the 'Projects' link will return you to the top level of the
 Project management area of the site
@@ -35,27 +32,6 @@ all or part of an experiment name and hit return.
 The matching experiments will show in the experiments list. To reset
 the search, refresh the page.
 
-![Project page Banner tab bar](images/help/projects/ProjectPageBanner2.png)
-
-Below the Materials Commons buttons, there is a tab bar that let's you
-look at details of the project. The tabs are for Home, Experiments,
-Samples, Files, and Settings. The Home tab returns you to the Project
-Summary page; and the Experiments, Samples, and Files tabs show a list of
-those parts of the project with options on each list. The Setting shows
-the projects settings panel, which consists of the list of users that
-have access to the project.
-
-![Project page Banner search and title](images/help/projects/ProjectPageBanner3.png)
-
-The middle part of this banner shows the
-the project title, and the "switch" button.
-The "switch" button is a short-cut to switch to another project.
-It takes you to the to the top level
-[[Projects Index Page|Help-for-Projects-Index-Page]] where you can
-select a different project from the list of your projects.
-
-![Project page Banner right side](images/help/projects/ProjectPageBanner4.png)
-
 On the right side of this banner is the User Action pull down menu
 (which we encountered in the help on the
 [[Projects Index Page|Help-for-Projects-Index-Page]]), and a link to
@@ -65,11 +41,39 @@ to help@materialcommons.org. Use this to report any problems
 that you are having. When you report a problem, please try to be as
 detail as possible about what you were doing at the time, what went wrong,
 and what you expected to happen instead. Obviously, if your message says
-something like "it dosn't work", we can't be of much help.
+something like "it doesn't work", we can't be of much help.
 
-![Project page Banner experiment list filters](images/help/projects/ProjectPageBanner5.png)
+The '?' icon links you to these help pages.
 
-On the projects list page, to the right of the "Project Description"
+### Left-Side Navigation Bar
+
+The navigation bar, on the left, starts with the name of the project, which is also the
+"home" button; clicking on it will bring you back to the starting page.
+In addition, this navigation bar contains the following items:
+
+#### Project Description
+
+#### Collaborators
+
+#### Notes and To-do items
+
+#### Datasets
+
+#### Experiments
+
+#### Samples
+
+#### All Files
+
+#### Settings and Sync
+
+#### Globus Commands
+
+#### Shortcuts
+
+### Experiments list and actions
+This panel contains the selection of experiment state, the experiment actions, and a list of experiments.
+On at the top of the experiments-list panel
 field is a set of radio buttons that filter Experiments by activity state.
 When we look at details panel of the Experiment page, you will see that
 an Experiment can be in one of three states: Active, Completed, or On Hold.
