@@ -65,9 +65,9 @@ In addition, this navigation bar contains the following items:
 
 #### Datasets
 
-![Project datasets](images/help/projects/PartsAndActions/04.0.ProjectDatesets.png)
+![Project datasets](images/help/projects/PartsAndActions/04.0.ProjectDatasets.png)
 
-![Add project dataset](images/help/projects/PartsAndActions/04.1.AddProjectDateset.png)
+![Add project dataset](images/help/projects/PartsAndActions/04.1.AddProjectDataset.png)
 
 #### Experiments
 
@@ -89,9 +89,9 @@ In addition, this navigation bar contains the following items:
 
 #### Shortcuts
 
-![Project directory shortcuts](images/help/projects/PartsAndActions/09.1.Shortcuts.png)
+![Project directory shortcuts](images/help/projects/PartsAndActions/09.0.Shortcuts.png)
 
-![Setting the Project directory shortcuts](images/help/projects/PartsAndActions/09.2.SettingShortcuts.png)
+![Setting the Project directory shortcuts](images/help/projects/PartsAndActions/09.1.SettingShortcuts.png)
 
 ### Experiments list and actions
 This panel contains the selection of experiment state, the experiment actions, and a list of experiments.
