@@ -5,7 +5,7 @@ Experiments they will be listed on this page as well. The initial state
 of this page might look something like this (shown here using
 the demo project):
 
-![The landing page for a Project](images/help/projects/ProjectSummeryWithDemo.png)
+![The landing page for a Project](images/help/projects/ProjectSummaryWithDemo.png)
 
 On this page the banner is a summary of the Project and each of it's parts,
 a search interface, and the user action pull down menu
