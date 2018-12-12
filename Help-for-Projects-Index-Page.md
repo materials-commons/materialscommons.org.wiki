@@ -89,10 +89,10 @@ Projects list, as so:
 ![Projects Site Main Page with new project](images/help/projects/LandingWithProjects.png)
 
 Each project row indicates a summary count of the Experiments
-( ![Experiments count icon](images/help/projects/ProjectExperiments.png) ),
-Samples ( ![Sample count icon](images/help/projects/ProjectSamples.png) ),
-Files ( ![File count icon](images/help/projects/ProjectFiles.png) ),
-Workflows ( ![Workflow count icon](images/help/projects/ProjectWorkflows.png) ),
+( ![Experiments count icon](images/help/projects/icons/ProjectExperiments.png) ),
+Samples ( ![Sample count icon](images/help/projects/icons/ProjectSamples.png) ),
+Files ( ![File count icon](images/help/projects/icons/ProjectFiles.png) ),
+Workflows ( ![Workflow count icon](images/help/projects/icons/ProjectWorkflows.png) ),
 and Users. These artifacts will discussed in more detail in the
 section on the [[Experiment Pages|Help for Experiment Page]]
 
