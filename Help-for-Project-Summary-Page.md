@@ -85,7 +85,13 @@ Use this interface to see your list of Project datasets, and select then for edi
 
 ![Add project dataset](images/help/projects/PartsAndActions/04.1.AddProjectDataset.png)
 
-Set the name of the dataset, then select the experiments you want covered by the dataset (EXPERIMENTS tab). and then select the samples from those experiments that you want covered by the dataset (SAMPLES tab). This initial selection will determine what processes and files are initially included in the dataset. 
+Set the name of the dataset, then select the experiments you want covered by the dataset (EXPERIMENTS tab). and then select the samples from those experiments that you want covered by the dataset (SAMPLES tab). This initial selection will determine what processes and files are initially included in the dataset.
+
+![Edit project dataset details](images/help/projects/PartsAndActions/04.2.EditDetails.png)
+
+![Edit project dataset samples](images/help/projects/PartsAndActions/04.2.EditSamples.png)
+
+![Edit project dataset files](images/help/projects/PartsAndActions/04.2.EditFiles.png)
 
 #### Experiments
 
