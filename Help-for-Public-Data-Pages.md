@@ -53,21 +53,26 @@ deleting comments on the Comments Panel. Other then that, you may browse the
 content of any Published Dataset, using this page and it's panels.
 
 ### Overview Panel
-When first viewing a dataset's details you, or when you click on the Overview tab of the dataset detail page,
+When first viewing a dataset's details, or when you click on the Overview tab of the dataset detail page,
 you will see this panel:
 ![Overview Panel](images/help/datasets/Overview-Dataset.png)
 
 Note the Title of the dataset, the checkbox "I found this dataset useful" (only shown when you are logged in) and the tabs to
 navigate to the other panels. These will appear on the top of each panel.
 
-In the Overview Panel, in addition, are shown: the dataset description, dataset authors and owner, funding source(s), publication date, view/use license, DOI, Tags, and link to download the dataset (as a zip file).
-Since a number of the fields are options, not every field will appear in every dataset's details.
+In the Overview Panel, in addition, are shown: the dataset description, dataset authors and owner, funding source(s), publication date, view/use license, DOI, Tags, and the link to download the dataset (as a zip file).
+Since a number of the fields are optional, not every field will appear in every dataset's details.
 
-Also, the download link is not available if you are not logged in. And, at times, the link will be disabled if the zip file is being rebuilt.
+The download link is not available if you are not logged in. And, at times, the link will be disabled if the zip file is being rebuilt.
 
 ### Workflow Panel
+The workflow panel shows the network of published workflow processes:
 
 ![Workflow Panel](images/help/datasets/Workflow-Dataset.png)
+
+Since not all of the Experiments processes are necessarily published, the graph of processes may be disconnected.
+ 
+You can navigate in panel to discover the samples used in each process step and the files associated with that process step and/or the sample. For details on navigation see the section on [the workflow panel](Help-for-Workflow-Panel) in the Help section on the Experiment Page and Panels.
 
 ### Files Panel
 
