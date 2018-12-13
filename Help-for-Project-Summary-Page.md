@@ -115,19 +115,33 @@ The Edit Files panel lets you add files or remove files from dataset.
 The Experiments button in the left-side menu shows the number of experiments. If you click on it you will see a popup-menu of the list of experiments. Click off the menu to close it, click on the menu to select an experiment. We will cover the details of the Experiment editing options in a separate set of help pages. See [Experiment Page](Help-for-Experiment-Page) in the Experiment Page and Panels part of the Help pages.
 
 #### Samples
+In the Samples panel you can view all the samples in the project. Shown are the sample name, its experiment, the data the sample was noted, the number of files associated with the sample, and the number of processes that the sample is effected by (e.g. Created, Transformed, Measured).
 
-![Project samples list](images/help/projects/PartsAndActions/05.ProjectSamples.png)
+![Project samples list](images/help/projects/PartsAndActions/05.0.ProjectSamples.png)
+
+Clicking on the name of the sample will show the sample process graph: the processes effecting the sample an the order in which they occur in the relevant experiment's process workflow.
+
+![Project samples list](images/help/projects/PartsAndActions/05.1.SamplePanel.png)
 
 #### All Files
 
+The All Files panel shows the projects directory structure and the files within that structure. Initially shown are the top level directory (with the same name as the project) and it's contents: file and directory list on the left and files list with details on the right. Clicking on a directory on the left side will open it in the files and directories display and show it's files in the right-side (file-list) panel.
+
 ![Project Directories and Files](images/help/projects/PartsAndActions/06.ProjectFiles.png)
 
+The the top of the right side (file-list) panel shows a set of directory and file action buttons (left to right): upload file(s), add directory, rename current directory, download selected file(s), delete selected file(s), move files and/or directories into this directory.
+
+The file list can be filtered by name and/or type to limit the list of files shown. For example, to make search and selection easier.
+
 #### Settings and Sync
+
+The settings panel is used to change the name of the project and the Sync button is used to synchronize the contents of the project with changes that may have happened elsewhere, as (for example) with a Globus upload.
 
 ![Project Settings list](images/help/projects/PartsAndActions/07.ProjectSettings.png)
 
 #### Globus Commands
 
+The Globus Commands are buttons that can be used to pair Material Commons with the globus interface to upload files to the project or download from the project. The Status button show the status of upload and download when there are background tasks that are necessary to complete long-running requests (greater the 2 min). The details of these commands/actions are described in the [section on Globus Command|Help-For-Globus-Commands].
 ![Globus Commands](images/help/projects/PartsAndActions/08.GlobusCommands.png)
 
 #### Shortcuts
