@@ -1,8 +1,8 @@
 ## Public data pages
 
 The 'home page' of the Materials Commons web application is the public
-dataset list page. Published data from the Materials Commons is displayed
-here. When you are new to the site and link to the base url, for example
+dataset-list page. Here, published data from the Materials Commons is displayed.
+When you are new to the site and link to the base url, for example
 <https://materialscommons.org>, you will 'land' on this page:
 
 ![Public Dataset list](images/PublicSiteMain.png)
@@ -11,7 +11,8 @@ here. When you are new to the site and link to the base url, for example
 
 Before describing the detail of this page and the pages it links to,
 a brief note about getting to the other parts of the Materials Commons
-web applicaiton from here. You login to the site, but clicking on the
+web application from here. In order to view the "Projects" page, you
+will need to log into the site, by clicking on the
 "LOGIN/REGISTER" link in the upper right hand corner of the page;
 obviously, this is also the link to use to register for a new account.
 These functions (login and registration) are covered in the
@@ -25,7 +26,7 @@ logged in, the 'Projects' link will take you to the project management
 area in the application. The 'Published Data' link will return you to
 this page.
 
-## Nagivating in the Public Data
+## Navigating in the Public Data
 
 Starting from the Public Data list page (shown above), you can view the
 list of most often viewed datasets (tab: TOP VIEWED DATASETS) or
