@@ -26,9 +26,9 @@ logged in, the 'Projects' link will take you to the project management
 area in the application. The 'Published Data' link will return you to
 this page.
 
-## Navigating in the Public Data
+## Navigating in the Published Data
 
-Starting from the Public Data list page (shown above), you can view the
+Starting from the Published Data list page (shown above), you can view the
 list of most often viewed datasets (tab: TOP VIEWED DATASETS) or
 the list of most recently published datasets (tab: RECENT DATASETS).
 The 'Search...' text area can be used to filter the portion of the
@@ -38,39 +38,31 @@ text in the title or description of the dataset item in the list.
 If you click on the title of an entry in a dataset list, you will see a
 dataset details page.
 
-## The Dataset Details Page
+## The Dataset Details Panels
 
-The dataset details page consists of three sections, shown below. The top
-section is a list of all of the dataset's meta data: Authors, Description,
-the person who published the dataset, the funding agent (if give), the date
-of publication, the license, the number of files. If you are logged in,
-you will also see a link to download the zip file of the dataset content.
+The dataset details page consists of four panels, shown below.
+These are: Overview, Workflow, Files, and Comments. Clicking on the tab with panel's name
+will bring that panel to view.
 
-The next section, shows the process workflow diagram of the dataset.
-Navigiation of this diagram is covered in the help pages on [workflow
-navigation](). If you are not logged in, this is the final section
-of the page.
+A few of the features herein, require that you be logged in; specifically:
+setting or unsetting the "I found this dataset useful" at the top of each panel,
+downloading the dataset (zip file) on the Overview Panel, viewing the thumbnail
+images in the Files panel, and adding, editing,
+deleting comments on the Comments Panel. Other then that, you may browse the
+content of any Published Dataset, using this page and it's panels.
 
-If, however, you are logged in, there will be one additional section: a
-tale of the files associated with the workflow. Shown, for each file, is
-a thumbnail image (if possible), a filename, the file type, and the file
-size. As the number of files can be very large, this table is paginated;
-use the table navigation links at the bottom of the table to navigate
-among the pages.
+### Overview Panel
+![Overview Panel](images/help/datasets/Overview-Dataset.png)
 
-## Images of sections of the details page
+### Workflow Panel
 
-The top portion of the page is the datasets meta-data.
+![Workflow Panel](images/help/datasets/Workflow-Dataset.png)
 
-![Metadata portion](images/help/datasets/DatasetDetailTop.png)
+### Files Panel
 
-The next portion, the interactive workflow diagram, is the middle portion
-if you are logged in, and the last portion of the page, otherwise.
+![Files Panel](images/help/datasets/Files-Dataset.png)
 
-![Workflow diagram](images/help/datasets/DatasetDetailMiddle.png)
+### Comments Panel
 
-If you are logged in, the file portion of the page is a table of the
-files in the dataset.
-
-![File table](images/help/datasets/DatasetDetailBottom.png)
+![Comments Panel](images/help/datasets/Comments-Dataset.png)
 
