@@ -1,8 +1,7 @@
 ## Public data pages
 
 The 'home page' of the Materials Commons web application is the public
-dataset-list page. Here, published data from the Materials Commons is displayed.
-When you are new to the site and link to the base url, for example
+dataset-list page. When you browse to the site's base url,
 <https://materialscommons.org>, you will 'land' on this page:
 
 ![Public Dataset list](images/PublicSiteMain.png)
