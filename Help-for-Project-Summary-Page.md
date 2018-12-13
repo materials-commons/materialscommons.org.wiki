@@ -89,9 +89,9 @@ Set the name of the dataset, then select the experiments you want covered by the
 
 ![Edit project dataset details](images/help/projects/PartsAndActions/04.2.EditDetails.png)
 
-![Edit project dataset samples](images/help/projects/PartsAndActions/04.2.EditSamples.png)
+![Edit project dataset samples](images/help/projects/PartsAndActions/04.3.EditSamples.png)
 
-![Edit project dataset files](images/help/projects/PartsAndActions/04.2.EditFiles.png)
+![Edit project dataset files](images/help/projects/PartsAndActions/04.4.EditFiles.png)
 
 #### Experiments
 
