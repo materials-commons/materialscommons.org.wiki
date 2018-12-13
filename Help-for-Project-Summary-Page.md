@@ -19,7 +19,7 @@ project, the Notes/To-dos panel, the Project-Datasets panel, the Experiments lis
 the number of experiments), the Samples panel, the Files panel, the Settings panel, the Sync button,
 the Globus Commands, and the Shortcuts list. See the section "Left Side Navigation Bar", below.
 
-The right side shows a list of Experiments with the experiment actions. For a brief introduction, see the section "Experiments list and actions", below, at the end of this page. For a detailed description see the Help pages in the "Experiment Page and Panels" section of the help pages (in the Table of Contents side bar, top right of the page), and specifically starting with the [Experiment Page|Help-for-Experiment-Page] help page. 
+The right side shows a list of Experiments with the experiment actions. For a brief introduction, see the section "Experiments list and actions", below, at the end of this page. For a detailed description see the Help pages in the "Experiment Page and Panels" section of the help pages (in the Table of Contents side bar, top right of the page), and specifically starting with the [[Experiment Page|Help-for-Experiment-Page]] help page. 
 
 A brief review the functions of the top-most banner.
 In the upper left corner of the page, the Materials Commons buttons
@@ -52,10 +52,10 @@ something like "it doesn't work", we can't be of much help.
 The '?' icon links you to these help pages.
 
 ### Experiments list and actions
-When you return to the project home page, 
-This panel contains the selection of experiment state, the experiment actions, and a list of experiments.
-On at the top of the experiments-list panel
-field is a set of radio buttons that filter Experiments by activity state.
+In the right side of the projects page is the panel containing the list of experiments for the project.
+At the top of that experiments-list panel is set of radio buttons that show 
+Experiments in the list by activity state: 'active', 'completed', and 'on hold'. The activity state of
+an experiment is set in the [experiment detail panel](Help-for-Other-Panels-on-Experiment-Page#detail-panel) described elsewhere.
 When we look at details panel of the Experiment page, you will see that
 an Experiment can be in one of three states: Active, Completed, or On Hold.
 By default, you are viewing only those Experiments that are active.
