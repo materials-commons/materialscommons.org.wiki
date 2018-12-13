@@ -67,13 +67,13 @@ or click Cancel
 
 ![Project users list](images/help/projects/PartsAndActions/02.ProjectUsers.png)
 
-Select user with whom you wish to share this project. Any user selected becomes a co-author on the project. That person will be able to edit any part of the project and carry out any action on the project that the owner of the project can do (except delete the project; only the owner of the project is able to delete the project).
+Select user with whom you wish to share this project. Any user selected becomes a co-author on the project. That person will be able to edit any part of the project and carry out any action on the project that is permitted to the owner of the project (except "delete the project"; only the owner of the project is able to delete the project).
 
 #### Notes and To-do items
 
 ![Project notes and to-do list](images/help/projects/PartsAndActions/03.ProjectNotes.png)
 
-Use these interfaces to add note and do-to items to the project. Add to-do items and type the text for the item; delete the item, mark it Done, or check it off the list.
+Use these interfaces to add notes and do-to items to the project. For the to-do items, click "ADD TO-DO" and type the text for the item; delete the item, mark it Done, or check it off the list. For notes, click "ADD NOTE" and type the title and content of the note in the right side edit panel. Click "DONE" to save the note. For the text of the note, styling with GitHub markdown is supported; click the "Styling with..." link to see markdown docs.
 
 #### Datasets
 
@@ -81,10 +81,11 @@ A data set is a collections of project experiments, samples, and file, intended 
 
 ![Project datasets](images/help/projects/PartsAndActions/04.0.ProjectDatasets.png)
 
-Use this interface to see your list of Project datasets, and select then for editing. When you add a new dataset the Edit panel will appear:
+Use this interface to see your list of Project datasets, and select then for editing. Published dataset can not be edited. To edit a dataset un-publish it first. To add an new dataset, click "ADD DATASET". When you add a new dataset the Initialize Database panel will appear:
 
 ![Add project dataset](images/help/projects/PartsAndActions/04.1.AddProjectDataset.png)
 
+Set the name of the dataset, then select the experiments you want covered by the dataset (EXPERIMENTS tab). and then select the samples from those experiments that you want covered by the dataset (SAMPLES tab). This initial selection will determine what processes and files are initially included in the dataset. 
 
 #### Experiments
 
