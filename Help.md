@@ -1,5 +1,5 @@
 The help pages are divided into four major sections:
-* Help for the [[Public Data Pages|Help for Public Data Pages]].
+* Help for the [[Public Data Pages|Help for Public Data Pages]]; the "home page" of the Materials Commons site.
 * Help on the [[Login Page|Help for Login Page]] and the processes of logging in, registering for an account, and resetting your password.
 * Help for the Project Pages, the [[Projects Index Page|Help-for-Projects-Index-Page]] for creating a new project, searching among projects and opening a project. And the [[Project Summary Page|Help-for-Project-Summary-Page]] for changing project status, creating a new experiment, and selecting an existing experiment.
 * Help for the [[Experiment Page|Help for Experiment Page]]: actions that you can take within the experiment display (page and panels) that effect the Experiment or its parts: [[Details|Help-for-Other-Panels-on-Experiment-Page#detail-panel]], [[Tasks|Help-for-Other-Panels-on-Experiment-Page#tasks-panel]], [[Notes|Help-for-Other-Panels-on-Experiment-Page#notes-panel]], [[Datasets|Help-for-Other-Panels-on-Experiment-Page#datasets-panel]], [[Samples|Help-for-Other-Panels-on-Experiment-Page#samples-panel]], [[Files|Help-for-Other-Panels-on-Experiment-Page#files-panel]], and [[Workflow|Help for Workflow Panel]].
