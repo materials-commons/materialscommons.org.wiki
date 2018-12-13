@@ -19,7 +19,7 @@ project, the Notes/To-dos panel, the Project-Datasets panel, the Experiments lis
 the number of experiments), the Samples panel, the Files panel, the Settings panel, the Sync button,
 the Globus Commands, and the Shortcuts list. See the section "Left Side Navigation Bar", below.
 
-The right side shows a list of Experiments with the experiment actions. See the section "Experiments list and actions", below.
+The right side shows a list of Experiments with the experiment actions. For a brief introduction, see the section "Experiments list and actions", below. For a detailed description see the Help pages in the "Experiment Page and Panels" section of the help pages (in the Table of Contents side bar, top right of the page), and specifically starting with the [Experiment Page|Help-for-Experiment-Page] help page. 
 
 A brief review the functions of the top-most banner.
 In the upper left corner of the page, the Materials Commons buttons
