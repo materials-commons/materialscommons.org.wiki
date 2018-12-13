@@ -51,6 +51,19 @@ something like "it doesn't work", we can't be of much help.
 
 The '?' icon links you to these help pages.
 
+### Experiments list and actions
+When you return to the project home page, 
+This panel contains the selection of experiment state, the experiment actions, and a list of experiments.
+On at the top of the experiments-list panel
+field is a set of radio buttons that filter Experiments by activity state.
+When we look at details panel of the Experiment page, you will see that
+an Experiment can be in one of three states: Active, Completed, or On Hold.
+By default, you are viewing only those Experiments that are active.
+To view Experiments in other states, click the corresponding radio button.
+
+Finally there is the Create New Experiment button which we will
+cover in the next section.
+
 ### Left-Side Navigation Bar
 
 The navigation bar, on the left, starts with the name of the project, which is also a
@@ -158,50 +171,3 @@ These settings can be modified using the "Add/Modify Shortcuts" button, which wi
 ![Setting the Project directory shortcuts](images/help/projects/PartsAndActions/09.1.SettingShortcuts.png)
 
 If there are additional top-level directories that will be listed as unselected and can be selected. The default top level directories can be deselected. Those changes will be reflected in the list of shortcuts.
-
-### Experiments list and actions
-When you return to the project home page, 
-This panel contains the selection of experiment state, the experiment actions, and a list of experiments.
-On at the top of the experiments-list panel
-field is a set of radio buttons that filter Experiments by activity state.
-When we look at details panel of the Experiment page, you will see that
-an Experiment can be in one of three states: Active, Completed, or On Hold.
-By default, you are viewing only those Experiments that are active.
-To view Experiments in other states, click the corresponding radio button.
-
-Finally there is the Create New Experiment button which we will
-cover in the next section.
-
-## Create a New Experiment
-
-The 'Start New Experiment' button will do just that. When you click on it,
-you will see the Create Experiment dialog.
-
-<img src="images/help/projects/ProjectPageCreateExperimentPanel.png"
-width="340" height="258" alt="Project page New Experiment dialog">
-
-Where you set the name and description of the new experiment.
-Only the name is required (the description being optional). Any
-additional values for the Experiment are set in the Experiment page
-itself, discussed in the section on the
-[[Experiment Page|Help for Experiment Page]]. You will also be able,
-on that page, to edit the Name and description. Clicking Submit
-on this dialog, takes you directly to the
-[[Details Panel|Help for Other Panels on Experiment Page]] of
-the newly created experiment.
-
-Creating a new experiment also effects the Project summary display.
-The experiment will be listed in the list of experiments
-for the project.
-
-![Project page with experiment card](images/help/projects/ProjectPageCreateExperimentResults.png)
-
-Once created, the experiment appears in the "experiment card" display in
-the Project page (shown directly above). Each card contains a summary of
-the main attributes of the Experiment description: the title; the
-description; the date/time the record was last updated; the numbers of
-Publications, Samples, Processes, Datasets, Files and Notes in the
-Experiments record; and the Description of the experiment.
-
-Clicking on the Experiment card takes you to the
-[[Experiment Page|Help for Experiment Page]].
