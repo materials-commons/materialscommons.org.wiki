@@ -11,6 +11,8 @@ Table of Contents
     * [[Experiment Page|Help for Experiment Page]]
     * [[Workflow Panel|Help for Workflow Panel]]
     * [[Other Panels|Help for Other Panels on Experiment Page]]
+  * Globus Commands
+    * [[Using Globus|Help for Globus Commands]]
   * ETL with Excel Spreadsheets
     * [[General|Excel ETL for New Experiments]]
     * [[Excel Spreadsheet Preparation|Excel Spreadsheet Preparation]]
