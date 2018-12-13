@@ -19,7 +19,10 @@ project, the Notes/To-dos panel, the Project-Datasets panel, the Experiments lis
 the number of experiments), the Samples panel, the Files panel, the Settings panel, the Sync button,
 the Globus Commands, and the Shortcuts list. See the section "Left Side Navigation Bar", below.
 
-Just to review, In the upper left corner of the page, the Materials Commons buttons
+The right side shows a list of Experiments with the experiment actions. See the section "Experiments list and actions", below.
+
+A brief review the functions of the top-most banner.
+In the upper left corner of the page, the Materials Commons buttons
 are used to navigate to the top level pages of the site. Clicking on
 the 'Projects' link will return you to the top level of the
 Project management area of the site
@@ -146,11 +149,18 @@ The Globus Commands are buttons that can be used to pair Material Commons with t
 
 #### Shortcuts
 
+Shortcuts are links to selected directories in the projects directory structure. By default there are links to three pre-defined directories: Literature, Presentations, and Project Documents.
+
 ![Project directory shortcuts](images/help/projects/PartsAndActions/09.0.Shortcuts.png)
+
+These settings can be modified using the "Add/Modify Shortcuts" button, which will bring up the panel:
 
 ![Setting the Project directory shortcuts](images/help/projects/PartsAndActions/09.1.SettingShortcuts.png)
 
+If there are additional top-level directories that will be listed as unselected and can be selected. The default top level directories can be deselected. Those changes will be reflected in the list of shortcuts.
+
 ### Experiments list and actions
+When you return to the project home page, 
 This panel contains the selection of experiment state, the experiment actions, and a list of experiments.
 On at the top of the experiments-list panel
 field is a set of radio buttons that filter Experiments by activity state.
