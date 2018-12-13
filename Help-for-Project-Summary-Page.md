@@ -14,9 +14,9 @@ a search interface, the help button, the Report Issue Button, and the user-actio
 [[Projects Page|Help-for-Projects-Index-Page]]).
 
 The left side panel shows the project parts and actions: the Project title (which is a button
-that will return you to this page), the Project Description, that list of people sharing the
+that will return you to this page), the Project Description, the list of people sharing the
 project, the Notes/To-dos panel, the Project-Datasets panel, the Experiments list opener (with
-the number of experiments, the Samples panel, the Files panel, the Settings panel, the Sync button,
+the number of experiments), the Samples panel, the Files panel, the Settings panel, the Sync button,
 the Globus Commands, and the Shortcuts list. See the section "Left Side Navigation Bar", below.
 
 Just to review, In the upper left corner of the page, the Materials Commons buttons
@@ -27,11 +27,13 @@ Project management area of the site
 Clicking on the 'Published Data' link will take you to the top level
 [[Public Data Page|Help for Public Data Pages]].
 
-Next to the these top level navigation links is the Search interface.
-To search just type in
-all or part of an experiment name and hit return.
-The matching experiments will show in the experiments list. To reset
-the search, refresh the page.
+Next to the these top level navigation links is the "Search Project..." text entry.
+To search just type some part of any name in the project
+(for example, part of a sample name). When you hit return the
+search index will retrieve those object (Files, Samples, Experiments)
+that match the search string. To reset the search, click on the
+project title at the top of the left-side navigation bar, or 
+refresh the page in the browser.
 
 On the right side of this banner is the User Action pull down menu
 (which we encountered in the help on the
@@ -48,8 +50,10 @@ The '?' icon links you to these help pages.
 
 ### Left-Side Navigation Bar
 
-The navigation bar, on the left, starts with the name of the project, which is also the
-"home" button; clicking on it will bring you back to the starting page.
+The navigation bar, on the left, starts with the name of the project, which is also a
+"home" button; clicking on it will bring you back to the starting page, that is the list of 
+experiments, shown above.
+
 In addition, this navigation bar contains the following items:
 
 #### Project Description
