@@ -85,15 +85,34 @@ Use this interface to see your list of Project datasets, and select then for edi
 
 ![Add project dataset](images/help/projects/PartsAndActions/04.1.AddProjectDataset.png)
 
-Set the name of the dataset, then select the experiments you want covered by the dataset (EXPERIMENTS tab). and then select the samples from those experiments that you want covered by the dataset (SAMPLES tab). This initial selection will determine what processes and files are initially included in the dataset.
+Set the name of the dataset, then select the experiments you want covered by the dataset (EXPERIMENTS tab). and then select the samples from those experiments that you want covered by the dataset (SAMPLES tab). This initial selection will determine what experiments are used for the source of samples, processes, and files, for the dataset. And when set of samples are initially offered as a the ones involved in the selected processes. These selections can be changed later in the dataset edit panels.
+
+When you initially add a dataset, it will be displayed in the dataset list, as shown above. In our example, the Demo Dataset was added and it appears in the list of datasets. Click on the dataset name to open the initial dataset edit panel:
 
 ![Edit project dataset details](images/help/projects/PartsAndActions/04.2.EditDetails.png)
 
+At the top of the panel a button to "SAVE CHANGES" to the details of the dataset, a button to "CANCEL" the edit,
+and a button to "PUBLISH" the dataset. 
+
+In this edit-details panel you can set the details of the datasets metadata: name (rename), description, institution, funding, license, tags/keywords (comma seperated), authors, and releted papers.
+
+You can also add a DOI to the dataset. Once you have added a DOI to a dataset, it can not be deleted. It can be unpublished, and this will remove it from the published dataset list, but the DOI requires that the we keep the dataset record, so it can not be deleted. If someone follows the link from the DOI to an unpublished dataset, they will see a message to the effect that the dataset is unpublished, most likely because it is being edited by the owner, and to check back later.
+
+Once you have set the desired values be sure to click "SAVE CHANGES" at the top of the panel.
+
+The tabs: Details, Samples, Files, will take you to the those panels in the edit panel.
+
+The Edit Samples panel lets you select, and add or remove samples from the dataset. Be sure to 
+"SAVE CHANGES" before leaving the panel, or "DISCARD" the changes made to reset.
+
 ![Edit project dataset samples](images/help/projects/PartsAndActions/04.3.EditSamples.png)
+
+The Edit Files panel lets you add files or remove files from dataset.
 
 ![Edit project dataset files](images/help/projects/PartsAndActions/04.4.EditFiles.png)
 
 #### Experiments
+The Experiments button in the left-side menu shows the number of experiments. If you click on it you will see a popup-menu of the list of experiments. Click off the menu to close it, click on the menu to select an experiment. We will cover the details of the Experiment editing options in a separate set of help pages. See [Experiment Page](Help-for-Experiment-Page) in the Experiment Page and Panels part of the Help pages.
 
 #### Samples
 
