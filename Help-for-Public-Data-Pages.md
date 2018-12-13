@@ -70,15 +70,18 @@ The workflow panel shows the network of published workflow processes:
 
 ![Workflow Panel](images/help/datasets/Workflow-Dataset.png)
 
-Since not all of the Experiments processes are necessarily published, the graph of processes may be disconnected.
+Since not all of the Experiment's processes are necessarily published, the graph of processes may be disconnected.
  
-You can navigate in panel to discover the samples used in each process step and the files associated with that process step and/or the sample. For details on navigation see the section on [the workflow panel](Help-for-Workflow-Panel) in the Help section on the Experiment Page and Panels.
+You can navigate in this panel to discover details about the processes, samples, and files of the experiment. For example, you can discover the samples used in each process step and the files associated with that process step and/or the sample. For details on navigation in this panel see the section on [the workflow panel](Help-for-Workflow-Panel) in the Help section on Experiment Page and Panels.
 
 ### Files Panel
-
+The files panel is a list of all of the files in the dataset:
 ![Files Panel](images/help/datasets/Files-Dataset.png)
 
-### Comments Panel
+Shown are the file name, file type, and file size. In addition, if you are logged in, you will see a thumbnail image for file content that can be rendered. These are the files that will be downloaded in the dataset's zip file (see the description of the Overview Panel, above).
 
+### Comments Panel
+In the comments panel you can view comments on the dataset left by yourself and others.
 ![Comments Panel](images/help/datasets/Comments-Dataset.png)
 
+Note: you must be logged in to add comments, edit comments, and delete comments. You can only edit or delete comments that you created.
