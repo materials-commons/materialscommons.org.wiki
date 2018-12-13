@@ -1,7 +1,8 @@
 ## Project Summary page
 
-This page shows the overall status of the project, and as you define
-Experiments they will be listed on this page as well. The initial state
+In the [projects index page](Help-for-Projects-Index-Page), when you click on a project title,
+you will be taken to the Project page. This page shows a list of experiments for the project, and
+a side-bar menu to navigate through the detail of the project. The initial state
 of this page might look something like this (shown here using
 the demo project):
 
