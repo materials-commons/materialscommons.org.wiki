@@ -80,3 +80,4 @@ click on the link in the e-mail and follow the instructions to set
 Currently, there is no way for you to delete your account.
 If you need your account deleted, please contact help@materialcommons.org.
 
+NEXT: [Projects Page](Help-for-Projects-Index-Page), also see Table Of Contents, top right of this page.
