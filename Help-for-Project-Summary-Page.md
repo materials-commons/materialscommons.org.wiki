@@ -20,7 +20,7 @@ the number of experiments), the Samples panel, the Files panel, the Settings pan
 the Globus Commands, and the Shortcuts list.
 See the section [Left Side Navigation Bar](#left-side-navigation-bar), below.
 
-The right side shows a list of Experiments with the experiment actions. For a brief introduction, see the section "Experiments list and actions", below, at the end of this page. For a detailed description see the Help pages in the "Experiment Page and Panels" section of the help pages (in the Table of Contents side bar, top right of the page), and specifically starting with the [[Experiment Page|Help-for-Experiment-Page]] help page. 
+The right side shows a list of Experiments with the experiment actions. For a brief introduction, see the section [Experiments list and actions](#experiments-list-and-actions), below. For a detailed description, see the [[Experiment Page|Help-for-Experiment-Page]] help page, also listed in the "Experiment Page and Panels" section in the Table of Contents side bar, top right of the page. 
 
 A brief review the functions of the top-most banner.
 In the upper left corner of the page, the Materials Commons buttons
