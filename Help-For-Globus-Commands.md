@@ -17,7 +17,7 @@ To get to you user profile, click on your user name, in the upper right hand cor
 
 ![user actions panel](images/help/globus/02.0.UserActions.png)
 
-In the account settings panel, scroll to the Globus User Name entry, enter you Globus User Name (usually you email address) and click "UDATE GLOBUS USER NAME"
+In the account settings panel, scroll to the Globus User Name entry, enter you Globus User Name (usually you email address) and click "UPDATE GLOBUS USER NAME"
 
 ![user action, set Globus name](images/help/globus/02.1.SetGlobusName.png)
 
