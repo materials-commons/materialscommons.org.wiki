@@ -73,18 +73,15 @@ In this example transfer, the three transferred directories now show up in the p
 Many transfers, especially those involving large amounts of data, will take a longer time to complete. In those 
 cases, when you wish to monitor the actions being taken, the "Status of Globus Upload" button in the left-side navigation bar of the Project page will give you a rough idea of what is happening. There are two major stages in the upload process, globus transfer, and Materials Commons processing of the directories and files to make them part of your project.
 
-To facilitate tracking these two stages of an upload Materials Commons create an upload status record for each upload request. We have already seen, in the description of the [Globus Upload Command](), above, now the Upload status report can be used to monitor upload. Now we explain how those status reports might differ for larger upload. 
-
-In the case that you have 
-
-
-![Upload status: globus upload in progress](images/help/globus/05.0.StatusMessageUpload.png)
-
-![Status: transfer done](images/help/globus/05.1.StatusMessageDone.png)
+To facilitate tracking these two stages of an upload Materials Commons create an upload status record for each upload request. We have already seen, in the description of the [Globus Upload Command](), above, now the Upload status report can be used to monitor upload. Now we explain how those status reports might differ for larger upload. When we start a longer upload, the Globus UI will report that upload in progress:
 
 ![Globus user interface: long transfer](images/help/globus/06.0.LongTransfer.png)
 
+In this example, we have started a longer, second upload, so we see an older record for the first upload ("All files loaded", and the record for this upload showing (also) that the globus upload in is progress. Obviously the Globus UI shows greater detail so we suggest that your return to it, in order to see exactly how far along it has proceeded. You can always get back to the Globus activity details by going to your globus connect personal app (or web interface) and clicking on the "Activity" command or link. Then navigate to the active task or tasks and you will see a display like the one above. 
+
 ![Status: globus transfer](images/help/globus/07.0.StatusSecond.png)
+
+Obviously the Globus UI shows greater detail so we suggest that your return to it, in order to see exactly how far along it has proceeded. You can always get back to the Globus activity details by going to your globus connect personal app (or web interface) and clicking on the "Activity" command or link. Then navigate to the active task or tasks and you will see a display like the one above. 
 
 ![Status: files into materials commons](images/help/globus/07.1.StatusFlies.png)
 
