@@ -21,16 +21,25 @@ In the account settings panel, scroll to the Globus User Name entry, enter you G
 
 ![user action, set Globus name](images/help/globus/02.1.SetGlobusName.png)
 
-For further details on setting up Globus Connect Personal, and your Globus user name, see the Globus help pages on [installing Globus Connect Personal](https://www.globus.org/globus-connect-personal), and 
-[setting up your account](https://docs.globus.org/how-to/get-started/).
+For further details on setting up the Globus interface, and your Globus user name, see the Globus help pages on [installing Globus Connect Personal](https://www.globus.org/globus-connect-personal), and 
+[setting up your account](https://docs.globus.org/how-to/get-started/). You can set up Globus Connect Personal on any number of machines using the same account. Or different accounts (each with it's own separate email address). If you are using different accounts, don't forget to update the Globus (ID) name in your user profile when you switch accounts.
 
 ## Globus Upload Command
+In the project page, see above, there are the Globus commands, shown as (1) in the image at the top of this page. The first of these is the Globus Upload Command.
+
+You will use this upload command to transfer experiment data (or other collections of directories and files) into your project from any computer on which you have set up Globus Connect Personal. Don't forget to [set your Globus username](#set-up-globus-name-in-user-profile) (ID) in your user profile.
+
+To state a Globus transfer into your project in Materials Commons, click on the "Globus Upload Command"; this is will open the Globus Upload panel: 
 
 ![project page: globus upload panel](images/help/globus/03.0.GlobusUploadPanel.png)
 
-![Globus Connect Personal user interface: login](images/help/globus/03.1.LoginToGlobus.png)
+The button in the panel opens the Globus Transfer interface, or (if you are not logged in already) the Globus login panel. Logging in is straight forward, follow the steps in the interface to log in, if you are having trouble, review the Globus Help on [getting started](https://docs.globus.org/how-to/get-started/). Also, if neglected to set up your Globus name in your user settings you will see an error message. In that case, set the information [in your user profile](#set-up-globus-name-in-user-profile), and try again.
+
+Normally, however, you will see this Globus Transfer Interface:
 
 ![Globus user interface: transfer](images/help/globus/03.2.GlobusTransfer.png)
+
+
 
 ![Globus user interface: transfer with files](images/help/globus/03.3.GlobusTransferWithFiles.png)
 
