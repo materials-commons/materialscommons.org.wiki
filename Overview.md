@@ -16,14 +16,13 @@ a 'public facing' publication part. On entry to the [[Materials Commons site|htt
 Once a user of the system is logged in, then the project-support part
 of the web application is available. This is the user interface for
 working in Materials Commons. In the projects area you can define
-projects and experiments, populated them with data and meta-data,
+projects and experiments, populate them with data and meta-data,
 create workflow diagrams of experimental processes, and annotate
-the experimental, its samples, process steps, and workflow .
+the experiment, its samples, process steps, and workflow .
 Since logins are required for access to this part of the site you
-must register but registration is straight forward;
+must register, but registration is straight forward;
 see the [[login help page|Help for Login Page]].
-Below is a screenshot of project list page in the web application
-, as seen after login:
+Below is a screenshot of projects list page (see [help on projects page](Help-for-Projects-Index-Page) ):
 [](#materials-commons-projects)
 ![Projects Page screenshot](images/TopLevelProjectsPage.png)
 
