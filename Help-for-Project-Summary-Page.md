@@ -56,7 +56,7 @@ The '?' icon links you to these help pages.
 In the right side of the projects page is the panel containing the list of experiments for the project.
 At the top of that experiments-list panel is set of radio buttons that show 
 Experiments in the list by activity state: 'active', 'completed', and 'on hold'. The activity state of
-an experiment is set in the [experiment detail panel](Help-for-Other-Panels-on-Experiment-Page#detail-panel) described elsewhere. In addition there are three buttons for actions on experiments: START NEW EXPERIMENT, MERGE EXPERIMENTS, DELETE EXPERIMENTS, and NEW EXPERIMENT USING ETL. These are described in the sections on "Experiment Page and Panels" and "ETL with Excel Spreadsheets", see details in the Help page on the [Experiment Page](Help-for-Experiment-Page) in the "Experiment Page and Panels" and the Help page on [Creating experiments from ELT](ETL-Using-Globus).
+an experiment is set in the [experiment detail panel](Help-for-Other-Panels-on-Experiment-Page#detail-panel) described elsewhere. In addition there are three buttons for actions on experiments: START NEW EXPERIMENT, MERGE EXPERIMENTS, DELETE EXPERIMENTS, and NEW EXPERIMENT USING ETL. The buttons for a new experiment and to merge experiments are described in the [Experiment Page](Help-for-Experiment-Page). The button regarding ETL is described in the help page on [Creating experiments from ELT](ETL-Using-Globus).
 
 ### Left-Side Navigation Bar
 
