@@ -5,10 +5,10 @@ On the Project Home page you will see the globus commands (1) and the your user 
 
 ![project page showing globus commands and user actions](images/help/globus/01.0.IntroPage.png)
 
-We will discuss the [Globus Commands]
-([Upload](), 
-Download, 
-and Status ), 
+We will discuss the Globus Commands
+([Upload](#globus-upload-command), 
+[Download](#globus-status-command), 
+and [Status](#globus-upload-command) ), 
 below, but first we need to talk about
 setting your Globus name in your User Profile. 
 
