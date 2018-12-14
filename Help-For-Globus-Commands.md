@@ -43,11 +43,13 @@ Some things to note:
 * This link is a ONE TIME USE ONLY link. It can not be reused because as soon as the initial transfer is complete the link is removed. If you need additional transfers into your project, you can simply make another Globus upload request. Request can be overlapped, but transferring the same file twice will have indeterminate results. That is, of the two versions of the file being transferred, only one will end up in the project, and there is no way to determine which one will 'win'.
 * The transfer panel already has the destination filled in. The is a special folder, on the Materials Commons server, created specifically for this transfer. Don't try to change the destination folder.
 * You will be setting source folder, shown on the left side of the image. If this portion of the interface is not clear, make sure that your are in the split-panel mode (the 'book', two page, icon in the Panels indicator
-![split panel icno](images/help/globus/99.0.SplitPanelIcon.png) ). The display should look very much like the image above, and below.
+![split panel icon](images/help/globus/99.0.SplitPanelIcon.png) ). The display should look very much like the image above, and below.
 
-In the Globus
+In the Globus Transfer panel, navigate to the directory that contains the files and directories that you want to select from to transfer. Select the files and/or directories that you want to transfer, one, or many. In the example shown here, we have picked the folders named, allInOne, data, and filename_test for transfer. 
 
 ![Globus user interface: transfer with files](images/help/globus/03.3.GlobusTransferWithFiles.png)
+
+Having selected the files and/or folders for transfer, click the "Start" button on the bottom of the source panel, the left panel.
 
 ![Globus user interface: transfer message](images/help/globus/03.4.GlobusTransferMessage.png)
 
