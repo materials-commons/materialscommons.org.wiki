@@ -25,9 +25,9 @@ These functions (login and registration) are covered in the
 In the upper left corner of this page (and in other places), you will see the
 top-level navigation links: 'Projects' and 'Published Data'. Once you are
 logged in, the 'Projects' link will take you to the project management
-area in the application (see help on [projects page] in the "Projects Pages" 
-section of the Help pages). The 'Published Data' link will return you to
-this page.
+area in the application (see help on [projects page](Help-for-Projects-Index-Page)
+in the "Projects Pages" section of the Help pages). The 'Published Data' link 
+will return you to this page.
 
 ## Navigating in the Published Data
 
