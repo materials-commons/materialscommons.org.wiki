@@ -1,10 +1,11 @@
 ## Published Data pages
 
 The 'home page' of the Materials Commons web application is the Published Dataset page.
-Herein, a lists of published datasets are shown, to facilitate finding and selecting
-the information for a published dataset. You do not need to be logged in to view
-this page. That is, when you browse to the Materials Commons base url, 
-<https://materialscommons.org>, you will 'land' on this page:
+That is, when you browse to the Materials Commons base url, 
+<https://materialscommons.org>, you will 'land' on this page.
+You do not need to be logged in to view this page.
+Herein, a lists of datasets are shown, to facilitate finding and selecting
+the the published information (see [details](#navigating-in-the-published-data), below):
 
 ![Public Dataset list](images/PublicSiteMain.png)
 
