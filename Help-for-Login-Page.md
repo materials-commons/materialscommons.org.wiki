@@ -12,7 +12,7 @@ in the upper right corner
 
 ![Login Button](images/help/login/LoginRegisterButton.png)
 
-Clicking on this button with bring forward the 'login and registration' panel.
+Clicking on this button with bring forward the 'login and registration' popup panel.
 
 ![Login Panel](images/help/login/LoginRegistrationPanel.png)
 
@@ -30,16 +30,16 @@ of the page to be taken to the
 # Register New Account
 
 If you do not have an account, you can register for a new account.
-Open the "login and register" panel by clicking on the 'button'
+Open the "login and register" panel by clicking on the button
 labeled LOGIN/REGISTER in the upper right corner
 
 ![Login Button](images/help/login/LoginRegisterButton.png)
 
-Clicking on this button with bring forward the 'login and registration' panel.
+Clicking on this button with bring forward the 'login and registration' popup panel.
 
 ![Login Panel](images/help/login/LoginRegistrationPanel.png)
 
-Click on the "Join now." link on the panel and you will be taken to the registration page, below. There you enter your first name, last name, and e-mail address. Then click on the Create Account button. If you do not wish to create an account at this time, cancel. Note, that your e-mail address is your user id.
+Click on the "Join now" link on the panel and you will be taken to the registration page, below. There you enter your first name, last name, and e-mail address. Then click on the Create Account button. If you do not wish to create an account at this time, cancel. Note, that your e-mail address is your user id.
 
 ![Join page](images/help/login/LoginJoin1A.png)
 
@@ -62,12 +62,12 @@ click the Finish... link. You will be taken to the
 
 If you have forgotten your password,
 or need to reset it for any reason, again use the "login and register"
-panel (see instructions for Registration, above), the click on the "Reset it."
-link instead. Once you do that you will land on the
-login reset page, below, In this form, you enter your account's
+panel (see instructions for Registration, above), then click on the "Reset it"
+link. This will take you to the
+login reset page, below. In this form, you enter your account's
 e-mail (e.g. your login) and click the "Reset Password" button.
-(Or you can cancel, obviously).
-Once you click on the button, you will receive an e-mail with a
+(Or you can cancel).
+When you click on the reset button, you will receive an e-mail with a
 verification link, exactly as in
 the [registration process](Help-for-Login-Page#register-new-account):
 click on the link in the e-mail and follow the instructions to set
