@@ -49,25 +49,37 @@ In the Globus Transfer panel, navigate to the directory that contains the files 
 
 ![Globus user interface: transfer with files](images/help/globus/03.3.GlobusTransferWithFiles.png)
 
-Having selected the files and/or folders for transfer, click the "Start" button on the bottom of the source panel, the left panel. Note, for most cases the default Transfer & Sync Options are best, you can read more about those settings in the Globus transfer documentation. Once your transfer is request is accepted, you will see an "in panel" message like this:
+Having selected the files and/or folders for transfer, click the "Start" button on the bottom of the source panel, the left panel. Note, for most cases the default Transfer & Sync Options are best, you can read more about those settings in the Globus transfer documentation. 
+
+Once your transfer is request is accepted, you will see an "in panel" message like this:
 
 ![Globus user interface: transfer message](images/help/globus/03.4.GlobusTransferMessage.png)
 
-Clicking on the link for the Task Id, will take you to the Globus Transfer activity panel, were you can monitor the status of the Globus transfer. Once the globus transfer is done, Materials Commons will remove the upload link, and begin processing the files, for a small dataset the actions needed to process the files will be fairly quick. You can check the status of the Upload process using the "Status of Globus Upload" button in the left-side navigation bar of the Project page. More details on the [Status Command](#globus-status-command), below. Show here is the status response while globus is upload file to Materials Commons: 
+Click on the link for the Task Id, to see the Globus Transfer activity panel, were you can monitor the status of the Globus transfer. You can also check the status of the Upload process using the "Status of Globus Upload" button in the left-side navigation bar of the Project page. Show here is the status response while globus is upload files to Materials Commons: 
 
 ![Upload status: globus upload in progress](images/help/globus/05.0.StatusMessageUpload.png)
 
-And when the upload is finished the status will look something like this:
+Once the globus transfer is done, Materials Commons will remove the upload link, and begin processing the files, for a small dataset the actions needed to process the files will be fairly quick.  We will examine the details on the [Status Command](#globus-status-command) and its status responses, below. When the upload is finished the status will look something like this:
 
 ![Upload status: all steps completed](images/help/globus/05.1.StatusMessageDone.png)
 
-When those actions are completed you can view the transferred files and/or directories in your project. Click on the AllFile button in the left-side navigation bar of the Project page, and you files will be shown. If you believe that your files should be shown and they are not, try the Sync button left-side navigation bar, which synchronizes your project data (and display) with the data on the Materials Commons server, bringing any changes (files and directories, in this case) up to date.
+When uploading and processing are completed you can view the transferred files and/or directories in your project. Click on the AllFile button in the left-side navigation bar of the Project page, and you files will be shown. If you believe that your files should be shown and they are not, try the Sync button left-side navigation bar, which synchronizes your project data (and display) with the data on the Materials Commons server, bringing any changes (files and directories, in this case) up to date. You can also just refresh the browser page.
 
 In this example transfer, the three transferred directories now show up in the project file directory.
 
 ![project page: transferred files](images/help/globus/04.0.FinalFiles.png)
 
 ## Globus Status Command
+Many transfers, especially those involving large amounts of data, will take a longer time to complete. In those 
+cases, when you wish to monitor the actions being taken, the "Status of Globus Upload" button in the left-side navigation bar of the Project page will give you a rough idea of what is happening. There are two major stages in the upload process, globus transfer, and Materials Commons processing of the directories and files to make them part of your project.
+
+To facilitate tracking these two stages of an upload Materials Commons create an upload status record for each upload request. We have already seen, in the description of the [Globus Upload Command](), above, now the Upload status report can be used to monitor upload. Now we explain how those status reports might differ for larger upload. 
+
+In the case that you have 
+
+
+![Upload status: globus upload in progress](images/help/globus/05.0.StatusMessageUpload.png)
+
 ![Status: transfer done](images/help/globus/05.1.StatusMessageDone.png)
 
 ![Globus user interface: long transfer](images/help/globus/06.0.LongTransfer.png)
@@ -77,7 +89,6 @@ In this example transfer, the three transferred directories now show up in the p
 ![Status: files into materials commons](images/help/globus/07.1.StatusFlies.png)
 
 ## Globus Download Command
-
 ![project page: download panel](images/help/globus/08.0.DownloadPanel.png)
 
 ![Globus Connect Personal user interface: download](images/help/globus/08.1.GlobusDownloadTransfer.png)
