@@ -1,4 +1,4 @@
-## Published Data pages
+## Published Data Pages
 
 The 'home page' of the Materials Commons web application is the Published Dataset page.
 That is, when you browse to the Materials Commons base url, 
@@ -9,20 +9,20 @@ the published information (see [details](#navigating-in-the-published-data), bel
 
 ![Public Dataset list](images/PublicSiteMain.png)
 
-### Other functions - see login
+### Other functions - Login and Top Level Navigation
 
 Before describing the detail of this page and the pages it links to,
 a brief note about getting to the other parts of the Materials Commons
-web application from here. In order to view the "Projects" page, you
-will need to log into the site, by clicking on the
+web application from here. 
+
+In order to view the "Projects" page and other parts of the site, 
+you will need to log into the site, by clicking on the
 "LOGIN/REGISTER" link in the upper right hand corner of the page;
 obviously, this is also the link to use to register for a new account.
 These functions (login and registration) are covered in the
 [login help](Help-for-Login-Page) section of these help pages.
 
-### Other functions - top level navigation
-
-In the upper left corner of this page (and in other places), you will see the
+In the upper left corner of most pages, you will see the
 top-level navigation links: 'Projects' and 'Published Data'. Once you are
 logged in, the 'Projects' link will take you to the project management
 area in the application (see help on [projects page](Help-for-Projects-Index-Page)
