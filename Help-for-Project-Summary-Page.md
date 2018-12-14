@@ -152,6 +152,7 @@ The settings panel is used to change the name of the project and the Sync button
 #### Globus Commands
 
 The Globus Commands are buttons that can be used to pair Material Commons with the globus interface to upload files to the project or download from the project. The Status button show the status of upload and download when there are background tasks that are necessary to complete long-running requests (greater the 2 min). The details of these commands/actions are described in the [section on Globus Commands](Help-For-Globus-Commands).
+
 ![Globus Commands](images/help/projects/PartsAndActions/08.GlobusCommands.png)
 
 #### Shortcuts
