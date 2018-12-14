@@ -5,7 +5,7 @@ That is, when you browse to the Materials Commons base url,
 <https://materialscommons.org>, you will 'land' on this page.
 You do not need to be logged in to view this page.
 Herein, a lists of datasets are shown, to facilitate finding and selecting
-the the published information (see [details](#navigating-in-the-published-data), below):
+the published information (see [details](#navigating-in-the-published-data), below):
 
 ![Public Dataset list](images/PublicSiteMain.png)
 
@@ -20,12 +20,13 @@ obviously, this is also the link to use to register for a new account.
 These functions (login and registration) are covered in the
 [login help](Help-for-Login-Page) section of these help pages.
 
-### Other functions -  top level navigation
+### Other functions - top level navigation
 
 In the upper left corner of this page (and in other places), you will see the
 top-level navigation links: 'Projects' and 'Published Data'. Once you are
 logged in, the 'Projects' link will take you to the project management
-area in the application. The 'Published Data' link will return you to
+area in the application (see help on [projects page] in the "Projects Pages" 
+section of the Help pages). The 'Published Data' link will return you to
 this page.
 
 ## Navigating in the Published Data
