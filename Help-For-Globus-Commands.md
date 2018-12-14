@@ -7,8 +7,8 @@ On the Project Home page you will see the globus commands (1) and the your user 
 
 We will discuss the Globus Commands
 ([Upload](#globus-upload-command), 
-[Download](#globus-status-command), 
-and [Status](#globus-upload-command) ), 
+[Download](#globus-download-command), 
+and [Status](#globus-status-command) ), 
 below, but first we need to talk about
 setting your Globus name in your User Profile. 
 
