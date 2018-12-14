@@ -1,4 +1,4 @@
-## Project Summary page
+## Project page
 
 In the [projects index page](Help-for-Projects-Index-Page), when you click on a project title,
 you will be taken to the Project page. This page shows a list of experiments for the project, and
@@ -17,7 +17,8 @@ The left side panel shows the project parts and actions: the Project title (whic
 that will return you to this page), the Project Description, the list of people sharing the
 project, the Notes/To-dos panel, the Project-Datasets panel, the Experiments list opener (with
 the number of experiments), the Samples panel, the Files panel, the Settings panel, the Sync button,
-the Globus Commands, and the Shortcuts list. See the section "Left Side Navigation Bar", below.
+the Globus Commands, and the Shortcuts list.
+See the section [Left Side Navigation Bar](#left-side-navigation-bar), below.
 
 The right side shows a list of Experiments with the experiment actions. For a brief introduction, see the section "Experiments list and actions", below, at the end of this page. For a detailed description see the Help pages in the "Experiment Page and Panels" section of the help pages (in the Table of Contents side bar, top right of the page), and specifically starting with the [[Experiment Page|Help-for-Experiment-Page]] help page. 
 
