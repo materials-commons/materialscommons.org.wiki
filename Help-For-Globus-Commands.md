@@ -13,11 +13,16 @@ below, but first we need to talk about
 setting your Globus name in your User Profile. 
 
 ## Set up Globus Name in User Profile
-To get to you user profile, click on your user name, in the upper right hand corner of the Project page, shown as (2), above. 
+To get to you user profile, click on your user name, in the upper right hand corner of the Project page, shown as (2), above. When you do, you will see this pop-up menu, select ACCOUNT SETTINGS:
 
 ![user actions panel](images/help/globus/02.0.UserActions.png)
 
+In the account settings panel, scroll to the Globus User Name entry, enter you Globus User Name (usually you email address) and click "UDATE GLOBUS USER NAME"
+
 ![user action, set Globus name](images/help/globus/02.1.SetGlobusName.png)
+
+For further details on setting up Globus Connect Personal, and your Globus user name, see the Globus help pages on [installing Globus Connect Personal](https://www.globus.org/globus-connect-personal), and 
+[setting up your account](https://docs.globus.org/how-to/get-started/).
 
 ## Globus Upload Command
 
