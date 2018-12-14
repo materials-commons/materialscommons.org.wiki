@@ -60,10 +60,10 @@ you will see this panel:
 ![Overview Panel](images/help/datasets/Overview-Dataset.png)
 
 Note the Title of the dataset, the checkbox "I found this dataset useful" (only shown when you are logged in) and the tabs to
-navigate to the other panels. These will appear on the top of each panel.
+navigate to the other panels. These will appear on the top of each dataset panel.
 
 In the Overview Panel, in addition, are shown: the dataset description, dataset authors and owner, funding source(s), publication date, view/use license, DOI, Tags, and the link to download the dataset (as a zip file).
-Since a number of the fields are optional, not every field will appear in every dataset's details.
+Since a some of the fields are optional, not every field will appear in every dataset's details.
 
 The download link is not available if you are not logged in. And, at times, the link will be disabled if the zip file is being rebuilt.
 
@@ -87,3 +87,5 @@ In the comments panel you can view comments on the dataset left by yourself and 
 ![Comments Panel](images/help/datasets/Comments-Dataset.png)
 
 Note: you must be logged in to add comments, edit comments, and delete comments. You can only edit or delete comments that you created.
+
+NEXT: [Login Page](Help-for-Login-Page), also see Table Of Contents, top right of this page.
