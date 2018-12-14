@@ -39,7 +39,10 @@ Normally, however, you will see this Globus Transfer Interface:
 
 ![Globus user interface: transfer](images/help/globus/03.2.GlobusTransfer.png)
 
-
+Some things to note:
+* One
+* Two
+* Three
 
 ![Globus user interface: transfer with files](images/help/globus/03.3.GlobusTransferWithFiles.png)
 
