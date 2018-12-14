@@ -81,11 +81,18 @@ In this example, we have started a longer, second upload, so we see an older rec
 
 ![Status: globus transfer](images/help/globus/07.0.StatusSecond.png)
 
-Obviously the Globus UI shows greater detail so we suggest that your return to it, in order to see exactly how far along it has proceeded. You can always get back to the Globus activity details by going to your globus connect personal app (or web interface) and clicking on the "Activity" command or link. Then navigate to the active task or tasks and you will see a display like the one above. 
+Obviously the Globus UI shows greater detail so we suggest that your return to it, in order to see exactly how far along it has proceeded. You can always get back to the Globus activity details by going to your globus connect personal app (or web interface) and clicking on the "Activity" command or link. Then navigate to the active task or tasks and you will see a display like the one above.
+
+When the globus upload phase is done, and the materials commons processing is started, you will see a status response panel like this: 
 
 ![Status: files into materials commons](images/help/globus/07.1.StatusFlies.png)
 
+Indicating that the files are being loaded into your project. Come back later and check again. Or you can click the refresh button "REPEAT STSTUS INFO REQUEST" to see the status update. When the processing of the files into the project is finished you will again see "All files loaded" in the status report.
+
+Note, if you start any upload request, and use the one time link to open the Transfer Panel in Globus, but do now actually start a transfer, Materials Commons will wait a long time for that transfer to complete (for two weeks!). So, if you see a report that "Globus is upload files..." that is very old, especially if you do not remember starting a request, and especially if you remember clicking on the link but then deciding not to make the transfer, just ignore it. With two weeks, it will go away.
+
 ## Globus Download Command
+In the project page, you can use the command "Globus Download From Project" to download files from your project.
 ![project page: download panel](images/help/globus/08.0.DownloadPanel.png)
 
 ![Globus Connect Personal user interface: download](images/help/globus/08.1.GlobusDownloadTransfer.png)
