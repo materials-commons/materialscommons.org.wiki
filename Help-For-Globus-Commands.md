@@ -40,9 +40,12 @@ Normally, however, you will see this Globus Transfer Interface:
 ![Globus user interface: transfer](images/help/globus/03.2.GlobusTransfer.png)
 
 Some things to note:
-* One
-* Two
-* Three
+* This link is a ONE TIME USE ONLY link. It can not be reused because as soon as the initial transfer is complete the link is removed. If you need additional transfers into your project, you can simply make another Globus upload request. Request can be overlapped, but transferring the same file twice will have indeterminate results. That is, of the two versions of the file being transferred, only one will end up in the project, and there is no way to determine which one will 'win'.
+* The transfer panel already has the destination filled in. The is a special folder, on the Materials Commons server, created specifically for this transfer. Don't try to change the destination folder.
+* You will be setting source folder, shown on the left side of the image. If this portion of the interface is not clear, make sure that your are in the split-panel mode (the 'book', two page, icon in the Panels indicator
+![split panel icno](images/help/globus/99.0.SplitPanelIcon.png) ). The display should look very much like the image above, and below.
+
+In the Globus
 
 ![Globus user interface: transfer with files](images/help/globus/03.3.GlobusTransferWithFiles.png)
 
