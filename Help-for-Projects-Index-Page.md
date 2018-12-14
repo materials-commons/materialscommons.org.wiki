@@ -1,7 +1,9 @@
 # Projects Index page
 
 After logging in and clicking the top-level Projects link you will see
-a page showing the overview (list) of the projects that you have access to.
+a page showing the list of the projects that you can access, separated
+into projects that you originated, that you own, and projects owned by
+others that you can access. 
 Eventually, as you create more projects or as others give you access to
 their projects, all those projects will be listed here
 (see, for example, the Project Site screenshot
@@ -18,20 +20,21 @@ on every page that has to do with projects.
 The help button brings you
 these wiki pages. 
 
+Once you are logged in, your account name will appear in this upper right 
+position on all pages of the web site.
 When you click on your user name, as indicated by the
 arrow drawn on the above screenshot, you get the user actions
-pull-down menu. This menu supports (1) Account Settings, where you can: 
+pull-down menu. This menu supports 
+(1) Account Settings, where you can: 
 changing your password, view your apikey, set your Globus User Name,
 Update the display name for your account, and annotate your affiliation,
-(2) Build, clone, edit your custom templates
-(3) Link out to these help pages
-(4) Review the Release Notes, 
-(5) Creating a demo project (see next section),
-and (6) logging out.
-Once you are logged in, your account name along with this pull down,
-will appear in this upper right position on all pages of the web site.
+(2) Template Builder, where you can build, clone, edit your custom templates
+(3) Help, a link to these help pages
+(4) Release Note, a link to the latest release notes, 
+(5) Build a Demo Project (see next section), and 
+(6) Logout, to log out of your account in Materials Commons.
 
-Once you have created a project, it will be listed on this
+After you create a project, it will be listed on this
 project-list page. Clicking on any such project in the listed projects, 
 will take you to the [[Project Summary|Help-for-Project-Summary-Page]] page,
 see there for details.
@@ -83,8 +86,7 @@ A Create Project panel will appear, as shown in this screenshot:
 To create a new project, fill in the required Name and
 (optional) Description and click Submit. Click Cancel to cancel
 the request for a new project. Once you create a new project it
-will appear as a Project 'card' in the MaterialsCommons
-Projects list, as so:
+will appear in the project list on this page, as so:
 
 ![Projects Site Main Page with new project](images/help/projects/LandingWithProjects.png)
 
