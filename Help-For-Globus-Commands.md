@@ -92,7 +92,14 @@ Indicating that the files are being loaded into your project. Come back later an
 Note, if you start any upload request, and use the one time link to open the Transfer Panel in Globus, but do now actually start a transfer, Materials Commons will wait a long time for that transfer to complete (for two weeks!). So, if you see a report that "Globus is upload files..." that is very old, especially if you do not remember starting a request, and especially if you remember clicking on the link but then deciding not to make the transfer, just ignore it. With two weeks, it will go away.
 
 ## Globus Download Command
-In the project page, you can use the command "Globus Download From Project" to download files from your project.
+In the project page, you can use the Globus Download Command to download files from your project. Simple click the command and you will see a panel with a link to a Globus Transfer Page.
+
 ![project page: download panel](images/help/globus/08.0.DownloadPanel.png)
 
+Unlike the upload command this is not a one-time link. However, it is a snapshot. You can use the link as often as you like, but if files (directories) in your project are added, deleted, or uploaded, those changes will not be reflected in this download link. You can update the link to changes in your project but re-issuing the Globus Download Command. Clicking on the link takes you to a Globus Transfer page:
+
 ![Globus Connect Personal user interface: download](images/help/globus/08.1.GlobusDownloadTransfer.png)
+
+In this case, since you are transferring from materials commons, the source side of the split panel is filled out and you fill in the destination side with the location of the directory that you want to transfer into (on your Globus Connect Personal endpoint). And start the transfer.
+
+Once Material Commons has setup the download endpoint for you to transfer from, no further processing is needed on the Materials Commons server, so the only progress, status, information you need is the information available from the globus activity panel, and the task reports therein.
