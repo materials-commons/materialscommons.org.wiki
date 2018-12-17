@@ -1,3 +1,5 @@
+NOTE: this page is awaiting an update! It is current based on an old user interface. While most of the actions and results are still part of the system and can be inferred from the new user interface, the images (screenshots) on this page are out of date. They do not match the user interface of the current release.
+
 # Workflow Panel
 
 The 'main' panel on the Experiments Page is the Workflow panel. Which we will cover herein.
