@@ -1,3 +1,5 @@
+NOTE: this page is awaiting an update! It is current based on an old user interface. While most of the actions and results are still part of the system and can be inferred from the new user interface, the images (screenshots) on this page are out of date. They do not match the user interface of the current release.
+
 # Experiment Page
 
 When you first create a new experiment you are brought to the experiment page at the [[Details Panel|Help for Other Panels on Experiment Page#detail-panel]] and at all other times, coming to the experiment page, you will start in the [[Workflow Panel|Help for Workflow Panel]], shown here.
