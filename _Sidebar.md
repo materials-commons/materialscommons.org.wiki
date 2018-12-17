@@ -8,17 +8,19 @@ Table of Contents
     * [[Projects Index Page|Help-for-Projects-Index-Page]]
     * [[Project page|Help for Project Summary Page]]
   * Experiment Page and Panels
-    * [[Experiment Page|Help for Experiment Page]]
-    * [[Workflow Panel|Help for Workflow Panel]]
-    * [[Other Panels|Help for Other Panels on Experiment Page]]
+    * [[Experiment Page (*)|Help for Experiment Page]]
+    * [[Workflow Panel (*)|Help for Workflow Panel]]
+    * [[Other Panels (*)|Help for Other Panels on Experiment Page]]
   * Globus Commands
     * [[Using Globus|Help for Globus Commands]]
   * ETL with Excel Spreadsheets
     * [[General|Excel ETL for New Experiments]]
     * [[Excel Spreadsheet Preparation|Excel Spreadsheet Preparation]]
-    * [[Details for using Globus|ETL Using Globus]]
+    * [[Details for using Globus (*)|ETL Using Globus]]
     * [[Using Drop and Drag|ETL Using Drag and Drop]]  <!--    * [[Using the CLI|ETL Using the Command Line Interface]] -->
 * Other Material (External)
   * [[The Materials Commons Web Site|http://materialscommons.org]]
   * [[Technical documentation|https://materials-commons.github.io/]] 
   * [[The project (PRISMS) web Site|http://www.prisms-center.org]]
+
+/* pages awaiting update
