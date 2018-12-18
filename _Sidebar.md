@@ -17,9 +17,10 @@ Table of Contents
     * [[General|Excel ETL for New Experiments]]
     * [[Spreadsheet Preparation|Excel Spreadsheet Preparation]]
     * [[Building New Experiment (*)|ELT-New-Experiment]]
-    * [[Using Drop and Drag|ETL Using Drag and Drop]]  <!--    * [[Using the CLI|ETL Using the Command Line Interface]] -->
+    * [[Using Drop and Drag (*)|ETL Using Drag and Drop]]
 * Other Material (External)
   * [[The Materials Commons Web Site|http://materialscommons.org]]
+  * [[Using the CLI|http://clidocs.soemwhere.net]]
   * [[Technical documentation|https://materials-commons.github.io/]]
     * [[Python API|https://materials-commons.github.io/python-api/]]
   * [[The project (PRISMS) web Site|http://www.prisms-center.org]]
