@@ -35,4 +35,17 @@ Fill in the name and description, and click SUBMIT (or, of course, CANCEL), and 
 
 ### Merge Experiments
 
+Clicking on the MERGE EXPERIMENTS button alters the list of experiments with checkboxes to select the experiments that you would like to merge:
+
+Select the experiments that you want to merge and click MERGE SELECTED (or CANCEL MERGE). This brings up the merge dialog, where you put in a name and description of the new Merged Experiment, and click MERGE (or CANCLE):
+
+When the experiments are merged (may take a while, for larger experiments), a new experiment appears in the experiment list, which is a merging of a copy for the selected experiments. Note that the original experiments are not deleted, but retained. If you no longer want them, you will have to delete then:
+
 ### Delete Experiments
+
+Clicking on the DELETE EXPERIMENTS button alters the list of experiments with checkboxes to select the experiments that you would like to delete:
+
+A confirmation dialog appears. Note the description:
+
+Then click DELETE (or CANCEL):
+
