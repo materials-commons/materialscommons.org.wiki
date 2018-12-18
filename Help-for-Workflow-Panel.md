@@ -67,11 +67,9 @@ Now, if you click on the Create Sample process (shown selected already, above), 
 
 ![Workflow Panel multiple nodes arranged](images/help/experiments/workflow/08.PickSample.png)
 
-Click DONE in the dialog, and the processes will be show as connected by the sample. Continuing in a like fashion you can quickly assemble a complete network of process steps:
+Click DONE in the dialog, and the processes will be show as connected by the sample. If only one sample is available for output, there is no choice, and the Sample selection dialog will not appear. Thus, using this method: selection of processes and dragging connections, it is easy to connect all the processes into a network of samples that are processes by those workflow steps:
 
 ![Workflow Panel multiple nodes arranged](images/help/experiments/workflow/09.Network.png)
-
-You will note, if there is only one output sample in the source process then there is only one choice as an input sample for the target and you will not be asked to chose the sample(s) for the connection. The interface will assume the only sample available. 
 
 While this click as drag method of creating a process workflow is ok for small workflows or sketches of parts of a workflow, but it can quickly become tedious if your network includes hundreds (or even tens) of nodes. For larger networks we suggest [using ETL from an Excel Spreadsheet](ELT-New-Experiment) to build the workflow.
 
@@ -79,28 +77,9 @@ While this click as drag method of creating a process workflow is ok for small w
 
 Once you have created any process, you can edit it's settings by right-clicking on the Process node. Pick "Show Details" in the popup menu and you will be presented with a dialog very similar to the one you saw when creating 
 
-![Workflow Panel image](images/help/experiments/workflow/08.WorkflowAddSamples5.png)
+![Workflow Panel image](images/help/experiments/workflow/10.ShowDetails.png)
 
-If only one sample is available for output, there is no choice, and the Sample selection dialog will not appear. So using this selection of processes and dragging option it is easy to connect all the processes into a network of samples that are processes by those workflow steps:
+The process setup, samples, and measurements, can easily be changed from this dialog. Click Done (with or without changes) and the Process names, setup information and properties are set to the new values where you made changes (and the old values otherwise).
 
-![Workflow Panel image](images/help/experiments/09.Network.png)
-
-
-Click on that and the process details popup returns, shown here with the new name filled in. Click Done (with of without changes) and the Process names, setup information and properties are set to the new values if you made changes (and the old values otherwise)...
-
-![Workflow Panel image](images/help/experiments/02.8.WorkflowAddSamples6.png)
-
-which in this case, results in a change to the name of the Process, show here.
-
-![Workflow Panel image](images/help/experiments/02.9.WorkflowAddSamples7.png)
-
-You can also create samples using the Samples section of the experiment. NOTE: currently, this only works in the experiment’s sample page (known bug). With the experiment open, in the left side (e.g. Experiment's) control bar, click on Samples (1) and then on ‘+ NEW SAMPLE’ (2) and this will open the same new sample popup panel as in the case above.
-
-
-
-Click Done when finished.
-
-In addition, you can delete nodes from the graph. Current only "leaf" nodes can be deleted; that is nodes with now "outgoing" arrows. To delete an node that is not a leaf node, delete the outermost leaf node, by chaining through the arrows in the graph until you come to a node that has no outbound arrow. That node can be deleted, and then you repeat that process until the node you want to delete is a leaf node.
-
-To add nodes to the graph, simple create a new process and then select as its input sample the output sample of another process in the graph.
- 
+You can also create an connect additional nodes, and delete nodes. Create new nodes using the +ADD button (with templates as described above). To add any new nodes to the graph, then, drag from a node with output samples and connect to the new node. To delete a node, right click on the node and select "DELETE". 
+Current only "leaf" nodes can be deleted; that is nodes with no "outgoing" arrows. To delete a node that is not a leaf node, you will need to delete the all the outermost leaf nodes that it ultimately connects to and then "chain" back deleting (the new) leaf nodes as you go, until the node you desired to delete is a leaf node, then you can delete it. Obviously, this implies that deleting an "interior" node (a node that is not a leaf node) implies deleting the "tree" to which it is connected.
