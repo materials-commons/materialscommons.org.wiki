@@ -67,13 +67,17 @@ Now, if you click on the Create Sample process (shown selected already, above), 
 
 ![Workflow Panel multiple nodes arranged](images/help/experiments/workflow/08.PickSample.png)
 
+Click DONE in the dialog, and the processes will be show as connected by the sample. Continuing in a like fashion you can quickly assemble a complete network of process steps:
+
 ![Workflow Panel multiple nodes arranged](images/help/experiments/workflow/09.Network.png)
 
+You will note, if there is only one output sample in the source process then there is only one choice as an input sample for the target and you will not be asked to chose the sample(s) for the connection. The interface will assume the only sample available. 
 
+While this click as drag method of creating a process workflow is ok for small workflows or sketches of parts of a workflow, but it can quickly become tedious if your network includes hundreds (or even tens) of nodes. For larger networks we suggest [using ETL from an Excel Spreadsheet](ELT-New-Experiment) to build the workflow.
 
+## How Do I Augment or Modify a Workflow?
 
-
-Once you have creates any process, you can edit it's settings by right-clicking on the Process node. We illustrate this by changing the name of the Process node that we just created. Right-click on the "Create Samples" node and you will see a "Show Details" action button...
+Once you have created any process, you can edit it's settings by right-clicking on the Process node. Pick "Show Details" in the popup menu and you will be presented with a dialog very similar to the one you saw when creating 
 
 ![Workflow Panel image](images/help/experiments/workflow/08.WorkflowAddSamples5.png)
 
@@ -92,17 +96,9 @@ which in this case, results in a change to the name of the Process, show here.
 
 You can also create samples using the Samples section of the experiment. NOTE: currently, this only works in the experiment’s sample page (known bug). With the experiment open, in the left side (e.g. Experiment's) control bar, click on Samples (1) and then on ‘+ NEW SAMPLE’ (2) and this will open the same new sample popup panel as in the case above.
 
-### Add the steps of processing and Measurement
 
-For the Sample (or Samples) that you set up, you will now create a number of processing and measurement steps. Processing steps for material samples are usually Transformations. For example, if your sample is to be subjected to low cycle fatigue, you would click on the 'Transformation +' process category button and select the Low Cycle Fatigue process. After filling in the parameters for that process, you would click the Add Sample button in the dialog for the process and select the WE43-Sample01 associated with the Create Samples process. This will add that sample as input to the Low Cycle Fatigue process; the output of that process will be a new version of the sample WE43-Sample01. Further supposing that we wanted to make a Scanning Electronic Microscope probe of both the original sample and the fatigued sample, then you would cycle through the following steps for both Samples: open the 'Measurement +' list, select the SEM process, fill in the parameters of that process, and add (as an input sample to that process) the output sample from the appropriate process step (either Create Samples, or Low Cycle Fatigue). The resulting graph will look something like this (you can reposition the nodes by clicking on then and dragging them):
 
-![Workflow Panel image](images/help/experiments/ExperimentWorkflowFullNetwork.png)
-
-The workflow can also be viewed as an outline, by clicking on the outline icon ![Image of Icon](images/help/experiments/ExperimentOutlineIcon.png) just above the Process Categories list. A screenshot of the outline view was shown at the beginning of this page.
-
-## How Do I Augment or Modify a Workflow?
-
-The "nodes" in the workflow graph (and in the workflow outline), which represent the process steps, are clickable. In the outline, you click on the Details line in the Process node outline entry, and (as show above, in the case of the Create Samples Process) in the graph view, you right-click on node and select Show Details. when you do this a version of the original parameter dialog will open and you can set/reset any of the values of those parameters. Click Done when finished.
+Click Done when finished.
 
 In addition, you can delete nodes from the graph. Current only "leaf" nodes can be deleted; that is nodes with now "outgoing" arrows. To delete an node that is not a leaf node, delete the outermost leaf node, by chaining through the arrows in the graph until you come to a node that has no outbound arrow. That node can be deleted, and then you repeat that process until the node you want to delete is a leaf node.
 
