@@ -39,7 +39,7 @@ With the selection of the CREATE SAMPLES template, you will get an Add Process p
 
 ![Image of Workflow Panel showing Create Process details](images/help/experiments/workflow/03.AddDetails.png)
 
-Fill in any relevant details for the Create Samples Process; for example you can change the name from the default setting; as shown above. Optionally, you can set the properties of the samples as obtained: Manufacture name, Production Method, Manufacture Date, and Supplier name. Then switch to the Samples option to label one or more samples:
+Fill in any relevant details for the Create Samples Process; for example you can change the name from the default setting; as shown above. Optionally, you can set the properties of the samples as obtained: Manufacture name, Production Method, Manufacture Date, and Supplier name. Then switch to the Samples option to add and label one or more samples:
 
 ![Image of Workflow Panel showing Create Process samples](images/help/experiments/workflow/04.AddSamples.png)
 
@@ -47,13 +47,13 @@ As shown, type the name(s) of the sample(s) that you which to create, hitting Re
 
 ![Details of Composition adding base element](images/help/experiments/workflow/05.1.CompositionBase.png)
 
-Add additional elements, Zn shown here, proportions by weight: 
+Add additional elements, first Zn shown here, proportions by weight: 
 
 ![Details of Composition adding Zn](images/help/experiments/workflow/05.2.CompositionZn.png)
 
 Click +ADD to add each element, scrolling down as needed:
 
-![Details of Composition adding other element(images/help/experiments/workflow/05.3.CompositionRest.png)
+![Details of Composition adding other element](images/help/experiments/workflow/05.3.CompositionRest.png)
 
 And, finally, click the ADD COMPOSITION button to add the composition to the process (which sets the composition for all the samples 'produced' by this Create Samples process). Once you have set the details, samples, and composition, click DONE, which will return you to the workflow panel. In the panel you will see the single "Create Sample" process, displaying the name that you gave it:
 
