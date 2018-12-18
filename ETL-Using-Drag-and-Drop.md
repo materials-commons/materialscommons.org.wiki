@@ -1,6 +1,6 @@
-In the case that you wish to build an experiment description without upload files you can use the Drag and Drop upload potion of the Web User Interface. 
+In the case that you wish to build an experiment description without using uploaded files you can use the Drag and Drop ETL potion of the Web User Interface. 
 
-Go to the materials commons site and log in. Find or create the project in which you wish to create the experiment. (In our demo case, here, we will start a new project: Demo Project). Open the project:
+Go to the materials commons site and log in. Find or create the project in which you wish to create the experiment. (In our demo case, here, we will start a new Demo Project). Open the project:
 
 ![Screenshot of the new project](images/help/etl/OpenDemoProject.png)
 
@@ -12,7 +12,7 @@ Fill in the Experiment name (required) and description if you wish (optional), t
 
 ![Screenshot of completed drag and drop panel](images/help/etl/CompletedDragAndDropInputPanel.png)
 
-Click "UPLOAD" and wait. Note, at the time of writing out this documentation the upload using Drag and Drop is synchronous, that is there is no intermediate status, and you will see the "Loading..." message throughout the upload. If the upload takes too long, it will time out, and you will have to switch to [[using a preloaded spreadsheet|ELT-New-Experiment]] for upload. If the upload is successful, you will see the following ETL - Message pop-up:
+Click "UPLOAD" and wait. Note, at the time of writing this documentation the upload using Drag and Drop is synchronous, that is there is no intermediate status, and you will see the "Loading..." message throughout the upload. If the upload is successful, you will see the following ETL - Message pop-up:
 
 ![Screenshot of drag and drop success message](images/help/etl/SuccessDragAndDropInputPanel.png)
 
