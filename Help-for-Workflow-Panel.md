@@ -1,12 +1,11 @@
-NOTE: this page is awaiting an update! It is current based on an old user interface. While most of the actions and results are still part of the system and can be inferred from the new user interface, the images (screenshots) on this page are out of date. They do not match the user interface of the current release.
-
 # Workflow Panel
 
-The 'main' panel on the Experiments Page is the Workflow panel. Which we will cover herein.
+The 'main' panel on the Experiments Page is the Workflow panel.
+This is where the process workflow is displayed:
 
-![Experiment Page Workflow Panel](images/help/experiments/ExperimentPageWorkflowPanel.png)
+![Experiment Page Workflow Panel](images/help/experiments/02.0.Workflow.png)
 
-In addition, this section covers setting up a workflow, some general notes on what is meant by 'workflow' and how it might be used, and detail of the controls to set up and manipulate the workflow.
+This section covers some general notes on what is meant by 'workflow' and how it might be used, and detail of the controls to set up and manipulate the workflow.
 
 The other panels of the Experiments Page, are covered in [[another section|Help for Other Panels on Experiment Page]].
 
@@ -18,9 +17,9 @@ First you will see a brief tutorial on how to set up a workflow. This is followe
 
 ## What is a Workflow in Materials Commons?
 
-In the Materials Commons project site, the 'process' part of an Experiment is represented as a workflow diagram and outline. Processes descriptions are created (using Templates) that embody 'things do to, or with, a sample'. In laboratory experiments, the Sample is a manufactured or created material artifact originating in a 'Create Sample' process which then undergoes an series of measurements (e.g. Scanning Electronic Microscope) and/or transformations (e.g. Low Cycle Fatigue) which are recorded as process steps. During these processes various descriptive data (settings, parameters and results) are collected and recorded. In computational simulations the 'samples' are material models and they also undergo computational steps that correspond (at least metaphorically) to transformations and measurements. The workflow can be represented in a graph or outline as a series of process steps linked by the sample(s) that those processes interact with over time. In the context of an experiment multiple workflow 'tracks' can be represented as different top-level entries in the outline: 
+In the Materials Commons project site, the 'process' part of an Experiment is represented as a workflow diagram and outline. Processes descriptions are created (using Templates) that embody 'things do to, or with, a sample'. In laboratory experiments, the Sample is a manufactured or created material artifact originating in a 'Create Sample' process which then undergoes an series of measurements (e.g. Scanning Electronic Microscope) and/or transformations (e.g. Low Cycle Fatigue) which are recorded as process steps. During these processes various descriptive data (settings, parameters and results) are collected and recorded. In computational simulations the 'samples' are material models and they also undergo computational steps that correspond (at least metaphorically) to transformations and measurements. The workflow can be represented in a graph or outline as a series of process steps linked by the sample(s) that those processes interact with over time. In the context of an experiment, the multiple workflow 'paths', from start to finish, can be represented as different top-level entries in the outline: 
 
-![Image of Workflow Panel showing an outline with several 'tracks'](images/help/experiments/ExperimentWorkflowFullOutline.png)
+![Image of Workflow Panel showing an outline with several 'tracks'](images/help/experiments/02.1WorkflowOutline.png)
 
 ## How Do I Set Up a Workflow?
 
