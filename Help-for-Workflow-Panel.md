@@ -27,33 +27,55 @@ When you set up a new Experiment, the workflow is (initially) empty. You initial
 
 ### Set up one or more Samples
 
-For a material sample, you select the Create Sample process, which represents the manufacture, acquisition, and allocation of a particular sample to the experimental process. To illustrate this process we will start with a new experiment that have no workflow processes. As shown below, click on '+ ADD' in the Workflow Control Bar: 
+For a material sample, you select the Create Sample process, which represents the manufacture, acquisition, and allocation of a particular sample to the experimental process. To illustrate this process we will start with a new experiment that have no workflow processes. Click on '+ ADD' in the Workflow Control Bar (upper left of screenshot):
 
-Then search for and find the "CREATE SAMPLES" template in the resulting Process Selection popup...
+![Image of Workflow Panel showing Add button](images/help/experiments/workflow/01.Add.png)
 
-And click on it.  
+Then search for and find the "CREATE SAMPLES" template in the resulting Process Selection popup; search by starting to type title, type, or part of description of any process template; e.g. Create (1). Locate the template (2) and click on it:  
 
-![Workflow Panel image](images/help/experiments/02.2.WorkflowProcessSelection.png)
+![Image of Workflow Panel showing Add button](images/help/experiments/workflow/02.CreateTemplates.png)
 
-When the Process Selection CREATE SAMPLES options expands, select CREATE SAMPLES, shown below.
+With the selection of the CREATE SAMPLES template, you will get an Add Process panel, positioned on the Details part:
 
-![Workflow Panel image](images/help/experiments/02.3.WorkflowCreateSamples1.png)
+![Image of Workflow Panel showing Create Process details](images/help/experiments/workflow/03.AddDetails.png)
 
-This results in the Create Samples details popup, shown below. As shown, type the name(s) of the sample(s) that you which to create, hitting Return between names to expose a new slot. Note that the names will automatically reorder in alpha-numeric ordering. Optionally, you can set the setup properties of the samples: Manufacture name, Production Method, Manufacture Date, and Supplier name.
+Fill in any relevant details for the Create Samples Process; for example you can change the name from the default setting; as shown above. Optionally, you can set the properties of the samples as obtained: Manufacture name, Production Method, Manufacture Date, and Supplier name. Then switch to the Samples option to label one or more samples:
 
-![Workflow Panel image](images/help/experiments/02.4.WorkflowCreateSamples2.png)
+![Image of Workflow Panel showing Create Process samples](images/help/experiments/workflow/04.AddSample.png)
 
-Then to set the composition of the samples in this Create Samples process, scroll down to the Composition Property interface, 
+As shown, type the name(s) of the sample(s) that you which to create, hitting Return between names to expose a new slot. Note that the names will automatically reorder in alpha-numeric ordering. Then switch to Composition and select the base composition, Al, in this case:
 
-![Workflow Panel image](images/help/experiments/02.5.WorkflowSampleComposition.png)
+![Details of Composition adding base element](images/help/experiments/workflow/05.1.CompositionBase.png)
 
-This results in a display of the Create Samples process on the network or in the process outline. The Network view is shown here: a one-node network.
+Add additional elements, Zn shown here, proportions by weight: 
 
-![Workflow Panel image](images/help/experiments/02.6.WorkflowAddSamples4.png)
+![Details of Composition adding Zn](images/help/experiments/workflow/05.2.CompositionZn.png)
+
+Click +ADD to add each element, scrolling down as needed:
+
+![Details of Composition adding other element(images/help/experiments/workflow/05.3.CompositionRest.png)
+
+And, finally, click the ADD COMPOSITION button to add the composition to the process (which sets the composition for all the samples 'produced' by this Create Samples process). Once you have set the details, samples, and composition, click DONE, which will return you to the workflow panel. In the panel you will see the single "Create Sample" process, displaying the name that you gave it:
+
+![Workflow Panel image with single node](images/help/experiments/workflow/06.SamplesNode.png)
+
+In a similar way, we can create additional nodes. That is click +ADD in the upper left of the workflow panel, select a template, use the template to create a process description, and add that process. Shown here are three additional process steps, each showing their default names, the name of the template used to create the process: Heat Treatment, As Measured, Hardness. In addition the process node have been rearranged to help with the next step, connecting the processes by the relevant sample:
+
+![Workflow Panel multiple nodes arranged](images/help/experiments/workflow/07.AllNodes.png)
+
+Now, if you click on the Create Sample process shown selected, a red dot appears at the top of the diagram of the process. Drag from that dot to another process: As measured, in this case, and a connection will be made from source to target using one or more of the samples output by the source. If multiple sample are available you will be asked to select the one(s) you intended to use:
+
+![Workflow Panel multiple nodes arranged](images/help/experiments/workflow/08.PickSample.png)
+
 
 Once you have creates any process, you can edit it's settings by right-clicking on the Process node. We illustrate this by changing the name of the Process node that we just created. Right-click on the "Create Samples" node and you will see a "Show Details" action button...
 
-![Workflow Panel image](images/help/experiments/02.7.WorkflowAddSamples5.png)
+![Workflow Panel image](images/help/experiments/workflow/08.WorkflowAddSamples5.png)
+
+If only one sample is available for output, there is no choice, and the Sample selection dialog will not appear. So using this selection of processes and dragging option it is easy to connect all the processes into a network of samples that are processes by those workflow steps:
+
+![Workflow Panel image](images/help/experiments/09.Network.png)
+
 
 Click on that and the process details popup returns, shown here with the new name filled in. Click Done (with of without changes) and the Process names, setup information and properties are set to the new values if you made changes (and the old values otherwise)...
 
