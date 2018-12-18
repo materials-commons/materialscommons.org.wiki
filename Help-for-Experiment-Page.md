@@ -1,5 +1,6 @@
 # Experiments Page
-The starting page for seeing the current list of experiments is the Project page:
+The starting page for seeing the current list of experiments is the
+[[Project page|Help for Project Summary Page]]:
 
 ![The landing page for a Project](images/help/projects/ProjectSummaryWithDemo.png)
 
