@@ -5,7 +5,7 @@ The starting page for seeing the current list of experiments is the
 ![The landing page for a Project](images/help/projects/ProjectSummaryWithDemo.png)
 
 At the top of the experiments-list panel (on the right) is set of radio buttons that select which experiments are listed based on the Experiments activity state: 'active', 'completed', or 'on hold'. The activity state of
-an experiment is set in the [experiment detail panel](Help-for-Other-Panels-on-Experiment-Page#detail-panel) described elsewhere. In addition there are three buttons for actions on experiments: START NEW EXPERIMENT, MERGE EXPERIMENTS, DELETE EXPERIMENTS, and NEW EXPERIMENT USING ETL. The buttons to [create a new experiment](#), to [merge experiments](#), and to [delete experiments](#), are described below; the button to create a new experiment using ETL is described in the help page on [Creating experiments from ELT](ELT-New-Experiment).
+an experiment is set in the [experiment detail panel](Help-for-Other-Panels-on-Experiment-Page#detail-panel) described elsewhere. In addition there are three buttons for actions on experiments: START NEW EXPERIMENT, MERGE EXPERIMENTS, DELETE EXPERIMENTS, and NEW EXPERIMENT USING ETL. The buttons to [create a new experiment](#Start-New-Experiment), to [merge experiments](#Merge-Experiments), and to [delete experiments](#Delete-Experiments), are described below; the button to create a new experiment using ETL is described in the help page on [Creating experiments from ELT](ELT-New-Experiment).
 
 When you first create a new experiment you are brought to the experiment page at the [[Details Panel|Help for Other Panels on Experiment Page#detail-panel]] and at all other times you select an experiment by clicking on its name in the experiment files which will take you to that experiment's [[Workflow Panel|Help for Workflow Panel]], shown here:
 
@@ -21,8 +21,8 @@ A general comment about saving changes in the UI for this site: if you do not se
 
 ## Details of the Experiments List panel
 
-### Start an New Experiment
+### Start New Experiment
 
-### Merging Experiments
+### Merge Experiments
 
 ### Delete Experiments
