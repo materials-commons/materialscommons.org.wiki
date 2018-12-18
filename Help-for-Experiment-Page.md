@@ -31,6 +31,8 @@ To start a new experiment, click on the button: START NEW EXPERIMENT. This bring
 
 Fill in the name and description, and click SUBMIT (or, of course, CANCEL), and you will see the details panel for the new Experiment (with the name and description filled in). You can edit any of the attributes of the details of the new Experiment as described in the help on the [[Details Panel|Help for Other Panels on Experiment Page#detail-panel]]:
 
+![Details panel showing new experiment](images/help/experiments/00.2.NewExperimentDetails.png)
+
 ### Merge Experiments
 
 ### Delete Experiments
