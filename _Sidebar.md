@@ -9,7 +9,7 @@ Table of Contents
     * [[Project page|Help for Project Summary Page]]
   * Experiment(s)
     * [[Experiments Panel|Help for Experiment Page]]
-    * [[Workflow Panel (*)|Help for Workflow Panel]]
+    * [[Workflow Panel|Help for Workflow Panel]]
     * [[Other Panels (*)|Help for Other Panels on Experiment Page]]
   * [[Globus Commands|Help for Globus Commands]]
   * [[Template Builder|Help for Template Builder]] 
