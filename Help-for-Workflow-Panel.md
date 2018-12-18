@@ -67,6 +67,8 @@ Now, if you click on the Create Sample process (shown selected already, above), 
 
 ![Workflow Panel multiple nodes arranged](images/help/experiments/workflow/08.PickSample.png)
 
+![Workflow Panel multiple nodes arranged](images/help/experiments/workflow/09.Network.png)
+
 
 
 
