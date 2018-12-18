@@ -4,9 +4,8 @@ The starting page for seeing the current list of experiments is the
 
 ![The landing page for a Project](images/help/projects/ProjectSummaryWithDemo.png)
 
-At the top of that experiments-list panel is set of radio buttons that show 
-Experiments in the list by activity state: 'active', 'completed', and 'on hold'. The activity state of
-an experiment is set in the [experiment detail panel](Help-for-Other-Panels-on-Experiment-Page#detail-panel) described elsewhere. In addition there are three buttons for actions on experiments: START NEW EXPERIMENT, MERGE EXPERIMENTS, DELETE EXPERIMENTS, and NEW EXPERIMENT USING ETL. The buttons for a new experiment and to merge experiments are described in the [Experiment Page](Help-for-Experiment-Page). The button regarding ETL is described in the help page on [Creating experiments from ELT](ETL-Using-Globus).
+At the top of the experiments-list panel (on the right) is set of radio buttons that select which experiments are listed based on the Experiments activity state: 'active', 'completed', and 'on hold'. The activity state of
+an experiment is set in the [experiment detail panel](Help-for-Other-Panels-on-Experiment-Page#detail-panel) described elsewhere. In addition there are three buttons for actions on experiments: START NEW EXPERIMENT, MERGE EXPERIMENTS, DELETE EXPERIMENTS, and NEW EXPERIMENT USING ETL. The buttons for a new experiment and to merge experiments are below; the button the create a new experiment using ETL is described in the help page on [Creating experiments from ELT](ETL-Using-Globus).
 Also, you can use this page to create a
 When you first create a new experiment you are brought to the experiment page at the [[Details Panel|Help for Other Panels on Experiment Page#detail-panel]] and at all other times you select an experiment by clicking on its name in the experiment files which will take you to that experiment's [[Workflow Panel|Help for Workflow Panel]], shown here:
 
