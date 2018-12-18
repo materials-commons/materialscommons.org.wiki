@@ -15,8 +15,8 @@ Table of Contents
   * [[Template Builder|Help for Template Builder]] 
   * ETL with Excel Spreadsheets
     * [[General|Excel ETL for New Experiments]]
-    * [[Excel Spreadsheet Preparation|Excel Spreadsheet Preparation]]
-    * [[Details for using Globus (*)|ETL Using Globus]]
+    * [[Spreadsheet Preparation|Excel Spreadsheet Preparation]]
+    * [[Building New Experiment (*)|ELT-New-Experiment]]
     * [[Using Drop and Drag|ETL Using Drag and Drop]]  <!--    * [[Using the CLI|ETL Using the Command Line Interface]] -->
 * Other Material (External)
   * [[The Materials Commons Web Site|http://materialscommons.org]]
