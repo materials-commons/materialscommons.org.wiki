@@ -55,7 +55,7 @@ Click +ADD to add each element, scrolling down as needed:
 
 ![Details of Composition adding other element](images/help/experiments/workflow/05.3.CompositionRest.png)
 
-And, finally, click the ADD COMPOSITION button to add the composition to the process (which sets the composition for all the samples 'produced' by this Create Samples process). Once you have set the details, samples, and composition, click DONE, which will return you to the workflow panel. In the panel you will see the single "Create Sample" process, displaying the name that you gave it:
+And, finally, click the ADD COMPOSITION button to add the composition to the process (which sets the composition for all the samples 'produced' by this Create Samples process). Once you have finished with setup, samples, and composition, click DONE, lower right of the dialog, which will return you to the workflow panel. In the panel you will see the single "Create Sample" process, displaying the name that you gave it:
 
 ![Workflow Panel image with single node](images/help/experiments/workflow/06.SamplesNode.png)
 
@@ -63,9 +63,13 @@ In a similar way, we can create additional nodes. That is click +ADD in the uppe
 
 ![Workflow Panel multiple nodes arranged](images/help/experiments/workflow/07.AllNodes.png)
 
-Now, if you click on the Create Sample process shown selected, a red dot appears at the top of the diagram of the process. Drag from that dot to another process: As measured, in this case, and a connection will be made from source to target using one or more of the samples output by the source. If multiple sample are available you will be asked to select the one(s) you intended to use:
+Now, if you click on the Create Sample process (shown selected already, above), a red dot appears at the top of the diagram of the process. Drag from that dot to another process (As measured, in this case), and a connection will be made from source to target using one or more of the samples output by the source. If multiple sample are available you will be asked to select the one(s) you intended to use:
 
 ![Workflow Panel multiple nodes arranged](images/help/experiments/workflow/08.PickSample.png)
+
+
+
+
 
 Once you have creates any process, you can edit it's settings by right-clicking on the Process node. We illustrate this by changing the name of the Process node that we just created. Right-click on the "Create Samples" node and you will see a "Show Details" action button...
 
