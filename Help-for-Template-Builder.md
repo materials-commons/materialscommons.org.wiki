@@ -1,1 +1,1 @@
-This portion of the help document, 'Help for Template Builder' is under development.
+This portion of the help document, 'Help for Template Builder' is under development. The functioning of this panel is not current documented - please contact help@materialscommons.org for further help.
