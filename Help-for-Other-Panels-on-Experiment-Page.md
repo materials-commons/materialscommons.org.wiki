@@ -1,6 +1,6 @@
 # Experiment Page - Panels
 
-In this wiki page we cover the panels of the Experiment Page: [Details Panel](#detail-panel), [[Tasks Panel|#tasks-panel]], [[Notes Panel|#notes-panel]], [[Datasets Panel|#datasets-panel]], [[Samples Panel|#samples-panel]], [[Files Panel|#files-panel]], and the [[Workflow Panel|#workflow-panel]]. Because the details of the Workflow Panel are a little more complex, the description on this page is just a summary, while the details are covered on [[separate page|Help for Workflow Panel]]. We are using the demo project to document these features.
+In this wiki page we cover the panels of the Experiment Page: [Description Panel](#detail-panel), [Workflow Panel](#workflow-panel), [Samples Panel](#samples-panel), [Datasets Panel](#datasets-panel), [Files Panel](#files-panel), and the [Template Builder Panel](#template-builder). Because the details of the Workflow Panel are a little more complex, the description on this page is just a summary, while the details are covered on [[separate page|Help for Workflow Panel]]. We are using the demo project to document these features.
 
 ## Detail Panel
 
@@ -34,15 +34,10 @@ A dataset is a collection of parts of the experiment, and it can include process
 
 The process of creating a dataset is not current documented - please contact help@materialscommons.org for further help.
 
-
 ## Files Panel
 
 ![Files Panel image](images/help/experiments/ExperimentFilesPanel1.png)
 
 This panel lists all the files associated with experiment. Click on any file's link in the table to see the details associated with the file. The file is also rendered in a thumbnail image if it is at all visualizable.
 
-## Workflow Panel
-
-![Workflow Panel image](images/help/experiments/ExperimentWorkflowPanelEmpty.png)
-
-This panel supports the creation, review, editing, and manipulation of workflows: action or measurement process diagrams showing the transformation or measurement of sample during the experiment. The detail of setting up and using a workflow are covered in a [[separate page|Help for Workflow Panel]].
+## Template Builder Panel
