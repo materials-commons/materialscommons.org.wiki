@@ -20,7 +20,7 @@ Table of Contents
     * [[Using Drop and Drag|ETL Using Drag and Drop]]
 * Other Material (External)
   * [[The Materials Commons Web Site|http://materialscommons.org]]
-  * [[Using the CLI|http://clidocs.soemwhere.net]]
+  * [[Using the CLI|https://github.com/prisms-center/prismspf_mcapi]]
   * [[Technical documentation|https://materials-commons.github.io/]]
     * [[Python API|https://materials-commons.github.io/python-api/]]
   * [[The project (PRISMS) web Site|http://www.prisms-center.org]]
