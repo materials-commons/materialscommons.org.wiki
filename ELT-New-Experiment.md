@@ -4,7 +4,7 @@ This section describes how to build an experiment, with attached files, using ET
 
 We assume that you upload a folder that contains both the Excel file, and the data folders and files, for the new Experiment:
 
-![x](images/help/etl/drag_and_drop/01.InitialProjects.png)
+![x](images/help/etl/drag_and_drop/04.Final.png)
 
 ![Project folder with excel file and data directory](images/help/etl/using_project_files/01.LoadedFiles.pgn)
 
