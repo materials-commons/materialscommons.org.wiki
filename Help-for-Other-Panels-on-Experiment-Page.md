@@ -1,58 +1,39 @@
-NOTE: this page is awaiting an update! It is current based on an old user interface. While most of the actions and results are still part of the system and can be inferred from the new user interface, the images (screenshots) on this page are out of date. They do not match the user interface of the current release.
-
 # Experiment Page - Panels
 
-In this wiki page we cover the panels of the Experiment Page: [[Details Panel|Help for Other Panels on Experiment Page#detail-panel]], [[Tasks Panel|Help for Other Panels on Experiment Page#tasks-panel]], [[Notes Panel|Help for Other Panels on Experiment Page#notes-panel]], [[Datasets Panel|Help for Other Panels on Experiment Page#datasets-panel]], [[Samples Panel|Help for Other Panels on Experiment Page#samples-panel]], [[Files Panel|Help for Other Panels on Experiment Page#files-panel]], and the Workflow Panel. Details of the [[Workflow Panel|Help for Workflow Panel]], are a little more complex and are covered on the separate page indicated.
+In this wiki page we cover the panels of the Experiment Page: [[Details Panel|#detail-panel]], [[Tasks Panel|#tasks-panel]], [[Notes Panel|#notes-panel]], [[Datasets Panel|#datasets-panel]], [[Samples Panel|#samples-panel]], [[Files Panel|#files-panel]], and the [[Workflow Panel|#workflow-panel]]. Because the details of the Workflow Panel are a little more complex, the description on this page is just a summary, while the details are covered on [[separate page|Help for Workflow Panel]]. We are using the demo project to document these features.
 
 ## Detail Panel
 
-![Experiment page landing view](images/help/experiments/ExperimentLandingPage.png)
+When you create a new Experiment, you are automatically taken to its detail panel; otherwise, you can click on the navigation button "Experiment Description":
 
-In the Detail Panel, shown directly above, you can set the details of the experiment: state, title, and description. You can also add one or more pieces of additional metadata: goal(s), collaborator(s), funding source(s), working paper(s), publication(s) and citation(s). And, finally, in addition, you can annotate the experiment with Notes using the Note edit panel. All of the fields, except the experiment-state radio buttons are standard text-input forms. The experiment-data "buttons" (for example '+ ADD GOAL') will add the form for the indicated item, and you simple type the information. The backing data is updated as you type - there is no need to take any additional action (there is no "Enter" or "Submit" button, it is not needed).
+![Experiment page landing view](images/help/experiments/00.2.NewExperimentDetails.png)
 
-The experiment state radio button, where it says Active Completed and On Hold, sets the state of the experiment. This setting determines which list the experiment appears in on the project's [[Project Summary Page|Help for Project Summary Page]].
+Here you can set the details of the experiment: state, title, and description. You can also add one or more pieces of additional metadata: goal(s), collaborator(s), funding source(s), working paper(s), publication(s) and citation(s). And, in addition, you can annotate the experiment with Notes using the Note edit panel. All of the fields, except the experiment-state radio buttons are standard text-input forms. The experiment-data "buttons" (for example '+ ADD GOAL') will add the form for the indicated item, and you simple type the information. The backing data is updated as you type - there is no need to take any additional action (there is no "Enter" or "Submit" button, it is not needed).
 
-## Tasks Panel
+The experiment state radio buttons, where it says: "Active", "Completed" and "On Hold", are used to set the state of the experiment. This setting determines in which list the experiment appears on the project's [[Project Summary Page|Help for Project Summary Page]].
 
-![Tasks Panel image](images/help/experiments/ExperimentTasksPanel.png)
+## Workflow Panel
 
-In this panel, you can define experiment tasks to annotate tasks performed, and track tasks needed. Actions that are not directly part of a [[Workflow|Help-for-Experiment-Pages#workflow-panel]], but (never the less) need to be articulated are candidates for these annotations. Each task has a title and notes. A task can also also have an associated template; and there are several task attributes that effect how tasks are show and filtered for selection in viewing. You see the title by typing in the space where "Untitled Task..." appears. There is no need to save what you type, it is automatically saved as you type. For the notes associated with the task, you just type in the notes space; anything typed in the notes space is also automatically saved. 
+![Workflow Panel image](images/help/experiments/02.0.Workflow.png)
 
-Create a new task by clicking the Add Task button. Delete a task by clicking the red X in the task 'card' in the task list.
+This panel supports the creation, review, editing, and manipulation of workflows: action or measurement process diagrams showing the transformation or measurement of sample during the experiment. The detail of setting up and using a workflow are covered in a [[separate page|Help for Workflow Panel]].
 
-A task can be flagged (the flag icon), marked for notice (the star icon), or marked as done (the checkbox). The 'hamber' icon on the left end of the task card supports re-ordering of the tasks; click-hold on the icon and drag the task card to it's new position in the list, releasing the mouse to 'drop' the card in place.
+## Samples Panel
 
-Tasks that are flagged, starred, or marked done can be used to filter which tasks are viewed. By default the tasks viewed in the list are all those marked as not done. By default tasks marked as done are not show in the list. 
+![Samples Panel image](images/help/experiments/03.0.Samples.png)
 
-The task list can be filtered by clicking the icons in the 'Filter By: ' icons in the task-list banner. Clicking the star icon, means that the filter will be on showing the tasks that have been starred. Clicking the flag icon shows the tasks that have been flagged. If both start and flag are clicked the the list shows cards with either a flag, a star, or both. Clicking the checkbox icon shows the (normally hidden) tasks that have been checked as done, while hiding the (normally visible) undone tasks. The start and flag filters will filter either the done or the un-done list.
-
-Clicking the Quick Note button will pop up a note entry panel, through which you can create an experiment note which is added to the [[Notes|Help-for-Experiment-Pages#notes-panel]] Panel, described below.
-
-## Notes Panel
-
-![Notes Panel image](images/help/experiments/ExperimentNotesPanel.png)
-
-In the Notes Panel, you enter documenting notes for the experiment. These are free-form, formatted notes. Each note is editable in a flexible editor panel. When you create a new note (with the Add Note button) it will be added to the end of the list. Notes can be reordered by click-drag-drop within the list.
-
-The Quick Tasks button, pops up a add task panel to add a task to the [[Tasks|Help-for-Experiment-Pages#tasks-panel]] Panel, as above.
-
-Currently there is no way to delete a note.
+This panel list all the samples associated with the experiment. You can click on any sample in the list to see the timeline of the processes that have affected the sample. 
 
 ## Datasets Panel
 
-![Datasets Panel image](images/help/experiments/ExperimentDatasetsPanel1.png)
+![Datasets Panel image](images/help/experiments/04.0.Datasets.png)
 
 This panel allows you to create a dataset for publication. A dataset is intended to embody the parts of the experiment and it's accompanying data and documentation that are of interest in the context of publication (or pre-publication) for public viewing. A published dataset is made part of the Materials Commons public data site. 
 
 A dataset is a collection of parts of the experiment, and it can include processes (see workflow, below), samples, and files. But it can be limit to only part of the experiment, allowing you to select the processes, samples, and files that are included. By default when you select a process for addition to the dataset all the files, samples, and other processes associated with the that (selected) process are also included. Individual process, files and samples can then be deleted from the dataset.
 
-The process of creating a dataset will be documented soon...
+The process of creating a dataset is not current documented - please contact [[the help email|mail_to:help@materialscommons.org]] for further help.
 
-## Samples Panel
-
-![Samples Panel image](images/help/experiments/ExperimentSamplesPanel1.png)
-
-This panel list all the samples associated with the experiment. You can click on any sample in the list to see the timeline of the processes that have affected the sample. 
 
 ## Files Panel
 
