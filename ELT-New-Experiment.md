@@ -4,20 +4,18 @@ This section describes how to build an experiment, with attached files, using ET
 
 We assume that you upload a folder that contains both the Excel file, and the data folders and files, for the new Experiment:
 
-![x](images/help/etl/drag_and_drop/04.Final.png)
+![Project folder with excel file and data directory](images/help/etl/using_project_files/01.LoadedFiles.png)
 
-![Project folder with excel file and data directory](images/help/etl/using_project_files/01.LoadedFiles.pgn)
+![Spreadsheet showing files in data directory](images/help/etl/using_project_files/02.Spreadsheet.png)
 
-![Spreadsheet showing files in data directory](images/help/etl/using_project_files/02.Spreadsheet.pgn)
+![Project home page showing buttons](images/help/etl/using_project_files/03.Commands.png)
 
-![Project home page showing buttons](images/help/etl/using_project_files/03.Commands.pgn)
+![ETL Panel](images/help/etl/using_project_files/04.1.ETLPanel.png)
 
-![ETL Panel](images/help/etl/using_project_files/04.1.ETLPanel.pgn)
+![Detail of Excel File pulldown](images/help/etl/using_project_files/04.2.ETLDetail.png)
 
-![Detail of Excel File pulldown](images/help/etl/using_project_files/04.2.ETLDetail.pgn)
+![ETL parameters filled in](images/help/etl/using_project_files/04.3.ETLFilledIn.png)
 
-![ETL parameters filled in](images/help/etl/using_project_files/04.3.ETLFilledIn.pgn)
-
-![Results of Excel ETL](images/help/etl/using_project_files/05.Results.pgn)
+![Results of Excel ETL](images/help/etl/using_project_files/05.Results.png)
 
 
