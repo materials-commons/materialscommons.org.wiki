@@ -4,6 +4,8 @@ This section describes how to build an experiment, with attached files, using ET
 
 We assume that you upload a folder that contains both the Excel file, and the data folders and files, for the new Experiment:
 
+![The landing page for a Project](images/help/projects/ProjectSummaryWithDemo.png)
+
 ![Project folder with excel file and data directory](images/help/etl/using_project_files/01.LoadedFiles.pgn)
 
 ![Spreadsheet showing files in data directory](images/help/etl/using_project_files/02.Spreadsheet.pgn)
