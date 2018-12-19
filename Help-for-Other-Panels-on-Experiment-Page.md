@@ -1,6 +1,6 @@
 # Experiment Page - Panels
 
-In this wiki page we cover the panels of the Experiment Page: [Description Panel](#detail-panel), [Workflow Panel](#workflow-panel), [Samples Panel](#samples-panel), [Datasets Panel](#datasets-panel), [Files Panel](#files-panel), and the [Template Builder Panel](#template-builder). Because the details of the Workflow Panel are a little more complex, the description on this page is just a summary, while the details are covered on [[separate page|Help for Workflow Panel]]. We are using the demo project to document these features.
+In this wiki page we cover the panels of the Experiment Page: [Description Panel](#detail-panel), [Workflow Panel](#workflow-panel), [Samples Panel](#samples-panel), [Datasets Panel](#datasets-panel), [Files Panel](#files-panel), and the [Template Builder Panel](#template-builder-panel). Because the details of the Workflow Panel are a little more complex, the description on this page is just a summary, while the details are covered on [[separate page|Help for Workflow Panel]]. We are using the demo project to document these features.
 
 ## Detail Panel
 
