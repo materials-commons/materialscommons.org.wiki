@@ -17,7 +17,7 @@ Table of Contents
     * [[General|Excel ETL for New Experiments]]
     * [[Spreadsheet Preparation|Excel Spreadsheet Preparation]]
     * [[Building New Experiment (*)|ELT-New-Experiment]]
-    * [[Using Drop and Drag (*)|ETL Using Drag and Drop]]
+    * [[Using Drop and Drag|ETL Using Drag and Drop]]
 * Other Material (External)
   * [[The Materials Commons Web Site|http://materialscommons.org]]
   * [[Using the CLI|http://clidocs.soemwhere.net]]
