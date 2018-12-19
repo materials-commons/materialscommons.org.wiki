@@ -1,6 +1,6 @@
 # Experiment Page - Panels
 
-In this wiki page we cover the panels of the Experiment Page: [[Details Panel|#detail-panel]], [[Tasks Panel|#tasks-panel]], [[Notes Panel|#notes-panel]], [[Datasets Panel|#datasets-panel]], [[Samples Panel|#samples-panel]], [[Files Panel|#files-panel]], and the [[Workflow Panel|#workflow-panel]]. Because the details of the Workflow Panel are a little more complex, the description on this page is just a summary, while the details are covered on [[separate page|Help for Workflow Panel]]. We are using the demo project to document these features.
+In this wiki page we cover the panels of the Experiment Page: [Details Panel](#detail-panel), [[Tasks Panel|#tasks-panel]], [[Notes Panel|#notes-panel]], [[Datasets Panel|#datasets-panel]], [[Samples Panel|#samples-panel]], [[Files Panel|#files-panel]], and the [[Workflow Panel|#workflow-panel]]. Because the details of the Workflow Panel are a little more complex, the description on this page is just a summary, while the details are covered on [[separate page|Help for Workflow Panel]]. We are using the demo project to document these features.
 
 ## Detail Panel
 
@@ -32,7 +32,7 @@ This panel allows you to create a dataset for publication. A dataset is intended
 
 A dataset is a collection of parts of the experiment, and it can include processes (see workflow, below), samples, and files. But it can be limit to only part of the experiment, allowing you to select the processes, samples, and files that are included. By default when you select a process for addition to the dataset all the files, samples, and other processes associated with the that (selected) process are also included. Individual process, files and samples can then be deleted from the dataset.
 
-The process of creating a dataset is not current documented - please contact [[the help email|mail_to:help@materialscommons.org]] for further help.
+The process of creating a dataset is not current documented - please contact help@materialscommons.org for further help.
 
 
 ## Files Panel
