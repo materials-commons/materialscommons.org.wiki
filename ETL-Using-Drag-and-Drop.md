@@ -4,7 +4,7 @@ Go to the materials commons site and log in. Find or create the project in which
 
 ![Screenshot of the new project](images/help/etl/drag_and_drop/01.InitialProjects.png)
 
-Click on the button "New Experiment from Excel File ETL", and make sure that the "DRAG AND DROP" tab is selected (note the reminder: this is the case that files will not be uploaded, even if they are specified in the spreadsheet).
+Click on the button "New Experiment Using ETL", and make sure that the "DRAG AND DROP" tab is selected (note the reminder: this is the case that files will not be uploaded, even if they are specified in the spreadsheet).
 
 ![Screenshot of using drag and drop panel](images/help/etl/drag_and_drop/02.DnDInterfaceBlank.png)
 
