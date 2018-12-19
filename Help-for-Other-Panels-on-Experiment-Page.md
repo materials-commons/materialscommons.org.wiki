@@ -36,8 +36,11 @@ The process of creating a dataset is not current documented - please contact hel
 
 ## Files Panel
 
-![Files Panel image](images/help/experiments/ExperimentFilesPanel1.png)
+![Files Panel image](images/help/experiments/05.0.Files.png)
 
 This panel lists all the files associated with experiment. Click on any file's link in the table to see the details associated with the file. The file is also rendered in a thumbnail image if it is at all visualizable.
 
 ## Template Builder Panel
+![Template Builder Panel image](images/help/experiments/06.0.Templates.png)
+
+The template builder is used to create, edit, clone, and otherwise manipulate your Custom Materials Commons Templates. The functioning of this panel is not current documented - please contact help@materialscommons.org for further help. We anticipate further documentation in a [separate section](Help-for-Template-Builder) of these help pages.
